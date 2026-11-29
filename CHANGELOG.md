@@ -1,5 +1,33 @@
 # Changelog
 
+## 0.4.0 (prepared; the tag waits for the owner)
+
+FE-280 (https://linear.app/velo-space/issue/FE-280): the message templates of VELO move out
+of velo's `comms-profile/templates/` into this package, as comms 4.4 reads them (the `texts`
+slot, catalogue `comms/`; velo BE-268). The look is not touched: `skin/` is the 0.3.1 one,
+contract stays `2.4`, so the pin in velo's `.github/brand-skins.json` does not have to move.
+
+- New package `texts/` (`primer-package.yaml`: schema 1, contract "1.0"; `README.md`).
+- `texts/comms/{ru,en,uk}.yaml`: 59 keys each. The 48 human types of `types.yaml` with
+  `in_app` (title, body), `telegram` (title, body, button_text) and `email` (subject, body);
+  the three `msg.*` chat types as pass-through (`in_app`, `telegram`); eight e-mail only types:
+  `login.email_code.{verify,reset,link,sign_in}` and `account.{password_changed,
+  already_exists,email_changed,telegram_linked}`.
+- ru and en `telegram` are the profile's sheets word for word (checked leaf by leaf).
+  `prompt.leave_review` gets a button (the old sheets had none). New: the whole uk sheet (the
+  profile never had one), the `in_app` words (they were strings in velo's backend code, BE-269;
+  ru is that wording turned into variables, en and uk are translations), the `email` texts.
+- Variables per type are the ones velo sends today (backend code, 29.11); the comment above each
+  type lists them. `support.*` sheets name the topic line per language (`{topic_line_ru}`,
+  `{topic_line_en}`): velo sends no `topic_line_uk`, so uk uses `{topic_line_en}`.
+- **Provisional keys:** `login.email_code.<purpose>` and the four `account.*` types. The
+  contract `texts` (BE-268) is not written yet; a rename is a key change in the three files.
+
+**Order of release.** Needs comms >= 4.4 (templates from the brand package, `comms validate
+--texts`) and the velo of BE-268 (mount of `comms/`, a profile with no `templates/`). A velo
+without it ignores `texts/`. Tag `v0.4.0` on this `main` when both are in; then the passport
+gets the `texts` package at this tag.
+
 ## 0.3.1
 
 FE-278 (https://linear.app/velo-space/issue/FE-278), owner's decisions 26.11:

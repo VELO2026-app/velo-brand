@@ -1,0 +1,737 @@
+# =============================================================================
+# VELO -- comms texts, locale "ru" (FE-280)
+# =============================================================================
+#
+# Slot `texts`, package `texts/`, catalogue `comms/`: one file per language of
+# the product. The form is the one of the profile's old `templates/ru.yaml`:
+# {type: {channel: {field: str}}}. Every language the instance has on needs
+# every type with every field of every channel the type is routed to (comms
+# refuses to start otherwise).
+#
+#   in_app    title, body            the bell. Plain text: the bell shows no markup.
+#   telegram  title, body, button_text   `<b>` is the only markup; comms escapes
+#                                     the variables itself (comms-profile/README.md).
+#   email     subject, body          plain text only, comms composes no HTML.
+#
+# Format: Python `{name}`, no filters. `{new_address:mask_email}` is the one
+# format spec (a@b.c -> a***@b***.c). A name velo does not send for the type is
+# printed as the placeholder itself, so the variables of each type are the ones
+# in its comment (taken from backend code, 29.11).
+# YAML TRAP: a value with {braces} must be quoted -- a bare `body: {title}` is a
+# flow mapping, not a string. Every string here is double-quoted.
+# No external domains and no links anywhere (comms fence over profile data).
+# =============================================================================
+
+# -- Bookings, practices, waitlist --
+
+# variables: practice_title, master_name, scheduled_at, paid_amount
+booking.confirmed:
+  in_app:
+    title: "Бронирование подтверждено"
+    body: "Вы записаны на практику «{practice_title}». Начало: {scheduled_at}. Мастер: {master_name}."
+  telegram:
+    title: "Бронирование подтверждено"
+    body: "✅ Ваше бронирование на <b>{practice_title}</b> подтверждено.\n\n📅 {scheduled_at}\n👤 Мастер: {master_name}\n💰 Оплачено: €{paid_amount}"
+    button_text: "Открыть практику"
+  email:
+    subject: "Бронирование подтверждено"
+    body: "Ваше бронирование на «{practice_title}» подтверждено.\n\nНачало: {scheduled_at}\nМастер: {master_name}\nОплачено: €{paid_amount}\n\nПодробности — в приложении VELO."
+
+# variables: practice_title, scheduled_at
+booking.cancelled_by_user:
+  in_app:
+    title: "Участник отменил бронирование"
+    body: "Участник отменил бронирование на практику «{practice_title}» ({scheduled_at})."
+  telegram:
+    title: "Участник отменил бронирование"
+    body: "❌ Участник отменил бронирование на <b>{practice_title}</b>.\n\n📅 {scheduled_at}"
+    button_text: "Открыть практику"
+  email:
+    subject: "Участник отменил бронирование"
+    body: "Участник отменил бронирование на «{practice_title}».\n\nНачало: {scheduled_at}\n\nПодробности — в приложении VELO."
+
+# variables: practice_title, scheduled_at
+practice.cancelled:
+  in_app:
+    title: "Практика отменена"
+    body: "Практика «{practice_title}» ({scheduled_at}) отменена. Оплата возвращена на ваш баланс."
+  telegram:
+    title: "Практика отменена"
+    body: "❌ Практика <b>{practice_title}</b> {scheduled_at} отменена.\n\n💰 Оплата возвращена на ваш баланс."
+    button_text: "Открыть кошелёк"
+  email:
+    subject: "Практика отменена"
+    body: "Практика «{practice_title}» {scheduled_at} отменена.\n\nОплата возвращена на ваш баланс.\n\nПодробности — в приложении VELO."
+
+# variables: practice_title, master_name, scheduled_at
+practice.rescheduled:
+  in_app:
+    title: "Практика перенесена"
+    body: "Практика «{practice_title}» перенесена. Новое время: {scheduled_at}. Мастер: {master_name}."
+  telegram:
+    title: "Практика перенесена"
+    body: "📝 Практика <b>{practice_title}</b> перенесена.\n\n📅 Новое время: {scheduled_at}\n👤 Мастер: {master_name}"
+    button_text: "Открыть практику"
+  email:
+    subject: "Практика перенесена"
+    body: "Практика «{practice_title}» перенесена.\n\nНовое время: {scheduled_at}\nМастер: {master_name}\n\nПодробности — в приложении VELO."
+
+# variables: practice_title, scheduled_at
+practice.cancelled_waitlist:
+  in_app:
+    title: "Практика отменена"
+    body: "Практика «{practice_title}» ({scheduled_at}), на которую вы стояли в листе ожидания, отменена."
+  telegram:
+    title: "Практика отменена"
+    body: "❌ Практика <b>{practice_title}</b> {scheduled_at}, на которую вы стояли в листе ожидания, отменена."
+    button_text: "Открыть практику"
+  email:
+    subject: "Практика отменена"
+    body: "Практика «{practice_title}» {scheduled_at}, на которую вы стояли в листе ожидания, отменена.\n\nПодробности — в приложении VELO."
+
+# variables: practice_title, scheduled_at, school_name, cancelled_count
+practice.cancelled_by_curator:
+  in_app:
+    title: "Вашу практику отменили"
+    body: "Практику «{practice_title}» ({scheduled_at}) отменил куратор школы «{school_name}». Отменено занятий: {cancelled_count}. Участникам возвращена оплата."
+  telegram:
+    title: "Вашу практику отменили"
+    body: "❌ Практику <b>{practice_title}</b> {scheduled_at} отменил куратор школы <b>{school_name}</b>.\nОтменено занятий: {cancelled_count}\n\n💰 Участникам возвращена оплата."
+    button_text: "Открыть практику"
+  email:
+    subject: "Вашу практику отменили"
+    body: "Практику «{practice_title}» {scheduled_at} отменил куратор школы «{school_name}».\nОтменено занятий: {cancelled_count}\n\nУчастникам возвращена оплата.\n\nПодробности — в приложении VELO."
+
+# variables: practice_title, scheduled_at, master_name, expires_at
+waitlist.spot_available:
+  in_app:
+    title: "Освободилось место"
+    body: "Освободилось место на практику «{practice_title}» ({scheduled_at}, мастер: {master_name}). Подтвердите участие до {expires_at}."
+  telegram:
+    title: "Место освободилось!"
+    body: "🎉 Освободилось место на <b>{practice_title}</b>!\n\n📅 {scheduled_at}\n👤 Мастер: {master_name}\n\n⏳ Подтвердите до <b>{expires_at}</b>.\nНажмите кнопку, чтобы забронировать."
+    button_text: "Подтвердить место"
+  email:
+    subject: "Место освободилось!"
+    body: "Освободилось место на «{practice_title}»!\n\nНачало: {scheduled_at}\nМастер: {master_name}\n\nПодтвердите участие до {expires_at}: откройте приложение VELO и подтвердите место."
+
+# variables: practice_title, scheduled_at
+waitlist.expired:
+  in_app:
+    title: "Бронь по листу ожидания истекла"
+    body: "Вы не подтвердили место на практику «{practice_title}» вовремя -- бронь истекла."
+  telegram:
+    title: "Лист ожидания истёк"
+    body: "⏳ Ваша запись в листе ожидания на <b>{practice_title}</b> истекла.\n\n📅 {scheduled_at}"
+    button_text: "Открыть практику"
+  email:
+    subject: "Лист ожидания истёк"
+    body: "Ваша запись в листе ожидания на «{practice_title}» истекла.\n\nНачало: {scheduled_at}\n\nПодробности — в приложении VELO."
+
+# -- Master account status --
+
+# variables: none
+master.verified:
+  in_app:
+    title: "Профиль мастера открыт"
+    body: "Вам открыт профиль мастера -- теперь вы можете создавать практики."
+  telegram:
+    title: "Профиль мастера открыт"
+    body: "🎉 Вам открыт профиль мастера.\n\nТеперь вы можете создавать практики."
+    button_text: "Открыть кабинет мастера"
+  email:
+    subject: "Профиль мастера открыт"
+    body: "Вам открыт профиль мастера.\n\nТеперь вы можете создавать практики.\n\nПодробности — в приложении VELO."
+
+# variables: reason
+master.rejected:
+  in_app:
+    title: "Заявка отклонена"
+    body: "Заявка на профиль мастера не одобрена -- вы можете подать новую. Причина: {reason}"
+  telegram:
+    title: "Заявка отклонена"
+    body: "Ваша заявка на профиль мастера не одобрена.\n\nПричина: {reason}\n\nВы можете подать новую заявку."
+    button_text: "Открыть заявку"
+  email:
+    subject: "Заявка отклонена"
+    body: "Ваша заявка на профиль мастера не одобрена.\n\nПричина: {reason}\n\nВы можете подать новую заявку.\n\nПодробности — в приложении VELO."
+
+# variables: applicant_name
+master.application_received:
+  in_app:
+    title: "Новая заявка мастера"
+    body: "{applicant_name} подал(а) заявку на профиль мастера -- требуется проверка."
+  telegram:
+    title: "Новая заявка мастера"
+    body: "📨 Поступила новая заявка на статус мастера.\n\n👤 {applicant_name}"
+    button_text: "Открыть заявку"
+  email:
+    subject: "Новая заявка мастера"
+    body: "Поступила новая заявка на статус мастера.\n\nЗаявитель: {applicant_name}"
+
+# variables: none
+master.application_submitted:
+  in_app:
+    title: "Заявка отправлена"
+    body: "Заявка на профиль мастера получена -- мы проверим её и сообщим о решении."
+  telegram:
+    title: "Заявка отправлена"
+    body: "📨 Ваша заявка на профиль мастера получена.\n\nМы проверим её и сообщим о решении."
+    button_text: "Открыть заявку"
+  email:
+    subject: "Заявка отправлена"
+    body: "Ваша заявка на профиль мастера получена.\n\nМы проверим её и сообщим о решении.\n\nПодробности — в приложении VELO."
+
+# variables: none
+master.suspended:
+  in_app:
+    title: "Статус мастера приостановлен"
+    body: "Ваш профиль мастера приостановлен -- создавать практики сейчас нельзя. Ваши данные сохранены. Если это ошибка, напишите в поддержку."
+  telegram:
+    title: "Статус мастера приостановлен"
+    body: "⏸ Ваш профиль мастера приостановлен -- создавать практики сейчас нельзя.\n\nВаши данные сохранены. Если это ошибка, напишите в поддержку."
+    button_text: "Написать в поддержку"
+  email:
+    subject: "Статус мастера приостановлен"
+    body: "Ваш профиль мастера приостановлен -- создавать практики сейчас нельзя.\n\nВаши данные сохранены. Если это ошибка, напишите в поддержку.\n\nПодробности — в приложении VELO."
+
+# -- Wallet --
+
+# variables: amount, balance
+wallet.topup_confirmed:
+  in_app:
+    title: "Баланс пополнен"
+    body: "Ваш баланс пополнен на €{amount}."
+  telegram:
+    title: "Пополнение подтверждено"
+    body: "💰 Ваш баланс пополнен на <b>€{amount}</b>.\n\nТекущий баланс: €{balance}"
+    button_text: "Открыть кошелёк"
+  email:
+    subject: "Пополнение подтверждено"
+    body: "Ваш баланс пополнен на €{amount}.\n\nТекущий баланс: €{balance}\n\nПодробности — в приложении VELO."
+
+# variables: amount
+wallet.withdrawal_approved:
+  in_app:
+    title: "Вывод средств одобрен"
+    body: "Ваш запрос на вывод средств одобрен: €{amount}."
+  telegram:
+    title: "Вывод средств одобрен"
+    body: "💸 Ваш вывод <b>€{amount}</b> одобрен и обрабатывается."
+    button_text: "Открыть кошелёк"
+  email:
+    subject: "Вывод средств одобрен"
+    body: "Ваш вывод €{amount} одобрен и обрабатывается.\n\nПодробности — в приложении VELO."
+
+# variables: amount, reason
+wallet.withdrawal_rejected:
+  in_app:
+    title: "Вывод средств отклонён"
+    body: "Ваш запрос на вывод €{amount} не был одобрен. Причина: {reason}"
+  telegram:
+    title: "Вывод средств отклонён"
+    body: "Ваш запрос на вывод €{amount} не был одобрен.\n\nПричина: {reason}"
+    button_text: "Открыть кошелёк"
+  email:
+    subject: "Вывод средств отклонён"
+    body: "Ваш запрос на вывод €{amount} не был одобрен.\n\nПричина: {reason}\n\nПодробности — в приложении VELO."
+
+# -- Reminders, support, prompts --
+
+# variables: practice_title, master_name, scheduled_at
+booking.reminder_24h:
+  in_app:
+    title: "Практика завтра"
+    body: "Практика «{practice_title}» начнётся через 24 часа. Начало: {scheduled_at}. Мастер: {master_name}."
+  telegram:
+    title: "Практика завтра"
+    body: "⏰ Напоминание: <b>{practice_title}</b> начнётся через 24 часа.\n\n📅 {scheduled_at}\n👤 Мастер: {master_name}"
+    button_text: "Открыть практику"
+  email:
+    subject: "Практика завтра"
+    body: "Напоминание: «{practice_title}» начнётся через 24 часа.\n\nНачало: {scheduled_at}\nМастер: {master_name}\n\nПодробности — в приложении VELO."
+
+# variables: practice_title, master_name, scheduled_at
+booking.reminder_1h:
+  in_app:
+    title: "Практика через 1 час"
+    body: "Практика «{practice_title}» начнётся через 1 час. Начало: {scheduled_at}. Мастер: {master_name}."
+  telegram:
+    title: "Практика через 1 час"
+    body: "⏰ <b>{practice_title}</b> начнётся через 1 час!\n\n📅 {scheduled_at}\n👤 Мастер: {master_name}"
+    button_text: "Открыть практику"
+  email:
+    subject: "Практика через 1 час"
+    body: "«{practice_title}» начнётся через 1 час!\n\nНачало: {scheduled_at}\nМастер: {master_name}\n\nПодробности — в приложении VELO."
+
+# variables: practice_title, master_name, scheduled_at
+booking.reminder_10m:
+  in_app:
+    title: "Практика скоро начнётся"
+    body: "Практика «{practice_title}» начнётся через 10 минут. Начало: {scheduled_at}. Мастер: {master_name}."
+  telegram:
+    title: "Практика скоро начнётся"
+    body: "🔔 <b>{practice_title}</b> начнётся через 10 минут!\n\n📅 {scheduled_at}\n👤 Мастер: {master_name}"
+    button_text: "Открыть практику"
+  email:
+    subject: "Практика скоро начнётся"
+    body: "«{practice_title}» начнётся через 10 минут!\n\nНачало: {scheduled_at}\nМастер: {master_name}\n\nПодробности — в приложении VELO."
+
+# variables: sender_name, topic_line_ru, topic_line_en
+support.message_received:
+  in_app:
+    title: "Сообщение в поддержку"
+    body: "{sender_name} написал(а) в поддержку.{topic_line_ru}"
+  telegram:
+    title: "Сообщение в поддержку"
+    body: "💬 Пользователь написал в поддержку.\n\n👤 {sender_name}{topic_line_ru}"
+    button_text: "Открыть обращение"
+  email:
+    subject: "Сообщение в поддержку"
+    body: "Пользователь написал в поддержку.\n\nОт: {sender_name}{topic_line_ru}"
+
+# variables: actor_name, sender_name, topic_line_ru, topic_line_en
+support.ticket_assigned:
+  in_app:
+    title: "Вам передано обращение"
+    body: "{actor_name} передал(а) вам обращение: {sender_name}{topic_line_ru}"
+  telegram:
+    title: "Вам передано обращение"
+    body: "📨 {actor_name} передал(а) вам обращение в поддержку.\n\n👤 {sender_name}{topic_line_ru}"
+    button_text: "Открыть обращение"
+  email:
+    subject: "Вам передано обращение"
+    body: "{actor_name} передал(а) вам обращение в поддержку.\n\nОт: {sender_name}{topic_line_ru}"
+
+# variables: actor_name, sender_name, topic_line_ru, topic_line_en
+support.ticket_released:
+  in_app:
+    title: "Обращение вернулось в общий список"
+    body: "{actor_name} вернул(а) обращение в общий список: {sender_name}{topic_line_ru}"
+  telegram:
+    title: "Обращение вернулось в общий список"
+    body: "↩️ {actor_name} вернул(а) обращение в общий список — его можно взять.\n\n👤 {sender_name}{topic_line_ru}"
+    button_text: "Открыть обращение"
+  email:
+    subject: "Обращение вернулось в общий список"
+    body: "{actor_name} вернул(а) обращение в общий список — его можно взять.\n\nОт: {sender_name}{topic_line_ru}"
+
+# variables: none
+support.translation_unavailable:
+  in_app:
+    title: "Ответ поддержки не доставлен"
+    body: "Поддержка ответила вам, но перевести ответ на ваш язык не получилось — сервис перевода сейчас недоступен. Сотрудник поддержки увидит это и сможет отправить ответ ещё раз."
+  telegram:
+    title: "Ответ поддержки не доставлен"
+    body: "⚠️ Поддержка ответила вам, но перевести ответ на ваш язык не получилось — сервис перевода сейчас недоступен.\n\nСотрудник поддержки увидит это и сможет отправить ответ ещё раз."
+    button_text: "Написать в поддержку"
+  email:
+    subject: "Ответ поддержки не доставлен"
+    body: "Поддержка ответила вам, но перевести ответ на ваш язык не получилось — сервис перевода сейчас недоступен.\n\nСотрудник поддержки увидит это и сможет отправить ответ ещё раз.\n\nПодробности — в приложении VELO."
+
+# variables: practice_title, master_name
+prompt.leave_review:
+  in_app:
+    title: "Как прошла практика?"
+    body: "Вы посетили «{practice_title}» с мастером {master_name}. Оставьте отзыв и помогите другим ученикам."
+  telegram:
+    title: "Как прошла практика?"
+    body: "📝 Вы посетили <b>{practice_title}</b> с {master_name}.\n\nНажмите, чтобы оставить отзыв и помочь другим ученикам."
+    button_text: "Оставить отзыв"
+  email:
+    subject: "Как прошла практика?"
+    body: "Вы посетили «{practice_title}» с мастером {master_name}.\n\nОставьте отзыв и помогите другим ученикам."
+
+# variables: practice_title
+prompt.leave_feedback:
+  in_app:
+    title: "Как прошла практика?"
+    body: "Поделитесь впечатлением о практике «{practice_title}»."
+  telegram:
+    title: "Поделитесь впечатлениями"
+    body: "📝 Как вам <b>{practice_title}</b>?\n\nВаши впечатления помогают мастерам делать практики лучше."
+    button_text: "Оставить отзыв"
+  email:
+    subject: "Поделитесь впечатлениями"
+    body: "Как вам «{practice_title}»?\n\nВаши впечатления помогают мастерам делать практики лучше.\n\nПодробности — в приложении VELO."
+
+# variables: none
+prompt.rate_support:
+  in_app:
+    title: "Как мы помогли?"
+    body: "Ваше обращение в поддержку решено. Оцените нашу помощь: это займёт пару секунд."
+  telegram:
+    title: "Как мы помогли?"
+    body: "⭐ Ваше обращение в поддержку решено.\n\nОцените, пожалуйста, нашу помощь — это займёт пару секунд."
+    button_text: "Оценить"
+  email:
+    subject: "Как мы помогли?"
+    body: "Ваше обращение в поддержку решено.\n\nОцените, пожалуйста, нашу помощь — это займёт пару секунд.\n\nПодробности — в приложении VELO."
+
+# -- System --
+
+# variables: none (title and body of the request)
+system.announcement:
+  in_app:
+    title: "{title}"
+    body: "{body}"
+  telegram:
+    title: "{title}"
+    body: "{body}"
+    button_text: "Открыть VELO"
+  email:
+    subject: "{title}"
+    body: "{body}"
+
+# -- Schools --
+
+# variables: actor_name, school_name
+school.transfer_offered:
+  in_app:
+    title: "Вам предлагают школу"
+    body: "{actor_name} предлагает вам стать куратором школы «{school_name}». Откройте приложение, чтобы принять или отклонить."
+  telegram:
+    title: "Вам предлагают школу"
+    body: "🏛 <b>{actor_name}</b> предлагает вам стать куратором школы <b>{school_name}</b>.\n\nОткройте приложение, чтобы принять или отклонить."
+    button_text: "Открыть школу"
+  email:
+    subject: "Вам предлагают школу"
+    body: "{actor_name} предлагает вам стать куратором школы «{school_name}».\n\nОткройте приложение, чтобы принять или отклонить.\n\nПодробности — в приложении VELO."
+
+# variables: actor_name, school_name
+school.transfer_accepted:
+  in_app:
+    title: "Школа передана"
+    body: "{actor_name} принял школу «{school_name}». Вы больше не её куратор."
+  telegram:
+    title: "Школа передана"
+    body: "🏛 <b>{actor_name}</b> принял школу <b>{school_name}</b>. Вы больше не её куратор."
+    button_text: "Открыть школу"
+  email:
+    subject: "Школа передана"
+    body: "{actor_name} принял школу «{school_name}». Вы больше не её куратор.\n\nПодробности — в приложении VELO."
+
+# variables: actor_name, school_name
+school.transfer_declined:
+  in_app:
+    title: "Передача отклонена"
+    body: "{actor_name} отклонил передачу школы «{school_name}». Школа осталась за вами."
+  telegram:
+    title: "Передача отклонена"
+    body: "🏛 <b>{actor_name}</b> отклонил передачу школы <b>{school_name}</b>. Школа осталась за вами."
+    button_text: "Открыть школу"
+  email:
+    subject: "Передача отклонена"
+    body: "{actor_name} отклонил передачу школы «{school_name}». Школа осталась за вами.\n\nПодробности — в приложении VELO."
+
+# variables: school_name
+school.member_removed:
+  in_app:
+    title: "Вы больше не в школе"
+    body: "Вас удалили из школы «{school_name}». Её практики больше не отображаются."
+  telegram:
+    title: "Вы больше не в школе"
+    body: "🏛 Вас удалили из школы <b>{school_name}</b>. Её практики больше не отображаются."
+    button_text: "Открыть школу"
+  email:
+    subject: "Вы больше не в школе"
+    body: "Вас удалили из школы «{school_name}». Её практики больше не отображаются.\n\nПодробности — в приложении VELO."
+
+# variables: school_name
+school.member_blocked:
+  in_app:
+    title: "Вас заблокировали в школе"
+    body: "Куратор заблокировал вас в школе «{school_name}». Её практики вам больше недоступны."
+  telegram:
+    title: "Вас заблокировали в школе"
+    body: "🏛 Куратор заблокировал вас в школе <b>{school_name}</b>. Её практики вам больше недоступны."
+    button_text: "Открыть VELO"
+  email:
+    subject: "Вас заблокировали в школе"
+    body: "Куратор заблокировал вас в школе «{school_name}». Её практики вам больше недоступны.\n\nПодробности — в приложении VELO."
+
+# variables: school_name
+school.member_unblocked:
+  in_app:
+    title: "Вас разблокировали в школе"
+    body: "Куратор снял блокировку в школе «{school_name}». Вы снова участник, её практики вам доступны."
+  telegram:
+    title: "Вас разблокировали в школе"
+    body: "🏛 Куратор снял блокировку в школе <b>{school_name}</b>. Вы снова участник, её практики вам доступны."
+    button_text: "Открыть школу"
+  email:
+    subject: "Вас разблокировали в школе"
+    body: "Куратор снял блокировку в школе «{school_name}». Вы снова участник, её практики вам доступны.\n\nПодробности — в приложении VELO."
+
+# variables: actor_name, school_name
+school.member_joined:
+  in_app:
+    title: "Новый участник школы"
+    body: "{actor_name} вступил в школу «{school_name}»."
+  telegram:
+    title: "Новый участник школы"
+    body: "🏛 <b>{actor_name}</b> вступил в школу <b>{school_name}</b>."
+    button_text: "Открыть школу"
+  email:
+    subject: "Новый участник школы"
+    body: "{actor_name} вступил в школу «{school_name}».\n\nПодробности — в приложении VELO."
+
+# variables: actor_name, school_name
+school.master_offered:
+  in_app:
+    title: "Вас приглашают вести школу"
+    body: "{actor_name} предлагает вам стать мастером школы «{school_name}». Откройте приложение, чтобы принять или отклонить."
+  telegram:
+    title: "Вас приглашают вести школу"
+    body: "🏛 <b>{actor_name}</b> предлагает вам стать мастером школы <b>{school_name}</b>.\n\nОткройте приложение, чтобы принять или отклонить."
+    button_text: "Открыть предложение"
+  email:
+    subject: "Вас приглашают вести школу"
+    body: "{actor_name} предлагает вам стать мастером школы «{school_name}».\n\nОткройте приложение, чтобы принять или отклонить.\n\nПодробности — в приложении VELO."
+
+# variables: actor_name, school_name
+school.member_demoted:
+  in_app:
+    title: "Вы больше не мастер школы"
+    body: "{actor_name} перевёл вас в ученики школы «{school_name}». Вы остаётесь в школе, но больше не ведёте в ней практики."
+  telegram:
+    title: "Вы больше не мастер школы"
+    body: "🏛 <b>{actor_name}</b> перевёл вас в ученики школы <b>{school_name}</b>.\n\nВы остаётесь в школе, но больше не ведёте в ней практики."
+    button_text: "Открыть школу"
+  email:
+    subject: "Вы больше не мастер школы"
+    body: "{actor_name} перевёл вас в ученики школы «{school_name}».\n\nВы остаётесь в школе, но больше не ведёте в ней практики.\n\nПодробности — в приложении VELO."
+
+# variables: actor_name, school_name
+school.master_verification_required:
+  in_app:
+    title: "Нужна верификация мастера"
+    body: "{actor_name} предлагает вам стать мастером школы «{school_name}». Для этого нужна верификация мастера: подайте заявку или дождитесь решения по уже поданной. Приглашение придёт после верификации."
+  telegram:
+    title: "Нужна верификация мастера"
+    body: "🏛 <b>{actor_name}</b> предлагает вам стать мастером школы <b>{school_name}</b>.\n\nДля этого нужна верификация мастера: подайте заявку или дождитесь решения по уже поданной. Приглашение придёт после верификации."
+    button_text: "Открыть заявку"
+  email:
+    subject: "Нужна верификация мастера"
+    body: "{actor_name} предлагает вам стать мастером школы «{school_name}».\n\nДля этого нужна верификация мастера: подайте заявку или дождитесь решения по уже поданной. Приглашение придёт после верификации.\n\nПодробности — в приложении VELO."
+
+# variables: actor_name, school_name
+school.master_offer_accepted:
+  in_app:
+    title: "Назначение принято"
+    body: "{actor_name} принял назначение мастером школы «{school_name}»."
+  telegram:
+    title: "Назначение принято"
+    body: "🏛 <b>{actor_name}</b> принял назначение мастером школы <b>{school_name}</b>."
+    button_text: "Открыть школу"
+  email:
+    subject: "Назначение принято"
+    body: "{actor_name} принял назначение мастером школы «{school_name}».\n\nПодробности — в приложении VELO."
+
+# variables: actor_name, school_name
+school.master_offer_declined:
+  in_app:
+    title: "Назначение отклонено"
+    body: "{actor_name} отклонил назначение мастером школы «{school_name}»."
+  telegram:
+    title: "Назначение отклонено"
+    body: "🏛 <b>{actor_name}</b> отклонил назначение мастером школы <b>{school_name}</b>."
+    button_text: "Открыть школу"
+  email:
+    subject: "Назначение отклонено"
+    body: "{actor_name} отклонил назначение мастером школы «{school_name}».\n\nПодробности — в приложении VELO."
+
+# variables: school_name, target_name
+school.master_offer_closed:
+  in_app:
+    title: "Назначение закрыто"
+    body: "{target_name} не прошёл верификацию мастера. Приглашение мастером школы «{school_name}» закрыто."
+  telegram:
+    title: "Назначение закрыто"
+    body: "🏛 <b>{target_name}</b> не прошёл верификацию мастера. Приглашение мастером школы <b>{school_name}</b> закрыто."
+    button_text: "Открыть школу"
+  email:
+    subject: "Назначение закрыто"
+    body: "{target_name} не прошёл верификацию мастера. Приглашение мастером школы «{school_name}» закрыто.\n\nПодробности — в приложении VELO."
+
+# variables: actor_name, practice_title, scheduled_at, school_name
+school.practice_created_for_master:
+  in_app:
+    title: "Куратор создал и опубликовал практику от вашего имени"
+    body: "{actor_name} создал и опубликовал от вашего имени практику «{practice_title}» ({scheduled_at}) в школе «{school_name}». Она видна в школе."
+  telegram:
+    title: "Куратор создал и опубликовал практику от вашего имени"
+    body: "🏛 <b>{actor_name}</b> создал и опубликовал от вашего имени практику <b>{practice_title}</b> ({scheduled_at}) в школе <b>{school_name}</b>.\n\nОна видна в школе."
+    button_text: "Открыть практику"
+  email:
+    subject: "Куратор создал и опубликовал практику от вашего имени"
+    body: "{actor_name} создал и опубликовал от вашего имени практику «{practice_title}» ({scheduled_at}) в школе «{school_name}».\n\nОна видна в школе.\n\nПодробности — в приложении VELO."
+
+# variables: actor_name, practice_title, scheduled_at, school_name
+school.master_practice_published:
+  in_app:
+    title: "Куратор опубликовал вашу практику"
+    body: "{actor_name} опубликовал вашу практику «{practice_title}» ({scheduled_at}) в школе «{school_name}». Она видна в школе."
+  telegram:
+    title: "Куратор опубликовал вашу практику"
+    body: "🏛 <b>{actor_name}</b> опубликовал вашу практику <b>{practice_title}</b> ({scheduled_at}) в школе <b>{school_name}</b>.\n\nОна видна в школе."
+    button_text: "Открыть практику"
+  email:
+    subject: "Куратор опубликовал вашу практику"
+    body: "{actor_name} опубликовал вашу практику «{practice_title}» ({scheduled_at}) в школе «{school_name}».\n\nОна видна в школе.\n\nПодробности — в приложении VELO."
+
+# variables: actor_name, practice_title, scheduled_at, school_name
+school.master_practice_edited:
+  in_app:
+    title: "Куратор изменил вашу практику"
+    body: "{actor_name} изменил вашу практику «{practice_title}» ({scheduled_at}) в школе «{school_name}». Проверьте, всё ли верно."
+  telegram:
+    title: "Куратор изменил вашу практику"
+    body: "🏛 <b>{actor_name}</b> изменил вашу практику <b>{practice_title}</b> ({scheduled_at}) в школе <b>{school_name}</b>.\n\nПроверьте, всё ли верно."
+    button_text: "Открыть практику"
+  email:
+    subject: "Куратор изменил вашу практику"
+    body: "{actor_name} изменил вашу практику «{practice_title}» ({scheduled_at}) в школе «{school_name}».\n\nПроверьте, всё ли верно.\n\nПодробности — в приложении VELO."
+
+# variables: actor_name, practice_title, scheduled_at, school_name
+school.master_practice_deleted:
+  in_app:
+    title: "Куратор удалил ваш черновик"
+    body: "{actor_name} удалил ваш черновик «{practice_title}» ({scheduled_at}) в школе «{school_name}». Черновик больше недоступен."
+  telegram:
+    title: "Куратор удалил ваш черновик"
+    body: "🏛 <b>{actor_name}</b> удалил ваш черновик <b>{practice_title}</b> ({scheduled_at}) в школе <b>{school_name}</b>.\n\nЧерновик больше недоступен."
+    button_text: "Открыть мои практики"
+  email:
+    subject: "Куратор удалил ваш черновик"
+    body: "{actor_name} удалил ваш черновик «{practice_title}» ({scheduled_at}) в школе «{school_name}».\n\nЧерновик больше недоступен.\n\nПодробности — в приложении VELO."
+
+# -- Master-facing --
+
+# variables: practice_title, scheduled_at
+practice.master_reminder_1h:
+  in_app:
+    title: "Ваша практика через 1 час"
+    body: "Вы ведёте практику «{practice_title}» через 1 час. Начало: {scheduled_at}."
+  telegram:
+    title: "Ваша практика через 1 час"
+    body: "⏰ Вы ведёте <b>{practice_title}</b> через 1 час.\n\n📅 {scheduled_at}"
+    button_text: "Открыть практику"
+  email:
+    subject: "Ваша практика через 1 час"
+    body: "Вы ведёте «{practice_title}» через 1 час.\n\nНачало: {scheduled_at}\n\nПодробности — в приложении VELO."
+
+# variables: participant_name, practice_title, mood, comment
+practice.checkin_received:
+  in_app:
+    title: "Новый чек-ин"
+    body: "{participant_name} отметился перед практикой «{practice_title}». {comment}"
+  telegram:
+    title: "Новый чек-ин"
+    body: "{mood} {participant_name} отметился перед практикой <b>{practice_title}</b>.\n\n{comment}"
+    button_text: "Открыть практику"
+  email:
+    subject: "Новый чек-ин"
+    body: "{mood} {participant_name} отметился перед практикой «{practice_title}».\n\n{comment}\n\nПодробности — в приложении VELO."
+
+# variables: participant_name, practice_title, rating, comment
+practice.feedback_received:
+  in_app:
+    title: "Новый отзыв"
+    body: "{participant_name} оставил отзыв о практике «{practice_title}». {comment}"
+  telegram:
+    title: "Новый отзыв"
+    body: "{rating} {participant_name} оставил отзыв о практике <b>{practice_title}</b>.\n\n{comment}"
+    button_text: "Открыть практику"
+  email:
+    subject: "Новый отзыв"
+    body: "{rating} {participant_name} оставил отзыв о практике «{practice_title}».\n\n{comment}\n\nПодробности — в приложении VELO."
+
+# variables: actor_name, practice_title, school_name
+school.practice_published:
+  in_app:
+    title: "Новая практика в школе"
+    body: "{actor_name} опубликовал практику «{practice_title}» в школе «{school_name}»."
+  telegram:
+    title: "Новая практика в школе"
+    body: "📣 {actor_name} опубликовал практику <b>{practice_title}</b> в школе «{school_name}»."
+    button_text: "Открыть практику"
+  email:
+    subject: "Новая практика в школе"
+    body: "{actor_name} опубликовал практику «{practice_title}» в школе «{school_name}».\n\nПодробности — в приложении VELO."
+
+# -- Chat baseline (pass-through: the messaging engine supplies title/body) --
+
+msg.participant_message:
+  in_app:
+    title: "{title}"
+    body: "{body}"
+  telegram:
+    title: "{title}"
+    body: "{body}"
+
+msg.support_message:
+  in_app:
+    title: "{title}"
+    body: "{body}"
+  telegram:
+    title: "{title}"
+    body: "{body}"
+
+msg.thread_closed:
+  in_app:
+    title: "{title}"
+    body: "{body}"
+  telegram:
+    title: "{title}"
+    body: "{body}"
+
+# -- E-mail only types (BE-268, 29.11). PROVISIONAL KEYS: the contract `texts` is not written yet --
+
+# variables: code
+login.email_code.verify:
+  email:
+    subject: "Код подтверждения почты"
+    body: "Ваш код: {code}\n\nВведите его в VELO, чтобы подтвердить адрес почты.\n\nЕсли вы не запрашивали код, просто проигнорируйте это письмо. Никому не сообщайте код."
+
+# variables: code
+login.email_code.reset:
+  email:
+    subject: "Сброс пароля"
+    body: "Код для сброса пароля: {code}\n\nВведите его в VELO, чтобы задать новый пароль.\n\nЕсли вы не просили сбросить пароль, проигнорируйте письмо — пароль не изменится. Никому не сообщайте код."
+
+# variables: code, link_label
+login.email_code.link:
+  email:
+    subject: "Привязка: {link_label}"
+    body: "Код для привязки к вашей учётной записи ({link_label}): {code}\n\nВведите его в VELO, чтобы подтвердить привязку.\n\nЕсли это были не вы, проигнорируйте письмо — ничего не будет привязано. Никому не сообщайте код."
+
+# variables: code
+login.email_code.sign_in:
+  email:
+    subject: "Код для входа"
+    body: "Ваш код для входа: {code}\n\nВведите его в VELO, чтобы войти.\n\nЕсли вы не пытались войти, проигнорируйте письмо. Никому не сообщайте код."
+
+# variables: none
+account.password_changed:
+  email:
+    subject: "Пароль изменён"
+    body: "Пароль вашей учётной записи в VELO был изменён.\n\nЕсли это сделали вы, больше ничего делать не нужно.\n\nЕсли нет, срочно сбросьте пароль и напишите в поддержку."
+
+# variables: none
+account.already_exists:
+  email:
+    subject: "У вас уже есть учётная запись"
+    body: "Кто-то (возможно, вы) пытался зарегистрироваться в VELO с этим адресом почты, но учётная запись с ним уже есть.\n\nЧтобы войти, используйте свой пароль. Если вы его забыли, сбросьте пароль на экране входа.\n\nЕсли регистрацию начали не вы, просто проигнорируйте письмо."
+
+# variables: new_address
+account.email_changed:
+  email:
+    subject: "Адрес почты учётной записи изменён"
+    body: "Адрес почты вашей учётной записи в VELO изменён. Новый адрес: {new_address:mask_email}\n\nПисьма теперь будут приходить на новый адрес.\n\nЕсли это были не вы, срочно напишите в поддержку."
+
+# variables: none
+account.telegram_linked:
+  email:
+    subject: "Telegram привязан к вашей учётной записи"
+    body: "К вашей учётной записи в VELO привязан аккаунт Telegram.\n\nЕсли это сделали вы, больше ничего делать не нужно.\n\nЕсли нет, срочно напишите в поддержку."
