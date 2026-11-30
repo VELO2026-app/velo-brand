@@ -119,7 +119,7 @@ waitlist.spot_available:
 waitlist.expired:
   in_app:
     title: "Waitlist hold expired"
-    body: "You did not confirm your place for “{practice_title}” in time -- the hold has expired."
+    body: "You did not confirm your place for “{practice_title}” in time — the hold has expired."
   telegram:
     title: "Waitlist expired"
     body: "⏳ Your waitlist entry for <b>{practice_title}</b> has expired.\n\n📅 {scheduled_at}"
@@ -134,7 +134,7 @@ waitlist.expired:
 master.verified:
   in_app:
     title: "Master profile enabled"
-    body: "Your master profile is now enabled -- you can create practices."
+    body: "Your master profile is now enabled — you can create practices."
   telegram:
     title: "Master profile enabled"
     body: "🎉 Your master profile is now enabled.\n\nYou can now create practices."
@@ -147,7 +147,7 @@ master.verified:
 master.rejected:
   in_app:
     title: "Application rejected"
-    body: "Your master application was not approved -- you can submit a new one. Reason: {reason}"
+    body: "Your master application was not approved — you can submit a new one. Reason: {reason}"
   telegram:
     title: "Application rejected"
     body: "Your master application was not approved.\n\nReason: {reason}\n\nYou can submit a new application."
@@ -160,7 +160,7 @@ master.rejected:
 master.application_received:
   in_app:
     title: "New master application"
-    body: "{applicant_name} applied for a master profile -- review needed."
+    body: "{applicant_name} applied for a master profile — review needed."
   telegram:
     title: "New master application"
     body: "📨 A new master application has been submitted.\n\n👤 {applicant_name}"
@@ -173,7 +173,7 @@ master.application_received:
 master.application_submitted:
   in_app:
     title: "Application submitted"
-    body: "Your master application has been received -- we will review it and let you know the decision."
+    body: "Your master application has been received — we will review it and let you know the decision."
   telegram:
     title: "Application submitted"
     body: "📨 Your master application has been received.\n\nWe will review it and let you know the decision."
@@ -186,14 +186,14 @@ master.application_submitted:
 master.suspended:
   in_app:
     title: "Master status suspended"
-    body: "Your master profile is suspended -- you cannot create practices right now. Your data is kept. If this is a mistake, please contact support."
+    body: "Your master profile is suspended — you cannot create practices right now. Your data is kept. If this is a mistake, please contact support."
   telegram:
     title: "Master status suspended"
     body: "⏸ Your master profile is suspended -- you cannot create practices right now.\n\nYour data is kept. If this is a mistake, please contact support."
     button_text: "Contact support"
   email:
     subject: "Master status suspended"
-    body: "Your master profile is suspended -- you cannot create practices right now.\n\nYour data is kept. If this is a mistake, please contact support.\n\nDetails are in the VELO app."
+    body: "Your master profile is suspended — you cannot create practices right now.\n\nYour data is kept. If this is a mistake, please contact support.\n\nDetails are in the VELO app."
 
 # -- Wallet --
 
