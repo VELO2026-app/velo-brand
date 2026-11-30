@@ -1,5 +1,36 @@
 # Changelog
 
+## 0.4.0 (prepared; the tag waits for the owner)
+
+FE-280 (https://linear.app/velo-space/issue/FE-280): the message templates of VELO move out
+of velo's `comms-profile/templates/` into this package, as comms 4.4 reads them (the `texts`
+slot, catalogue `comms/`; velo BE-268). The look is not touched: `skin/` is the 0.3.1 one,
+contract stays `2.4`, so the pin in velo's `.github/brand-skins.json` does not have to move.
+
+- New package `texts/` (`primer-package.yaml`: schema 1, contract "1.0"; `README.md`).
+- `texts/comms/{ru,en,uk}.yaml`: 56 keys each. The 48 human types of `types.yaml` with
+  `in_app` (title, body), `telegram` (title, body, button_text) and `email` (subject, body);
+  the three `msg.*` chat types as pass-through (`in_app`, `telegram`); five e-mail only types:
+  `login.email_code` (one letter for all four purposes: comms has one template per type),
+  `account.exists`, `account.password_changed`, `account.telegram_linked` (velo's own, BE-271/272;
+  ru and en are the profile's words) and `account.email_changed` (BE-270, not sent yet).
+- ru and en `telegram` are the profile's sheets word for word (checked leaf by leaf against
+  deploy-machine dc5ba0c5).
+  `prompt.leave_review` gets a button (the old sheets had none). New: the whole uk sheet (the
+  profile never had one), the `in_app` words (they were strings in velo's backend code, BE-269;
+  ru is that wording turned into variables, en and uk are translations), the `email` texts.
+- Variables per type are the ones velo sends today (backend code, 29.11); the comment above each
+  type lists them. `support.*` sheets name the topic line per language (`{topic_line_ru}`,
+  `{topic_line_en}`): velo sends no `topic_line_uk`, so uk uses `{topic_line_en}`.
+- **To confirm against the contract `texts` (BE-268, not written yet):** the key and variables of
+  `account.email_changed`, and the variables of `login.email_code` (`code`, `link_label`,
+  `expires_minutes`, as comms 4.4 sends them).
+
+**Order of release.** Needs comms >= 4.4 (templates from the brand package, `comms validate
+--texts`) and the velo of BE-268 (mount of `comms/`, a profile with no `templates/`). A velo
+without it ignores `texts/`. Tag `v0.4.0` on this `main` when both are in; then the passport
+gets the `texts` package at this tag.
+
 ## 0.3.1
 
 FE-278 (https://linear.app/velo-space/issue/FE-278), owner's decisions 26.11:

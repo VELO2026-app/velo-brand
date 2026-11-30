@@ -1,0 +1,4 @@
+# A VELO texts package: data only (slot `texts`, velo tz-i18n.md section 7.4).
+# Languages: ru, en, uk (one comms/<lang>.yaml each).
+schema: 1
+contract: "1.0"
