@@ -686,52 +686,34 @@ msg.thread_closed:
     title: "{title}"
     body: "{body}"
 
-# -- E-mail only types (BE-268, 29.11). PROVISIONAL KEYS: the contract `texts` is not written yet --
+# -- E-mail only types: the sign-in code (ONE letter for every purpose) and the account notices --
 
-# variables: code
-login.email_code.verify:
+# variables: code, link_label, expires_minutes, purpose
+login.email_code:
   email:
-    subject: "Your email confirmation code"
-    body: "Your code: {code}\n\nEnter it in VELO to confirm your email address.\n\nIf you did not ask for a code, just ignore this letter. Never tell the code to anyone."
+    subject: "Your VELO verification code"
+    body: "Your code: {code}\n{link_label}\n\nEnter it in VELO to continue. The code is valid for {expires_minutes} minutes.\n\nIf you did not ask for a code, just ignore this letter. Never tell the code to anyone."
 
-# variables: code
-login.email_code.reset:
+# variables: none
+account.exists:
   email:
-    subject: "Reset your password"
-    body: "Your password reset code: {code}\n\nEnter it in VELO to set a new password.\n\nIf you did not ask to reset your password, ignore this letter — your password stays the same. Never tell the code to anyone."
-
-# variables: code, link_label
-login.email_code.link:
-  email:
-    subject: "Link: {link_label}"
-    body: "Your code to link {link_label} to your account: {code}\n\nEnter it in VELO to confirm the link.\n\nIf this was not you, ignore this letter — nothing will be linked. Never tell the code to anyone."
-
-# variables: code
-login.email_code.sign_in:
-  email:
-    subject: "Your sign-in code"
-    body: "Your sign-in code: {code}\n\nEnter it in VELO to sign in.\n\nIf you did not try to sign in, ignore this letter. Never tell the code to anyone."
+    subject: "You already have a VELO account"
+    body: "Someone has just tried to sign up to VELO with this address, and it already has an account.\n\nIf it was you, sign in. If you forgot the password, reset it on the sign-in screen.\n\nIf it was not you, you can ignore this letter: nothing has changed."
 
 # variables: none
 account.password_changed:
   email:
-    subject: "Your password was changed"
-    body: "The password of your VELO account was changed.\n\nIf you did this, you need to do nothing more.\n\nIf you did not, reset your password right away and contact support."
+    subject: "Your VELO password was changed"
+    body: "The password of your VELO account has just been changed, and every session of the account was closed.\n\nIf it was not you, reset the password now on the sign-in screen."
 
-# variables: none
-account.already_exists:
+# variables: telegram_label
+account.telegram_linked:
   email:
-    subject: "You already have an account"
-    body: "Someone (possibly you) tried to sign up for VELO with this email address, but an account with it already exists.\n\nTo sign in, use your password. If you forgot it, reset it on the sign-in screen.\n\nIf you did not start the sign-up, just ignore this letter."
+    subject: "Telegram was linked to your VELO account"
+    body: "{telegram_label} has just been linked to your VELO account and can now sign in to it.\n\nIf it was not you, sign in, remove this Telegram in your profile and change your password."
 
 # variables: new_address
 account.email_changed:
   email:
     subject: "Your account email address was changed"
     body: "The email address of your VELO account was changed. New address: {new_address:mask_email}\n\nLetters will now go to the new address.\n\nIf this was not you, contact support right away."
-
-# variables: none
-account.telegram_linked:
-  email:
-    subject: "Telegram linked to your account"
-    body: "A Telegram account was linked to your VELO account.\n\nIf you did this, you need to do nothing more.\n\nIf you did not, contact support right away."

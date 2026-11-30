@@ -29,12 +29,16 @@ Since comms 4.4 the velo profile (`comms-profile/`) holds the types only; the wo
 - Every human type has all three channels. The chat types `msg.*` are pass-through
   (`{title}`, `{body}`: the messaging engine supplies the words) and have `in_app` and
   `telegram` only.
-- E-mail only types: the code letters `login.email_code.<purpose>` (`verify`, `reset`,
-  `link`, `sign_in`; the `link` letter names what is linked in `{link_label}`) and the
-  notices `account.password_changed`, `account.already_exists`, `account.email_changed`
-  (the new address as `{new_address:mask_email}`: `anna.k@example.com` -> `a***@e***.com`),
-  `account.telegram_linked`. **These keys are provisional**: velo's contract `texts`
-  (BE-268) names the types and their variables, and a rename is a key change here.
+- E-mail only types: `login.email_code` -- the code letter, **one text for all four purposes**
+  (`verify`, `reset`, `link`, `sign_in`): comms sends one template of the type for all of them and a
+  template cannot branch, so the words are neutral. Its variables are `{code}`, `{expires_minutes}`
+  and `{link_label}` (empty except for a link, otherwise "Telegram @anna": it stands on its own
+  line under the code); and the account notices `account.exists`, `account.password_changed`,
+  `account.telegram_linked` (`{telegram_label}`) -- velo's own types (BE-271, BE-272), their ru and en
+  words are the profile's -- and `account.email_changed` (the new address as
+  `{new_address:mask_email}`: `anna.k@example.com` -> `a***@e***.com`), the one velo does not send yet
+  (BE-270): its key is the one FE-280 names, the rest of its form is still to be confirmed with the
+  contract `texts` (BE-268).
 - Format: Python `{name}`, no filters. A name velo does not send for the type is printed as
   the placeholder itself, so each type's comment in the sheets lists the variables velo sends
   (from the backend code of 29.11; `{title}`/`{body}` of the request for
