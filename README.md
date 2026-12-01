@@ -22,7 +22,9 @@ v0.2.0 (contract 2.2, velo with FE-251 and later), v0.3.0 (contract 2.4, velo
 with FE-278 and later: the weight tokens `velo.fw.medium` and `velo.fw.bold`
 and the preload of the regular face only), v0.3.1 (contract 2.4, velo with the
 heading weight token `velo.fw.heading`, velo PR #240), v0.4.0 (adds `texts/`; `skin/`
-is the 0.3.1 one, contract 2.4; needs comms >= 4.4 and the velo of BE-268, see below):
+is the 0.3.1 one, contract 2.4; needs comms >= 4.4 and the velo of BE-268, see below),
+v0.4.1 (texts only: the unsubscribe line in the e-mail of the five mailings; needs the velo of BE-276,
+see CHANGELOG):
 
 ```yaml
 packages:

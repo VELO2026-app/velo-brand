@@ -24,7 +24,7 @@ Since comms 4.4 the velo profile (`comms-profile/`) holds the types only; the wo
 |---|---|---|
 | `in_app` | `title`, `body` | the bell; plain text |
 | `telegram` | `title`, `body`, `button_text` | `<b>` is the only markup; comms escapes the variables |
-| `email` | `subject`, `body` | plain text; no links (comms composes no HTML) |
+| `email` | `subject`, `body` | plain text; no literal links (comms composes no HTML); the one link is `{unsubscribe_url}` |
 
 - Every human type has all three channels. The chat types `msg.*` are pass-through
   (`{title}`, `{body}`: the messaging engine supplies the words) and have `in_app` and
@@ -44,7 +44,13 @@ Since comms 4.4 the velo profile (`comms-profile/`) holds the types only; the wo
   (from the backend code of 29.11; `{title}`/`{body}` of the request for
   `system.announcement`).
 - YAML trap: a value with braces must be quoted. Every string is double-quoted here.
-- No domains or links in any text (comms checks profile data for them).
+- No domains or literal links in any text (comms checks profile data for them); the one link is the
+  variable `{unsubscribe_url}` of the mailings, below.
+- Mailings: the e-mail of `system.announcement`, `school.practice_published`, `prompt.leave_review`,
+  `prompt.leave_feedback` and `prompt.rate_support` ends with a line that links to the app's notification settings,
+  `Unsubscribe from emails like this: {unsubscribe_url}` (ru and uk the same, in their words). `{unsubscribe_url}` is velo's
+  variable (BE-276: `<app>/open/notification_settings`); no other type has it, and `in_app` and `telegram` do not
+  use it.
 - The telegram `ru` and `en` texts are the ones `comms-profile/templates/` held, word for
   word; `uk` is new (the profile had no uk sheet), as are the `in_app`
   (bell: the words that were written into velo's backend code) and `email` texts.
