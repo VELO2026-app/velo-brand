@@ -19,7 +19,10 @@
 # in its comment (taken from backend code, 29.11).
 # YAML TRAP: a value with {braces} must be quoted -- a bare `body: {title}` is a
 # flow mapping, not a string. Every string here is double-quoted.
-# No external domains and no links anywhere (comms fence over profile data).
+# No external domains and no literal links anywhere (comms fence over profile data).
+# The one link is a variable: `{unsubscribe_url}`, velo's, in the email of the five
+# mailings (system.announcement, school.practice_published, prompt.leave_review,
+# prompt.leave_feedback, prompt.rate_support): the app's notification settings.
 # =============================================================================
 
 # -- Bookings, practices, waitlist --
@@ -329,7 +332,7 @@ support.translation_unavailable:
     subject: "Ответ поддержки не доставлен"
     body: "Поддержка ответила вам, но перевести ответ на ваш язык не получилось — сервис перевода сейчас недоступен.\n\nСотрудник поддержки увидит это и сможет отправить ответ ещё раз.\n\nПодробности — в приложении VELO."
 
-# variables: practice_title, master_name
+# variables: practice_title, master_name, unsubscribe_url
 prompt.leave_review:
   in_app:
     title: "Как прошла практика?"
@@ -340,9 +343,9 @@ prompt.leave_review:
     button_text: "Оставить отзыв"
   email:
     subject: "Как прошла практика?"
-    body: "Вы посетили «{practice_title}».\n\nМастер: {master_name}\n\nОставьте отзыв и помогите другим ученикам."
+    body: "Вы посетили «{practice_title}».\n\nМастер: {master_name}\n\nОставьте отзыв и помогите другим ученикам.\n\nОтписаться от таких писем: {unsubscribe_url}"
 
-# variables: practice_title
+# variables: practice_title, unsubscribe_url
 prompt.leave_feedback:
   in_app:
     title: "Как прошла практика?"
@@ -353,9 +356,9 @@ prompt.leave_feedback:
     button_text: "Оставить отзыв"
   email:
     subject: "Поделитесь впечатлениями"
-    body: "Как вам «{practice_title}»?\n\nВаши впечатления помогают мастерам делать практики лучше.\n\nПодробности — в приложении VELO."
+    body: "Как вам «{practice_title}»?\n\nВаши впечатления помогают мастерам делать практики лучше.\n\nПодробности — в приложении VELO.\n\nОтписаться от таких писем: {unsubscribe_url}"
 
-# variables: none
+# variables: unsubscribe_url
 prompt.rate_support:
   in_app:
     title: "Как мы помогли?"
@@ -366,11 +369,11 @@ prompt.rate_support:
     button_text: "Оценить"
   email:
     subject: "Как мы помогли?"
-    body: "Ваше обращение в поддержку решено.\n\nОцените, пожалуйста, нашу помощь — это займёт пару секунд.\n\nПодробности — в приложении VELO."
+    body: "Ваше обращение в поддержку решено.\n\nОцените, пожалуйста, нашу помощь — это займёт пару секунд.\n\nПодробности — в приложении VELO.\n\nОтписаться от таких писем: {unsubscribe_url}"
 
 # -- System --
 
-# variables: none (title and body of the request)
+# variables: unsubscribe_url; title and body of the request
 system.announcement:
   in_app:
     title: "{title}"
@@ -381,7 +384,7 @@ system.announcement:
     button_text: "Открыть VELO"
   email:
     subject: "{title}"
-    body: "{body}"
+    body: "{body}\n\nОтписаться от таких писем: {unsubscribe_url}"
 
 # -- Schools --
 
@@ -647,7 +650,7 @@ practice.feedback_received:
     subject: "Новый отзыв"
     body: "{rating} {participant_name} оставил отзыв о практике «{practice_title}».\n\n{comment}\n\nПодробности — в приложении VELO."
 
-# variables: actor_name, practice_title, school_name
+# variables: actor_name, practice_title, school_name, unsubscribe_url
 school.practice_published:
   in_app:
     title: "Новая практика в школе"
@@ -658,7 +661,7 @@ school.practice_published:
     button_text: "Открыть практику"
   email:
     subject: "Новая практика в школе"
-    body: "{actor_name} опубликовал практику «{practice_title}» в школе «{school_name}».\n\nПодробности — в приложении VELO."
+    body: "{actor_name} опубликовал практику «{practice_title}» в школе «{school_name}».\n\nПодробности — в приложении VELO.\n\nОтписаться от таких писем: {unsubscribe_url}"
 
 # -- Chat baseline (pass-through: the messaging engine supplies title/body) --
 

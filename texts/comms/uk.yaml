@@ -19,7 +19,10 @@
 # in its comment (taken from backend code, 29.11).
 # YAML TRAP: a value with {braces} must be quoted -- a bare `body: {title}` is a
 # flow mapping, not a string. Every string here is double-quoted.
-# No external domains and no links anywhere (comms fence over profile data).
+# No external domains and no literal links anywhere (comms fence over profile data).
+# The one link is a variable: `{unsubscribe_url}`, velo's, in the email of the five
+# mailings (system.announcement, school.practice_published, prompt.leave_review,
+# prompt.leave_feedback, prompt.rate_support): the app's notification settings.
 # =============================================================================
 
 # -- Bookings, practices, waitlist --
@@ -329,7 +332,7 @@ support.translation_unavailable:
     subject: "Відповідь підтримки не доставлено"
     body: "Підтримка відповіла вам, але перекласти відповідь вашою мовою не вдалося — сервіс перекладу зараз недоступний.\n\nСпівробітник підтримки побачить це й зможе надіслати відповідь ще раз.\n\nПодробиці — у застосунку VELO."
 
-# variables: practice_title, master_name
+# variables: practice_title, master_name, unsubscribe_url
 prompt.leave_review:
   in_app:
     title: "Як минула практика?"
@@ -340,9 +343,9 @@ prompt.leave_review:
     button_text: "Залишити відгук"
   email:
     subject: "Як минула практика?"
-    body: "Ви відвідали «{practice_title}».\n\nМайстер: {master_name}\n\nЗалиште відгук і допоможіть іншим учням."
+    body: "Ви відвідали «{practice_title}».\n\nМайстер: {master_name}\n\nЗалиште відгук і допоможіть іншим учням.\n\nВідписатися від таких листів: {unsubscribe_url}"
 
-# variables: practice_title
+# variables: practice_title, unsubscribe_url
 prompt.leave_feedback:
   in_app:
     title: "Як минула практика?"
@@ -353,9 +356,9 @@ prompt.leave_feedback:
     button_text: "Залишити відгук"
   email:
     subject: "Поділіться враженнями"
-    body: "Як вам «{practice_title}»?\n\nВаші враження допомагають майстрам робити практики кращими.\n\nПодробиці — у застосунку VELO."
+    body: "Як вам «{practice_title}»?\n\nВаші враження допомагають майстрам робити практики кращими.\n\nПодробиці — у застосунку VELO.\n\nВідписатися від таких листів: {unsubscribe_url}"
 
-# variables: none
+# variables: unsubscribe_url
 prompt.rate_support:
   in_app:
     title: "Як ми допомогли?"
@@ -366,11 +369,11 @@ prompt.rate_support:
     button_text: "Оцінити"
   email:
     subject: "Як ми допомогли?"
-    body: "Ваше звернення в підтримку розв'язано.\n\nОцініть, будь ласка, нашу допомогу — це займе пару секунд.\n\nПодробиці — у застосунку VELO."
+    body: "Ваше звернення в підтримку розв'язано.\n\nОцініть, будь ласка, нашу допомогу — це займе пару секунд.\n\nПодробиці — у застосунку VELO.\n\nВідписатися від таких листів: {unsubscribe_url}"
 
 # -- System --
 
-# variables: none (title and body of the request)
+# variables: unsubscribe_url; title and body of the request
 system.announcement:
   in_app:
     title: "{title}"
@@ -381,7 +384,7 @@ system.announcement:
     button_text: "Відкрити VELO"
   email:
     subject: "{title}"
-    body: "{body}"
+    body: "{body}\n\nВідписатися від таких листів: {unsubscribe_url}"
 
 # -- Schools --
 
@@ -647,7 +650,7 @@ practice.feedback_received:
     subject: "Новий відгук"
     body: "{rating} {participant_name} залишив відгук про практику «{practice_title}».\n\n{comment}\n\nПодробиці — у застосунку VELO."
 
-# variables: actor_name, practice_title, school_name
+# variables: actor_name, practice_title, school_name, unsubscribe_url
 school.practice_published:
   in_app:
     title: "Нова практика в школі"
@@ -658,7 +661,7 @@ school.practice_published:
     button_text: "Відкрити практику"
   email:
     subject: "Нова практика в школі"
-    body: "{actor_name} опублікував практику «{practice_title}» у школі «{school_name}».\n\nПодробиці — у застосунку VELO."
+    body: "{actor_name} опублікував практику «{practice_title}» у школі «{school_name}».\n\nПодробиці — у застосунку VELO.\n\nВідписатися від таких листів: {unsubscribe_url}"
 
 # -- Chat baseline (pass-through: the messaging engine supplies title/body) --
 

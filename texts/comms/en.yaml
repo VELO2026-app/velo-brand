@@ -19,7 +19,10 @@
 # in its comment (taken from backend code, 29.11).
 # YAML TRAP: a value with {braces} must be quoted -- a bare `body: {title}` is a
 # flow mapping, not a string. Every string here is double-quoted.
-# No external domains and no links anywhere (comms fence over profile data).
+# No external domains and no literal links anywhere (comms fence over profile data).
+# The one link is a variable: `{unsubscribe_url}`, velo's, in the email of the five
+# mailings (system.announcement, school.practice_published, prompt.leave_review,
+# prompt.leave_feedback, prompt.rate_support): the app's notification settings.
 # =============================================================================
 
 # -- Bookings, practices, waitlist --
@@ -329,7 +332,7 @@ support.translation_unavailable:
     subject: "Support reply not delivered"
     body: "Support has replied to you, but the reply could not be translated into your language — the translation service is unavailable right now.\n\nThe support agent will see this and can send the reply again.\n\nDetails are in the VELO app."
 
-# variables: practice_title, master_name
+# variables: practice_title, master_name, unsubscribe_url
 prompt.leave_review:
   in_app:
     title: "How was your practice?"
@@ -340,9 +343,9 @@ prompt.leave_review:
     button_text: "Leave a review"
   email:
     subject: "How was your practice?"
-    body: "You attended “{practice_title}” with {master_name}.\n\nLeave a review and help other students."
+    body: "You attended “{practice_title}” with {master_name}.\n\nLeave a review and help other students.\n\nUnsubscribe from emails like this: {unsubscribe_url}"
 
-# variables: practice_title
+# variables: practice_title, unsubscribe_url
 prompt.leave_feedback:
   in_app:
     title: "How was your practice?"
@@ -353,9 +356,9 @@ prompt.leave_feedback:
     button_text: "Leave feedback"
   email:
     subject: "Share your feedback"
-    body: "How was “{practice_title}”?\n\nYour feedback helps masters improve their practices.\n\nDetails are in the VELO app."
+    body: "How was “{practice_title}”?\n\nYour feedback helps masters improve their practices.\n\nDetails are in the VELO app.\n\nUnsubscribe from emails like this: {unsubscribe_url}"
 
-# variables: none
+# variables: unsubscribe_url
 prompt.rate_support:
   in_app:
     title: "How did we do?"
@@ -366,11 +369,11 @@ prompt.rate_support:
     button_text: "Rate"
   email:
     subject: "How did we do?"
-    body: "Your support request has been resolved.\n\nPlease rate our help — it takes a couple of seconds.\n\nDetails are in the VELO app."
+    body: "Your support request has been resolved.\n\nPlease rate our help — it takes a couple of seconds.\n\nDetails are in the VELO app.\n\nUnsubscribe from emails like this: {unsubscribe_url}"
 
 # -- System --
 
-# variables: none (title and body of the request)
+# variables: unsubscribe_url; title and body of the request
 system.announcement:
   in_app:
     title: "{title}"
@@ -381,7 +384,7 @@ system.announcement:
     button_text: "Open VELO"
   email:
     subject: "{title}"
-    body: "{body}"
+    body: "{body}\n\nUnsubscribe from emails like this: {unsubscribe_url}"
 
 # -- Schools --
 
@@ -647,7 +650,7 @@ practice.feedback_received:
     subject: "New review"
     body: "{rating} {participant_name} left a review of “{practice_title}”.\n\n{comment}\n\nDetails are in the VELO app."
 
-# variables: actor_name, practice_title, school_name
+# variables: actor_name, practice_title, school_name, unsubscribe_url
 school.practice_published:
   in_app:
     title: "New practice in your school"
@@ -658,7 +661,7 @@ school.practice_published:
     button_text: "Open practice"
   email:
     subject: "New practice in your school"
-    body: "{actor_name} published “{practice_title}” in “{school_name}”.\n\nDetails are in the VELO app."
+    body: "{actor_name} published “{practice_title}” in “{school_name}”.\n\nDetails are in the VELO app.\n\nUnsubscribe from emails like this: {unsubscribe_url}"
 
 # -- Chat baseline (pass-through: the messaging engine supplies title/body) --
 
