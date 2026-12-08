@@ -6,8 +6,8 @@ version an instance shows is in its passport. Same layout as `goodo-brand`.
 
 ```
 skin/       the look -- slot packages.skin of velo (apply: build)
-texts/      (later) terminology overlays -- slot texts of velo (FE-133)
-seeds/      (later) demo data (BE-232)
+texts/      the message templates, comms/{ru,en,uk}.yaml -- slot texts of velo (FE-280)
+seeds/      demo data, the sets demo and loadtest -- slot seeds of velo (BE-232)
 fonts-src/  sources of the VELO Marmelad fonts (TTF, SFD, OFL.txt); not part of
             any package
 tools/      subset-fonts.sh -- builds skin/assets/fonts/*.woff2 from fonts-src/
@@ -24,12 +24,14 @@ and the preload of the regular face only), v0.3.1 (contract 2.4, velo with the
 heading weight token `velo.fw.heading`, velo PR #240), v0.4.0 (adds `texts/`; `skin/`
 is the 0.3.1 one, contract 2.4; needs comms >= 4.4 and the velo of BE-268, see below),
 v0.4.1 (texts only: the unsubscribe line in the e-mail of the five mailings; needs the velo of BE-276,
-see CHANGELOG):
+see CHANGELOG), v0.5.0 (adds `seeds/`; `skin/` and `texts/` are the 0.4.1 ones; the sets are read by a velo with
+the slot `seeds`, BE-232):
 
 ```yaml
 packages:
   skin:  { repo: git@github.com:VELO2026-app/velo-brand.git, version: X.Y.Z, subpath: skin }
   texts: { repo: git@github.com:VELO2026-app/velo-brand.git, version: X.Y.Z, subpath: texts }  # 0.4.0 and later
+  seeds: { repo: git@github.com:VELO2026-app/velo-brand.git, version: X.Y.Z, subpath: seeds }  # 0.5.0 and later
 ```
 
 The repository is public; the machine reads it with the deploy key of its

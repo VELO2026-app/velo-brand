@@ -1,0 +1,3 @@
+# A VELO seeds package: data only (slot `seeds`, velo BE-232).
+schema: 1
+contract: "1.0"

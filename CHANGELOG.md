@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.5.0 (prepared; the tag waits for the owner)
+
+FE-372 (https://linear.app/velo-space/issue/FE-372), the brand's half of BE-232: **the demo data of VELO moves
+into this repository.** `skin/` and `texts/` are the 0.4.1 ones.
+
+- New package `seeds/` (`primer-package.yaml`: schema 1, contract "1.0"; `README.md`).
+- `seeds/loadtest.json` is velo `backend/scripts/seed_profiles/11102026-loadtest.json` byte for byte (velo
+  deploy-machine 25260a76).
+- `seeds/demo.json` is `02102026-demo.json` without the key `currency` of its three paid practices (three lines
+  removed, nothing reformatted). With velo BE-295 an instance has one currency, from its passport, and the package
+  check refuses the key. A velo before BE-295 seeds the same data: it takes `eur` when the key is absent.
+- The `_notes` of both sets still name the old profiles.
+- Needs a velo with the slot `seeds` (BE-232, profiles `demo` and `loadtest`). A velo without it has no use for
+  the package. The passport takes `seeds` from this tag; the other slots may stay where they are.
+
 ## 0.4.1 (prepared; the tag waits for the owner)
 
 FE-280, tail (https://linear.app/velo-space/issue/FE-280): the unsubscribe line in the e-mail of the
