@@ -686,11 +686,6 @@
       },
       "48": {
         "$value": "48px"
-      },
-      "dashboard": {
-        "action": {
-          "$value": "{velo.fs.20}"
-        }
       }
     },
     "fw": {
@@ -708,6 +703,13 @@
       "entry": {
         "scale": {
           "$value": "1.15"
+        }
+      }
+    },
+    "dashboard": {
+      "action": {
+        "fs": {
+          "$value": "{velo.fs.20}"
         }
       }
     }

@@ -5,7 +5,7 @@
 FE-376 (https://linear.app/velo-space/issue/FE-376): **the Zoom and Check-in labels of the dashboards are 20 px
 again.** `skin/` only; the contract is `2.8`. `texts/` is the 0.4.1 one, `seeds/` the 0.5.0 one.
 
-- New `velo.fs.dashboard.action` = `{velo.fs.20}` (DSGN-48: the golden dashboard buttons are Bold 20/23). velo drew
+- New `velo.dashboard.action.fs` = `{velo.fs.20}` (DSGN-48: the golden dashboard buttons are Bold 20/23). velo drew
   them at 14 on both skins since FE-300.
 - Needs velo from the PR of FE-376 (contract `2.8`). An older velo refuses the package, so the instance's passport
   takes this tag after velo is rolled out.
