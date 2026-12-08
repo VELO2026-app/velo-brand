@@ -6,7 +6,7 @@ of `frontend/public/` (icons, `bg/`, `onboarding/`). The font is VELO Marmelad
 (since 0.3.0, FE-278).
 
 ```
-primer-package.yaml          schema: 1, contract: "2.4"
+primer-package.yaml          schema: 1, contract: "2.8"
 tokens/brand.tokens.json     $extensions["velo-skin"]: displayName, shortName,
                              themeColor, backgroundColor, fonts,
                              contrastExceptions, supportEmail
@@ -17,6 +17,11 @@ assets/                      logos, mandalas, favicon, PWA icons;
 LICENSE                      SIL OFL 1.1 of VELO Marmelad (the shipped font)
                              and the scope of that license
 ```
+
+## Dashboard action label (velo FE-376)
+
+`velo.dashboard.action.fs` = `{velo.fs.20}`: the Zoom and Check-in labels of the two dashboards are 20 px, as on
+the golden frames (DSGN-48). velo's core keeps 14. It is the only token of contract 2.8 this package sets.
 
 ## Font: VELO Marmelad (FE-278)
 

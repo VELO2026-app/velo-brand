@@ -705,6 +705,13 @@
           "$value": "1.15"
         }
       }
+    },
+    "dashboard": {
+      "action": {
+        "fs": {
+          "$value": "{velo.fs.20}"
+        }
+      }
     }
   },
   "bare": {
