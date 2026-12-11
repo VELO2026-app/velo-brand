@@ -650,6 +650,19 @@ practice.feedback_received:
     subject: "Новый отзыв"
     body: "{rating} {participant_name} оставил отзыв о практике «{practice_title}».\n\n{comment}\n\nПодробности — в приложении VELO."
 
+# variables: practice_title, scheduled_at
+practice.price_set_by_admin:
+  in_app:
+    title: "Администратор изменил цену вашей практики"
+    body: "Администратор изменил цену вашей практики «{practice_title}» ({scheduled_at}). Откройте практику, чтобы увидеть цену."
+  telegram:
+    title: "Администратор изменил цену вашей практики"
+    body: "📝 Администратор изменил цену вашей практики <b>{practice_title}</b> ({scheduled_at}).\n\nОткройте практику, чтобы увидеть цену."
+    button_text: "Открыть практику"
+  email:
+    subject: "Администратор изменил цену вашей практики"
+    body: "Администратор изменил цену вашей практики «{practice_title}» ({scheduled_at}).\n\nОткройте практику, чтобы увидеть цену.\n\nПодробности — в приложении VELO."
+
 # variables: actor_name, practice_title, school_name, unsubscribe_url
 school.practice_published:
   in_app:

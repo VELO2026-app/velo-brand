@@ -26,7 +26,8 @@ is the 0.3.1 one, contract 2.4; needs comms >= 4.4 and the velo of BE-268, see b
 v0.4.1 (texts only: the unsubscribe line in the e-mail of the five mailings; needs the velo of BE-276,
 see CHANGELOG), v0.5.0 (adds `seeds/`; `skin/` and `texts/` are the 0.4.1 ones; the sets are read by a velo with
 the slot `seeds`, BE-232), v0.6.0 (contract 2.8, velo with FE-376 and later: the dashboard action label; `texts/` is
-the 0.4.1 one, `seeds/` the 0.5.0 one):
+the 0.4.1 one, `seeds/` the 0.5.0 one), v0.6.1 (texts only: the message `practice.price_set_by_admin`; goes with the
+velo of BE-346, neither without the other, see CHANGELOG; `skin/` is the 0.6.0 one):
 
 ```yaml
 packages:

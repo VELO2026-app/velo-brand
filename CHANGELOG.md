@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.6.1 (prepared; the tag waits for the owner)
+
+FE-421 (https://linear.app/velo-space/issue/FE-421), for BE-346: **the master hears that an administrator changed the
+price of their practice.** `texts/comms/` only; `skin/` is the 0.6.0 one (contract `2.8`), `seeds/` the 0.5.0 one.
+
+- `texts/comms/{ru,en,uk}.yaml`: the new type `practice.price_set_by_admin` (57 keys each, the other 56 unchanged) with
+  `in_app` (title, body), `telegram` (title, body, button_text) and `email` (subject, body). Variables:
+  `practice_title`, `scheduled_at`. No amount: the person opens the practice to see the price.
+- **Order of release.** The type comes with velo's BE-346. With a velo whose profile lacks it, `comms validate`
+  refuses this package (a template of a type the profile does not declare). With the velo of BE-346 and an older
+  package, velo's CI is red (`check_comms_texts.py`: no template) but `comms validate` 4.5.0 passes, so nothing stops a
+  rollout that left the old tag in the passport. The pin in velo moves in the commit of BE-346, and the instance's
+  passport takes this tag together with that velo.
+
 ## 0.6.0 (prepared; the tag waits for the owner)
 
 FE-376 (https://linear.app/velo-space/issue/FE-376): **the Zoom and Check-in labels of the dashboards are 20 px
