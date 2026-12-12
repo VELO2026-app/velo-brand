@@ -733,3 +733,32 @@ account.email_changed:
   email:
     subject: "Адресу пошти акаунта змінено"
     body: "Адресу пошти вашого акаунта VELO змінено. Нова адреса: {new_address:mask_email}\n\nЛисти тепер надходитимуть на нову адресу.\n\nЯкщо це були не ви, негайно напишіть у підтримку."
+
+# -- The AI clients' door (comms >= 4.6, option `oauth`): the pages of comms-auth --
+# Not a type: the section `oauth` of the sheet, the texts of the sign-in and consent
+# pages comms-auth draws for an AI client (comms deploy/contract/profile.schema.json
+# $defs/oauthTexts). Every key in every language of the instance, and under `scopes`
+# the text of every right of velo's profile (comms-profile/types.yaml `oauth.scopes`),
+# no other. Plain text: comms escapes it. The one placeholder is {client}, the AI
+# client's name, and only in the keys of the page (here: consent_heading); a text of
+# a right takes none.
+oauth:
+  title: "VELO — підключення ШІ"
+  signin_heading: "Вхід у VELO"
+  signin_telegram: "Увійти через Telegram"
+  signin_email_label: "Пошта"
+  signin_email_button: "Отримати код"
+  signin_code_label: "Код з листа"
+  signin_code_button: "Підтвердити"
+  signin_code_sent: "Перевірте пошту: ми надіслали код."
+  signin_retry: "Не вдалося. Спробуйте ще раз."
+  consent_heading: "{client} просить доступ до вашого VELO"
+  consent_allow: "Дозволити"
+  consent_deny: "Відмовити"
+  not_in_product: "Акаунта VELO з цим входом немає. Спершу зареєструйтеся в застосунку VELO, потім підключіться знову."
+  nothing_to_grant: "Вашому акаунту VELO нічого відкрити ШІ-клієнту."
+  client_error: "Не вдалося почати підключення. Почніть його знову у своєму ШІ-клієнті."
+  scopes:
+    "read": "Бачити ваш календар, практики й Щоденник"
+    "diary:write": "Зберігати записи у ваш Щоденник"
+    "bookings:write": "Записувати вас на практики й скасовувати ваші бронювання"

@@ -1,5 +1,25 @@
 # Changelog
 
+## 0.6.2 (prepared; the tag waits for the owner)
+
+BE-358 (https://linear.app/velo-space/issue/BE-358), for BE-325: **the pages comms-auth shows an AI client's person
+-- sign-in and consent -- say VELO's words.** `texts/comms/` only; `skin/` is the 0.6.0 one (contract `2.8`), `seeds/`
+the 0.5.0 one.
+
+- `texts/comms/{ru,uk,en}.yaml`: the section `oauth` at the end of each sheet (comms 4.6,
+  `deploy/contract/profile.schema.json` `$defs/oauthTexts`): the 15 texts of the page and, under `scopes`, the text
+  of each right of velo's profile -- `read`, `diary:write`, `bookings:write`. Not a type: the 57 types are unchanged.
+  `{client}`, the AI client's name, stands in `consent_heading` alone. The words were approved by the owner (12.12).
+- Checked with comms v4.6.0 (`e4a8fe0d`), `comms validate --profile <velo's profile with the section oauth> --texts
+  texts/comms --languages ru,uk,en`: "good". The same against the 0.6.1 sheets refuses each of the 18 texts in each
+  language (54 lines); against a profile of two of the three rights, the text of the third right in each language.
+- **Order of release.** `comms validate` 4.5.0 (the comms of a velo before BE-324) refuses this package: it reads
+  `oauth` as a template of a type the profile does not declare. With comms 4.6 (velo BE-324 and later) and velo's
+  profile as it is before BE-325 (no section `oauth`), `comms validate` says "good" and the door stays closed. velo's
+  CI takes the package with the velo of BE-325 alone: before it, velo's `check_comms_texts.py` says
+  `<lang>/oauth: not a type of the profile`; with it, an older package lacks the 18 texts. The pin in velo moves in
+  the commit of BE-325, and the instance's passport takes this tag with that velo.
+
 ## 0.6.1 (prepared; the tag waits for the owner)
 
 FE-421 (https://linear.app/velo-space/issue/FE-421), for BE-346: **the master hears that an administrator changed the

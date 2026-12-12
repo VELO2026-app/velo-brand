@@ -55,6 +55,20 @@ Since comms 4.4 the velo profile (`comms-profile/`) holds the types only; the wo
   word; `uk` is new (the profile had no uk sheet), as are the `in_app`
   (bell: the words that were written into velo's backend code) and `email` texts.
 
+## The section `oauth`: the pages of the AI clients' door (comms >= 4.6)
+
+Not a type: the section `oauth` at the end of each sheet holds the texts comms-auth draws on the sign-in and consent
+pages of an AI client (comms `deploy/contract/profile.schema.json` `$defs/oauthTexts`; velo BE-358).
+
+- The 15 texts of the page: `title`, `signin_heading`, `signin_telegram`, `signin_email_label`, `signin_email_button`,
+  `signin_code_label`, `signin_code_button`, `signin_code_sent`, `signin_retry`, `consent_heading`, `consent_allow`,
+  `consent_deny`, `not_in_product`, `nothing_to_grant`, `client_error`; and under `scopes` the text of each right of
+  velo's profile (`comms-profile/types.yaml` `oauth.scopes`: `read`, `diary:write`, `bookings:write`), no other --
+  comms refuses a text of a right the profile does not declare.
+- Every text in every language; plain text (comms escapes it), not blank, no format. `{client}`, the AI client's name,
+  may stand in a text of the page alone -- here in `consent_heading`; a text of a right takes no placeholder.
+  `signin_retry` shows both after a refused address and after a wrong code.
+
 ## Check
 
 Needs comms with `comms validate --profile <velo>/comms-profile --texts <this dir>`

@@ -733,3 +733,32 @@ account.email_changed:
   email:
     subject: "Your account email address was changed"
     body: "The email address of your VELO account was changed. New address: {new_address:mask_email}\n\nLetters will now go to the new address.\n\nIf this was not you, contact support right away."
+
+# -- The AI clients' door (comms >= 4.6, option `oauth`): the pages of comms-auth --
+# Not a type: the section `oauth` of the sheet, the texts of the sign-in and consent
+# pages comms-auth draws for an AI client (comms deploy/contract/profile.schema.json
+# $defs/oauthTexts). Every key in every language of the instance, and under `scopes`
+# the text of every right of velo's profile (comms-profile/types.yaml `oauth.scopes`),
+# no other. Plain text: comms escapes it. The one placeholder is {client}, the AI
+# client's name, and only in the keys of the page (here: consent_heading); a text of
+# a right takes none.
+oauth:
+  title: "VELO — AI connection"
+  signin_heading: "Log in to VELO"
+  signin_telegram: "Log in with Telegram"
+  signin_email_label: "Email"
+  signin_email_button: "Get the code"
+  signin_code_label: "Code from the letter"
+  signin_code_button: "Confirm"
+  signin_code_sent: "Check your email: we sent you a code."
+  signin_retry: "That did not work. Try again."
+  consent_heading: "{client} asks for access to your VELO"
+  consent_allow: "Allow"
+  consent_deny: "Deny"
+  not_in_product: "There is no VELO account for this login. Sign up in the VELO app first, then connect again."
+  nothing_to_grant: "Your VELO account has nothing to open to an AI client."
+  client_error: "The connection could not start. Start it again in your AI client."
+  scopes:
+    "read": "See your calendar, practices and Diary"
+    "diary:write": "Save entries to your Diary"
+    "bookings:write": "Book practices for you and cancel your bookings"
