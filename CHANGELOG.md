@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.6.3 (prepared; the tag waits for the owner)
+
+FE-455 (https://linear.app/velo-space/issue/FE-455): **the golden brand record names no support address** until the
+support mailbox on our own domain works (owner, 15.12). `skin/` only; the contract stays `2.8`. `texts/` is the
+0.6.2 one, `seeds/` the 0.5.0 one.
+
+- `skin/tokens/brand.tokens.json`: `supportEmail` removed. The field is optional (contract `2.2`): the support screens
+  of the user and the master then draw no address line, and the instance panel of the console shows a dash.
+- **Order of release.** No velo change is needed: every velo that reads contract `2.8` takes the package. Tag
+  `v0.6.3`, raise velo's CI pin (`.github/brand-skins.json`), then move the instance passports and rebuild: the address
+  stays on screen until an instance is built from this tag.
+- To bring the address back, set `supportEmail` in the same record and release a new tag.
+
 ## 0.6.2 (prepared; the tag waits for the owner)
 
 BE-358 (https://linear.app/velo-space/issue/BE-358), for BE-325: **the pages comms-auth shows an AI client's person
