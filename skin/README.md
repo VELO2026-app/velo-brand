@@ -9,7 +9,7 @@ of `frontend/public/` (icons, `bg/`, `onboarding/`). The font is VELO Marmelad
 primer-package.yaml          schema: 1, contract: "2.8"
 tokens/brand.tokens.json     $extensions["velo-skin"]: displayName, shortName,
                              themeColor, backgroundColor, fonts,
-                             contrastExceptions, supportEmail
+                             contrastExceptions
 tokens/skin.tokens.json      W3C DTCG values at the paths of velo's
                              frontend/tokens.json (velo.*, bare.font-body)
 assets/                      logos, mandalas, favicon, PWA icons;
