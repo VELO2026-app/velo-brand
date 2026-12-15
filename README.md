@@ -29,7 +29,9 @@ the slot `seeds`, BE-232), v0.6.0 (contract 2.8, velo with FE-376 and later: the
 the 0.4.1 one, `seeds/` the 0.5.0 one), v0.6.1 (texts only: the message `practice.price_set_by_admin`; goes with the
 velo of BE-346, neither without the other, see CHANGELOG; `skin/` is the 0.6.0 one), v0.6.2 (texts only: the section
 `oauth` of the comms sheets, the pages of the AI clients' door; goes with the velo of BE-325, see CHANGELOG; `skin/` is
-the 0.6.0 one), v0.6.3 (skin only: no support address in the brand record, FE-455; `texts/` is the 0.6.2 one):
+the 0.6.0 one), v0.6.3 (skin only: no support address in the brand record, FE-455; `texts/` is the 0.6.2 one),
+v0.6.4 (texts only: the message `practice.created_by_admin`; goes with the velo of BE-373, see CHANGELOG; `skin/` is
+the 0.6.3 one):
 
 ```yaml
 packages:

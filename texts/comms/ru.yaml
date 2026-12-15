@@ -663,6 +663,19 @@ practice.price_set_by_admin:
     subject: "Администратор изменил цену вашей практики"
     body: "Администратор изменил цену вашей практики «{practice_title}» ({scheduled_at}).\n\nОткройте практику, чтобы увидеть цену.\n\nПодробности — в приложении VELO."
 
+# variables: practice_title, scheduled_at
+practice.created_by_admin:
+  in_app:
+    title: "Администратор создал и опубликовал практику от вашего имени"
+    body: "Администратор создал и опубликовал от вашего имени практику «{practice_title}» ({scheduled_at}). Откройте её, чтобы посмотреть подробности."
+  telegram:
+    title: "Администратор создал и опубликовал практику от вашего имени"
+    body: "📝 Администратор создал и опубликовал от вашего имени практику <b>{practice_title}</b> ({scheduled_at}).\n\nОткройте её, чтобы посмотреть подробности."
+    button_text: "Открыть практику"
+  email:
+    subject: "Администратор создал и опубликовал практику от вашего имени"
+    body: "Администратор создал и опубликовал от вашего имени практику «{practice_title}» ({scheduled_at}).\n\nПодробности — в приложении VELO."
+
 # variables: actor_name, practice_title, school_name, unsubscribe_url
 school.practice_published:
   in_app:

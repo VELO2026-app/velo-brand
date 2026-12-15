@@ -663,6 +663,19 @@ practice.price_set_by_admin:
     subject: "An administrator changed the price of your practice"
     body: "An administrator changed the price of your practice “{practice_title}” ({scheduled_at}).\n\nOpen the practice to see the price.\n\nDetails are in the VELO app."
 
+# variables: practice_title, scheduled_at
+practice.created_by_admin:
+  in_app:
+    title: "An administrator created and published a practice for you"
+    body: "An administrator created and published the practice “{practice_title}” ({scheduled_at}) on your behalf. Open it to see the details."
+  telegram:
+    title: "An administrator created and published a practice for you"
+    body: "📝 An administrator created and published the practice <b>{practice_title}</b> ({scheduled_at}) on your behalf.\n\nOpen it to see the details."
+    button_text: "Open practice"
+  email:
+    subject: "An administrator created and published a practice for you"
+    body: "An administrator created and published the practice “{practice_title}” ({scheduled_at}) on your behalf.\n\nDetails are in the VELO app."
+
 # variables: actor_name, practice_title, school_name, unsubscribe_url
 school.practice_published:
   in_app:
