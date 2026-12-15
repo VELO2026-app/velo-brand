@@ -1,5 +1,38 @@
 # Changelog
 
+## 0.6.5 (prepared; the tag waits for the owner)
+
+BE-379 (https://linear.app/velo-space/issue/BE-379), for BE-368: **the personal practice ("тет-а-тет") -- its four
+messages, and the demo's personal practice has an addressee.** `texts/comms/` and `seeds/`; `skin/` is the 0.6.3 one
+(contract `2.8`).
+
+- `texts/comms/{ru,uk,en}.yaml`: four new types right after `practice.created_by_admin`, in this order:
+  `practice.one_on_one_assigned` (to the addressee; `master_name`, `practice_title`, `scheduled_at`),
+  `practice.one_on_one_requested` (to the master, a request by the one-time link; `requester_name`, `practice_title`,
+  `scheduled_at`), `practice.one_on_one_declined` and `practice.one_on_one_expired` (to the person who asked;
+  `master_name`, `practice_title`). 62 types and the section `oauth` in each sheet; the other 58 types and `oauth`
+  unchanged. Each with `in_app` (title, body), `telegram` (title, body, button_text) and `email` (subject, body). The
+  words were approved by the owner (15.12).
+- `seeds/demo.json`: the set's one `one_on_one` practice ("Персональная сессия: дыхание один на один", master `main`)
+  gets `"addressee": "olga"`, and its booking is `olga`'s (`confirmed`) instead of `katya`'s. By velo's BE-368 the
+  addressee is one of the master's students: someone of the set who attended a completed practice of that master.
+  `katya` has only a `no_show` with `main`, `olga` two `attended`. The other practices are unchanged; the manifest
+  stays contract `"1.0"`.
+- Checked with comms v4.6.0 (`e4a8fe0d`) and velo's `backend/scripts/check_comms_texts.py`, both against a copy of
+  velo's profile and texts contract at `99fc35cd` with the four types added in the form of `practice.created_by_admin`:
+  `comms validate --profile <that profile> --texts texts/comms --languages en,ru,uk` says "good",
+  `check_comms_texts.py` finds 0 problems. Against velo's profile as it is both refuse the four templates in each
+  language. The same copy against the sheets of `v0.6.4`: `check_comms_texts.py` says `no template` for each type and
+  language, while `comms validate` says "good" -- it does not see a type without a template. The set: velo's
+  `scripts/seed.py --validate` at `99fc35cd` finds it clean.
+- **Order of release.** The four types come with velo's BE-368. Tag `v0.6.5` and goodo-brand's `v0.11.8`, then BE-368
+  raises velo's pins of both brands (`.github/brand-skins.json`, tag and sha) in the same commit as the types: with a
+  velo whose profile lacks them, velo's CI refuses this package (`<lang>/practice.one_on_one_*: not a type of the
+  profile`); with the velo of BE-368 and an older package of either brand, velo's CI is red too (`no template`), while
+  `comms validate` passes. A velo before BE-368 seeds this set and does not read `addressee`; by BE-368's rule, its
+  velo stops the seeding of a `one_on_one` practice without an addressee. The instance's passport takes this tag
+  (texts and seeds) together with that velo.
+
 ## 0.6.4 (prepared; the tag waits for the owner)
 
 BE-377 (https://linear.app/velo-space/issue/BE-377), for BE-373: **the master hears that an administrator created and

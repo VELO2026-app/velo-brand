@@ -755,13 +755,14 @@
       "direction": "breathwork",
       "difficulty": "medium",
       "max_participants": 1,
+      "addressee": "olga",
       "is_free": false,
       "price_cents": 3500,
       "description": "Час персональной работы с дыханием. 35 евро, одно место.",
       "_why": "practice_type=one_on_one (единственный): лимит 1 участник + самая дорогая практика профиля."
     ,
       "attendees": [
-        { "student": "katya", "booking_status": "confirmed" }
+        { "student": "olga", "booking_status": "confirmed" }
       ]
     },
     {

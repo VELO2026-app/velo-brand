@@ -676,6 +676,58 @@ practice.created_by_admin:
     subject: "An administrator created and published a practice for you"
     body: "An administrator created and published the practice “{practice_title}” ({scheduled_at}) on your behalf.\n\nDetails are in the VELO app."
 
+# variables: master_name, practice_title, scheduled_at
+practice.one_on_one_assigned:
+  in_app:
+    title: "A new practice for you"
+    body: "{master_name} invited you to a one-on-one practice “{practice_title}” ({scheduled_at}). Book it to take your place."
+  telegram:
+    title: "A new practice for you"
+    body: "📩 {master_name} invited you to a one-on-one practice <b>{practice_title}</b>.\n\n📅 {scheduled_at}\n\nBook it to take your place."
+    button_text: "Open practice"
+  email:
+    subject: "A new practice for you"
+    body: "{master_name} invited you to a one-on-one practice “{practice_title}”.\n\nStarts: {scheduled_at}\n\nBook it to take your place.\n\nDetails are in the VELO app."
+
+# variables: requester_name, practice_title, scheduled_at
+practice.one_on_one_requested:
+  in_app:
+    title: "A new one-on-one request"
+    body: "{requester_name} asks to join your one-on-one practice “{practice_title}” ({scheduled_at}). Accept or decline the request."
+  telegram:
+    title: "A new one-on-one request"
+    body: "📩 {requester_name} asks to join your one-on-one practice <b>{practice_title}</b>.\n\n📅 {scheduled_at}\n\nAccept or decline the request."
+    button_text: "Open practice"
+  email:
+    subject: "A new one-on-one request"
+    body: "{requester_name} asks to join your one-on-one practice “{practice_title}”.\n\nStarts: {scheduled_at}\n\nAccept or decline the request before it starts, or it will expire.\n\nDetails are in the VELO app."
+
+# variables: master_name, practice_title
+practice.one_on_one_declined:
+  in_app:
+    title: "Invitation cancelled"
+    body: "{master_name} cancelled the invitation to the one-on-one practice “{practice_title}”. If you paid for the request, the money is back on your balance."
+  telegram:
+    title: "Invitation cancelled"
+    body: "❌ {master_name} cancelled the invitation to the one-on-one practice <b>{practice_title}</b>.\n\n💰 If you paid for the request, the money is back on your balance."
+    button_text: "Open wallet"
+  email:
+    subject: "Invitation cancelled"
+    body: "{master_name} cancelled the invitation to the one-on-one practice “{practice_title}”.\n\nIf you paid for the request, the money is back on your balance.\n\nDetails are in the VELO app."
+
+# variables: master_name, practice_title
+practice.one_on_one_expired:
+  in_app:
+    title: "Request expired"
+    body: "{master_name} did not answer your request for the one-on-one practice “{practice_title}” before it started. If you paid for the request, the money is back on your balance."
+  telegram:
+    title: "Request expired"
+    body: "⏳ {master_name} did not answer your request for the one-on-one practice <b>{practice_title}</b> before it started.\n\n💰 If you paid for the request, the money is back on your balance."
+    button_text: "Open wallet"
+  email:
+    subject: "Request expired"
+    body: "{master_name} did not answer your request for the one-on-one practice “{practice_title}” before it started.\n\nIf you paid for the request, the money is back on your balance.\n\nDetails are in the VELO app."
+
 # variables: actor_name, practice_title, school_name, unsubscribe_url
 school.practice_published:
   in_app:
