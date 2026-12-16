@@ -679,54 +679,54 @@ practice.created_by_admin:
 # variables: master_name, practice_title, scheduled_at
 practice.one_on_one_assigned:
   in_app:
-    title: "Нова практика для вас"
-    body: "{master_name} запросив вас на тет-а-тет «{practice_title}» ({scheduled_at}). Запишіться, щоб зайняти місце."
+    title: "Запрошення на особисту практику від {master_name}"
+    body: "«{practice_title}». 📅 {scheduled_at}. Запишіться, щоб зайняти місце."
   telegram:
-    title: "Нова практика для вас"
-    body: "📩 {master_name} запросив вас на тет-а-тет <b>{practice_title}</b>.\n\n📅 {scheduled_at}\n\nЗапишіться, щоб зайняти місце."
+    title: "<b>Запрошення на особисту практику від {master_name}</b>"
+    body: "<b>{practice_title}</b>\n\n📅 {scheduled_at}\n\nЗапишіться, щоб зайняти місце."
     button_text: "Відкрити практику"
   email:
-    subject: "Нова практика для вас"
-    body: "{master_name} запросив вас на тет-а-тет «{practice_title}».\n\nПочаток: {scheduled_at}\n\nЗапишіться, щоб зайняти місце.\n\nПодробиці — у застосунку VELO."
+    subject: "Запрошення на особисту практику від {master_name}"
+    body: "«{practice_title}»\n\nПочаток: {scheduled_at}\n\nЗапишіться, щоб зайняти місце.\n\nПодробиці — у застосунку VELO."
 
 # variables: requester_name, practice_title, scheduled_at
 practice.one_on_one_requested:
   in_app:
-    title: "Новий запит на тет-а-тет"
-    body: "{requester_name} просить записати його на тет-а-тет «{practice_title}» ({scheduled_at}). Прийміть або відхиліть запит."
+    title: "Новий запит від {requester_name} на особисту практику"
+    body: "«{practice_title}». 📅 {scheduled_at}. Прийміть або відхиліть запит."
   telegram:
-    title: "Новий запит на тет-а-тет"
-    body: "📩 {requester_name} просить записати його на тет-а-тет <b>{practice_title}</b>.\n\n📅 {scheduled_at}\n\nПрийміть або відхиліть запит."
+    title: "<b>Новий запит від {requester_name} на особисту практику</b>"
+    body: "<b>{practice_title}</b>\n\n📅 {scheduled_at}\n\nПрийміть або відхиліть запит."
     button_text: "Відкрити практику"
   email:
-    subject: "Новий запит на тет-а-тет"
-    body: "{requester_name} просить записати його на тет-а-тет «{practice_title}».\n\nПочаток: {scheduled_at}\n\nПрийміть або відхиліть запит до початку, інакше він згорить.\n\nПодробиці — у застосунку VELO."
+    subject: "Новий запит від {requester_name} на особисту практику"
+    body: "«{practice_title}»\n\nПочаток: {scheduled_at}\n\nПрийміть або відхиліть запит до початку, інакше він згорить.\n\nПодробиці — у застосунку VELO."
 
 # variables: master_name, practice_title
 practice.one_on_one_declined:
   in_app:
     title: "Запрошення скасовано"
-    body: "{master_name} скасував запрошення на тет-а-тет «{practice_title}». Якщо ви оплатили запит, гроші повернулися на ваш баланс."
+    body: "Запрошення на особисту практику «{practice_title}» від {master_name} скасовано. Якщо ви оплатили запит, гроші повернулися на ваш баланс."
   telegram:
     title: "Запрошення скасовано"
-    body: "❌ {master_name} скасував запрошення на тет-а-тет <b>{practice_title}</b>.\n\n💰 Якщо ви оплатили запит, гроші повернулися на ваш баланс."
+    body: "❌ Запрошення на особисту практику <b>{practice_title}</b> від {master_name} скасовано.\n\n💰 Якщо ви оплатили запит, гроші повернулися на ваш баланс."
     button_text: "Відкрити гаманець"
   email:
     subject: "Запрошення скасовано"
-    body: "{master_name} скасував запрошення на тет-а-тет «{practice_title}».\n\nЯкщо ви оплатили запит, гроші повернулися на ваш баланс.\n\nПодробиці — у застосунку VELO."
+    body: "Запрошення на особисту практику «{practice_title}» від {master_name} скасовано.\n\nЯкщо ви оплатили запит, гроші повернулися на ваш баланс.\n\nПодробиці — у застосунку VELO."
 
 # variables: master_name, practice_title
 practice.one_on_one_expired:
   in_app:
     title: "Запит сплив"
-    body: "{master_name} не відповів на ваш запит на тет-а-тет «{practice_title}» до початку. Якщо ви оплатили запит, гроші повернулися на ваш баланс."
+    body: "Відповідь від {master_name} не надійшла до початку особистої практики «{practice_title}». Якщо ви оплатили запит, гроші повернулися на ваш баланс."
   telegram:
     title: "Запит сплив"
-    body: "⏳ {master_name} не відповів на ваш запит на тет-а-тет <b>{practice_title}</b> до початку.\n\n💰 Якщо ви оплатили запит, гроші повернулися на ваш баланс."
+    body: "⏳ Відповідь від {master_name} не надійшла до початку особистої практики <b>{practice_title}</b>.\n\n💰 Якщо ви оплатили запит, гроші повернулися на ваш баланс."
     button_text: "Відкрити гаманець"
   email:
     subject: "Запит сплив"
-    body: "{master_name} не відповів на ваш запит на тет-а-тет «{practice_title}» до початку.\n\nЯкщо ви оплатили запит, гроші повернулися на ваш баланс.\n\nПодробиці — у застосунку VELO."
+    body: "Відповідь від {master_name} не надійшла до початку особистої практики «{practice_title}».\n\nЯкщо ви оплатили запит, гроші повернулися на ваш баланс.\n\nПодробиці — у застосунку VELO."
 
 # variables: actor_name, practice_title, school_name, unsubscribe_url
 school.practice_published:
