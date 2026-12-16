@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.6.7 (prepared; the tag waits for the owner)
+
+FE-477 (https://linear.app/velo-space/issue/FE-477): **the format is called "личная практика" / "personal practice" /
+"особиста практика" in the messages** (owner, 16.12; replaces "тет-а-тет" of 15.12). `texts/comms/` only; `skin/` is the
+0.6.6 one, `seeds/` the 0.6.5 one.
+
+- `texts/comms/{ru,uk,en}.yaml`: `title`/`subject` and `body` of `practice.one_on_one_requested` and
+  `practice.one_on_one_assigned` (the person's name moves to the title; the body is the practice's title, the time and
+  the call to act), `body` of `practice.one_on_one_declined` and `practice.one_on_one_expired` (no gendered verb).
+  In Telegram the two new titles are bold (comms does not bold a title that a sheet writes).
+  The `in_app` body stays one line: the bell does not show line breaks. Variables, button texts and all other types
+  are unchanged.
+- **Order of release.** No velo change is needed. Tag `v0.6.7`, raise velo's CI pin (`.github/brand-skins.json`), then
+  move the instance's `texts` slot to this tag.
+
 ## 0.6.6 (prepared; the tag waits for the owner)
 
 FE-455 (https://linear.app/velo-space/issue/FE-455): **the golden brand record names the support address again**, now
