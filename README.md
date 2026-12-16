@@ -33,7 +33,8 @@ the 0.6.0 one), v0.6.3 (skin only: no support address in the brand record, FE-45
 v0.6.4 (texts only: the message `practice.created_by_admin`; goes with the velo of BE-373, see CHANGELOG; `skin/` is
 the 0.6.3 one), v0.6.5 (texts and seeds, BE-379: the four messages `practice.one_on_one_*` of the personal practice and
 the addressee of the demo's `one_on_one` practice; goes with the velo of BE-368, see CHANGELOG; `skin/` is the 0.6.3
-one):
+one), v0.6.6 (skin only: the support address `support@vel-app.com` is back in the brand record, FE-455; `texts/` and
+`seeds/` are the 0.6.5 ones):
 
 ```yaml
 packages:

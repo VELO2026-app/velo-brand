@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.6.6 (prepared; the tag waits for the owner)
+
+FE-455 (https://linear.app/velo-space/issue/FE-455): **the golden brand record names the support address again**, now
+`support@vel-app.com`: the mailbox on our own domain works, mail passes both ways (PM-52, 16.12). `skin/` only; the
+contract stays `2.8`. `texts/` and `seeds/` are the 0.6.5 ones.
+
+- `skin/tokens/brand.tokens.json`: `supportEmail` set to `support@vel-app.com`. The support screens of the user and the
+  master draw the address line, and the instance panel of the console shows the address.
+- **Order of release.** This change needs no velo change. The tag also carries `texts/` and `seeds/` of 0.6.5, which go
+  with the velo of BE-368: an instance takes `skin` 0.6.6 by itself, or all slots together with that velo. Tag
+  `v0.6.6`, raise velo's CI pin (`.github/brand-skins.json`), then move the instance passports and rebuild: the address
+  is not on screen until an instance is built from this tag.
+
 ## 0.6.5 (prepared; the tag waits for the owner)
 
 BE-379 (https://linear.app/velo-space/issue/BE-379), for BE-368: **the personal practice ("тет-а-тет") -- its four
