@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.6.10 (prepared; the tag waits for the owner)
+
+FE-244 (https://linear.app/velo-space/issue/FE-244): **the secondary text on the light-blue tint holds WCAG AA
+contrast** (owner, 21.12: a new token with the designer's value of DSGN-37). `skin/` only; the contract becomes `2.9`.
+`texts/` is the 0.6.8 one, `seeds/` the 0.6.5 one.
+
+- `skin/tokens/skin.tokens.json`: `velo.text.on.tint.secondary` = `#506686` (new). velo draws the filter chips at rest,
+  the muted badge and the zone id and offset of the picked time zone row in it; on their tint `#e7ebf0` it is 4.89:1
+  (`velo.text.secondary` there is 3.92:1). In velo's core the token equals `velo.text.secondary`, so a skin that does
+  not set it looks as before.
+- `skin/primer-package.yaml`: `contract: "2.9"`. velo refuses the token under an older minor.
+- **Order of release.** A velo before contract `2.9` refuses this package (unknown token). The PR of FE-252 in velo
+  (#476) brings contract `2.9` and raises the pin to this tag in one PR; the instance passports move to this tag after
+  that velo is deployed.
+
 ## 0.6.9 (prepared; the tag waits for the owner)
 
 FE-252, FE-244, FE-245 (https://linear.app/velo-space/issue/FE-252): **the golden colors hold WCAG AA contrast**, with
