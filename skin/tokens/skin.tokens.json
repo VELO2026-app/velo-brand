@@ -38,6 +38,13 @@
           "$value": "#62748a"
         }
       },
+      "on": {
+        "tint": {
+          "secondary": {
+            "$value": "#506686"
+          }
+        }
+      },
       "stroke": {
         "strong": {
           "$value": "0.3px"

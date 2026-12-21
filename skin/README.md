@@ -6,7 +6,7 @@ of `frontend/public/` (icons, `bg/`, `onboarding/`). The font is VELO Marmelad
 (since 0.3.0, FE-278).
 
 ```
-primer-package.yaml          schema: 1, contract: "2.8"
+primer-package.yaml          schema: 1, contract: "2.9"
 tokens/brand.tokens.json     $extensions["velo-skin"]: displayName, shortName,
                              themeColor, backgroundColor, fonts, supportEmail
 tokens/skin.tokens.json      W3C DTCG values at the paths of velo's
@@ -21,6 +21,12 @@ LICENSE                      SIL OFL 1.1 of VELO Marmelad (the shipped font)
 
 `velo.dashboard.action.fs` = `{velo.fs.20}`: the Zoom and Check-in labels of the two dashboards are 20 px, as on
 the golden frames (DSGN-48). velo's core keeps 14. It is the only token of contract 2.8 this package sets.
+
+## Secondary text on the light-blue tint (velo FE-244)
+
+`velo.text.on.tint.secondary` = `#506686` (contract 2.9, since 0.6.10): the filter chips at rest, the muted badge and
+the picked time zone row sit on the tint `#e7ebf0`, where `velo.text.secondary` is 3.92:1; this value is 4.89:1 there
+(the designer's value of DSGN-37, the owner's decision of 21.12). velo's core sets it to `velo.text.secondary`.
 
 ## Font: VELO Marmelad (FE-278)
 
@@ -67,7 +73,8 @@ TrueType hinting kept in all three).
   brand record no longer declares `contrastExceptions`. Three white labels stay
   under 4.5:1 by the owner's decision of 21.12: on the danger fill `velo.error`
   `#e36374` (3.33:1) and on the success fill `velo.success` `#48c3cd` (2.11:1);
-  velo's accessibility check lists them as decisions, not debts.
+  velo's accessibility check lists them as decisions, not debts. The secondary
+  text on the light-blue tint has its own token since 0.6.10 (above).
 - **Motion tokens** (`--velo-dur-*` except `dur.pulse`, and `--velo-shift-page`)
   are not carried: they are product motion, not brand, and the core's values
   are the golden ones. Since velo FE-230 a skin may set them; the product's

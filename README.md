@@ -38,7 +38,9 @@ one), v0.6.6 (skin only: the support address `support@vel-app.com` is back in th
 `skin/` is the 0.6.6 one, `seeds/` the 0.6.5 one), v0.6.8 (texts only: the messages `practice.edited_by_admin`,
 `practice.cancelled_by_admin`, `practice.deleted_by_admin`; goes with the velo of BE-398, see CHANGELOG; `skin/` is the
 0.6.6 one, `seeds/` the 0.6.5 one), v0.6.9 (skin only: the colors of DSGN-37 for WCAG AA contrast, FE-252, FE-244,
-FE-245; goes with the velo of those tasks, see CHANGELOG; `texts/` is the 0.6.8 one, `seeds/` the 0.6.5 one):
+FE-245; goes with the velo of those tasks, see CHANGELOG; `texts/` is the 0.6.8 one, `seeds/` the 0.6.5 one),
+v0.6.10 (contract 2.9, velo with FE-244 and later: the secondary text on the light-blue tint
+`velo.text.on.tint.secondary`; `texts/` is the 0.6.8 one, `seeds/` the 0.6.5 one):
 
 ```yaml
 packages:
