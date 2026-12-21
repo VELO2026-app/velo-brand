@@ -114,6 +114,14 @@
         "$value": "var(--velo-pink-700)"
       }
     },
+    "menu": {
+      "border": {
+        "$value": "#aabedc"
+      },
+      "danger": {
+        "$value": "#cf243d"
+      }
+    },
     "rating": {
       "good": {
         "$value": "var(--velo-pink-500)"
