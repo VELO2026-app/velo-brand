@@ -1,5 +1,27 @@
 # Changelog
 
+## 0.6.8 (prepared; the tag waits for the customer)
+
+BE-398 (https://linear.app/velo-space/issue/BE-398): **the master hears that an administrator changed his practice,
+cancelled it or deleted his draft.** `texts/comms/` only; `skin/` is the 0.6.6 one (contract `2.8`), `seeds/` the
+0.6.5 one.
+
+- `texts/comms/{ru,uk,en}.yaml`: three new types right after `practice.created_by_admin` --
+  `practice.edited_by_admin`, `practice.cancelled_by_admin`, `practice.deleted_by_admin` (65 types and the section
+  `oauth` in each sheet; the other 62 types and `oauth` unchanged), each with `in_app` (title, body), `telegram`
+  (title, body, button_text) and `email` (subject, body). Variables: `practice_title`, `scheduled_at`, and
+  `cancelled_count` for the cancellation, whose line is in every channel, as in `practice.cancelled_by_curator`. The
+  administrator is not named, nor a school: a practice an administrator acts on may have none. The words were
+  approved by the owner (21.12, the backend line's ruling 83).
+- Checked with comms v4.6.0 (`e4a8fe0d`) and velo's `backend/scripts/check_comms_texts.py`, both against velo's
+  profile and texts contract of BE-398 (the three types added): `comms validate --profile <that profile> --texts
+  texts/comms --languages en,ru,uk` says "good", `check_comms_texts.py` finds 0 problems. Against velo's profile of
+  `61da9ba5` (no such types) `check_comms_texts.py` refuses each template in each language (`not a type of the
+  profile`); that velo of BE-398 with the package 0.6.7 is refused too (`no template`).
+- **Order of release.** The types come with velo's BE-398. Tag `v0.6.8`, then BE-398 raises velo's pin
+  (`.github/brand-skins.json`, tag and sha) in the same commit as the types: either one without the other leaves
+  velo's CI `comms-texts` red. The instance's passport takes this tag together with that velo.
+
 ## 0.6.7 (prepared; the tag waits for the owner)
 
 FE-477 (https://linear.app/velo-space/issue/FE-477): **the format is called "личная практика" / "personal practice" /

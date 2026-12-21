@@ -676,6 +676,45 @@ practice.created_by_admin:
     subject: "An administrator created and published a practice for you"
     body: "An administrator created and published the practice “{practice_title}” ({scheduled_at}) on your behalf.\n\nDetails are in the VELO app."
 
+# variables: practice_title, scheduled_at
+practice.edited_by_admin:
+  in_app:
+    title: "An administrator changed your practice"
+    body: "An administrator changed your practice “{practice_title}” ({scheduled_at}). Check that everything is right."
+  telegram:
+    title: "An administrator changed your practice"
+    body: "✏️ An administrator changed your practice <b>{practice_title}</b> ({scheduled_at}).\n\nCheck that everything is right."
+    button_text: "Open practice"
+  email:
+    subject: "An administrator changed your practice"
+    body: "An administrator changed your practice “{practice_title}” ({scheduled_at}).\n\nCheck that everything is right.\n\nDetails are in the VELO app."
+
+# variables: practice_title, scheduled_at, cancelled_count
+practice.cancelled_by_admin:
+  in_app:
+    title: "Your practice was cancelled"
+    body: "Practice “{practice_title}” ({scheduled_at}) was cancelled by an administrator. Sessions cancelled: {cancelled_count}. Participants have been refunded."
+  telegram:
+    title: "Your practice was cancelled"
+    body: "❌ Practice <b>{practice_title}</b> {scheduled_at} was cancelled by an administrator.\nSessions cancelled: {cancelled_count}\n\n💰 Participants have been refunded."
+    button_text: "Open practice"
+  email:
+    subject: "Your practice was cancelled"
+    body: "Practice “{practice_title}” {scheduled_at} was cancelled by an administrator.\nSessions cancelled: {cancelled_count}\n\nParticipants have been refunded.\n\nDetails are in the VELO app."
+
+# variables: practice_title, scheduled_at
+practice.deleted_by_admin:
+  in_app:
+    title: "An administrator deleted your draft"
+    body: "An administrator deleted your draft “{practice_title}” ({scheduled_at}). The draft is no longer available."
+  telegram:
+    title: "An administrator deleted your draft"
+    body: "🗑 An administrator deleted your draft <b>{practice_title}</b> ({scheduled_at}).\n\nThe draft is no longer available."
+    button_text: "Open my practices"
+  email:
+    subject: "An administrator deleted your draft"
+    body: "An administrator deleted your draft “{practice_title}” ({scheduled_at}).\n\nThe draft is no longer available.\n\nDetails are in the VELO app."
+
 # variables: master_name, practice_title, scheduled_at
 practice.one_on_one_assigned:
   in_app:

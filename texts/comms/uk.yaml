@@ -676,6 +676,45 @@ practice.created_by_admin:
     subject: "Адміністратор створив і опублікував практику від вашого імені"
     body: "Адміністратор створив і опублікував від вашого імені практику «{practice_title}» ({scheduled_at}).\n\nПодробиці — у застосунку VELO."
 
+# variables: practice_title, scheduled_at
+practice.edited_by_admin:
+  in_app:
+    title: "Адміністратор змінив вашу практику"
+    body: "Адміністратор змінив вашу практику «{practice_title}» ({scheduled_at}). Перевірте, чи все правильно."
+  telegram:
+    title: "Адміністратор змінив вашу практику"
+    body: "✏️ Адміністратор змінив вашу практику <b>{practice_title}</b> ({scheduled_at}).\n\nПеревірте, чи все правильно."
+    button_text: "Відкрити практику"
+  email:
+    subject: "Адміністратор змінив вашу практику"
+    body: "Адміністратор змінив вашу практику «{practice_title}» ({scheduled_at}).\n\nПеревірте, чи все правильно.\n\nПодробиці — у застосунку VELO."
+
+# variables: practice_title, scheduled_at, cancelled_count
+practice.cancelled_by_admin:
+  in_app:
+    title: "Вашу практику скасовано"
+    body: "Практику «{practice_title}» ({scheduled_at}) скасував адміністратор. Скасовано занять: {cancelled_count}. Учасникам повернено оплату."
+  telegram:
+    title: "Вашу практику скасовано"
+    body: "❌ Практику <b>{practice_title}</b> {scheduled_at} скасував адміністратор.\nСкасовано занять: {cancelled_count}\n\n💰 Учасникам повернено оплату."
+    button_text: "Відкрити практику"
+  email:
+    subject: "Вашу практику скасовано"
+    body: "Практику «{practice_title}» {scheduled_at} скасував адміністратор.\nСкасовано занять: {cancelled_count}\n\nУчасникам повернено оплату.\n\nПодробиці — у застосунку VELO."
+
+# variables: practice_title, scheduled_at
+practice.deleted_by_admin:
+  in_app:
+    title: "Адміністратор видалив вашу чернетку"
+    body: "Адміністратор видалив вашу чернетку «{practice_title}» ({scheduled_at}). Чернетка більше недоступна."
+  telegram:
+    title: "Адміністратор видалив вашу чернетку"
+    body: "🗑 Адміністратор видалив вашу чернетку <b>{practice_title}</b> ({scheduled_at}).\n\nЧернетка більше недоступна."
+    button_text: "Відкрити мої практики"
+  email:
+    subject: "Адміністратор видалив вашу чернетку"
+    body: "Адміністратор видалив вашу чернетку «{practice_title}» ({scheduled_at}).\n\nЧернетка більше недоступна.\n\nПодробиці — у застосунку VELO."
+
 # variables: master_name, practice_title, scheduled_at
 practice.one_on_one_assigned:
   in_app:

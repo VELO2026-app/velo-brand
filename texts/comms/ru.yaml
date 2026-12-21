@@ -676,6 +676,45 @@ practice.created_by_admin:
     subject: "Администратор создал и опубликовал практику от вашего имени"
     body: "Администратор создал и опубликовал от вашего имени практику «{practice_title}» ({scheduled_at}).\n\nПодробности — в приложении VELO."
 
+# variables: practice_title, scheduled_at
+practice.edited_by_admin:
+  in_app:
+    title: "Администратор изменил вашу практику"
+    body: "Администратор изменил вашу практику «{practice_title}» ({scheduled_at}). Проверьте, всё ли верно."
+  telegram:
+    title: "Администратор изменил вашу практику"
+    body: "✏️ Администратор изменил вашу практику <b>{practice_title}</b> ({scheduled_at}).\n\nПроверьте, всё ли верно."
+    button_text: "Открыть практику"
+  email:
+    subject: "Администратор изменил вашу практику"
+    body: "Администратор изменил вашу практику «{practice_title}» ({scheduled_at}).\n\nПроверьте, всё ли верно.\n\nПодробности — в приложении VELO."
+
+# variables: practice_title, scheduled_at, cancelled_count
+practice.cancelled_by_admin:
+  in_app:
+    title: "Вашу практику отменили"
+    body: "Практику «{practice_title}» ({scheduled_at}) отменил администратор. Отменено занятий: {cancelled_count}. Участникам возвращена оплата."
+  telegram:
+    title: "Вашу практику отменили"
+    body: "❌ Практику <b>{practice_title}</b> {scheduled_at} отменил администратор.\nОтменено занятий: {cancelled_count}\n\n💰 Участникам возвращена оплата."
+    button_text: "Открыть практику"
+  email:
+    subject: "Вашу практику отменили"
+    body: "Практику «{practice_title}» {scheduled_at} отменил администратор.\nОтменено занятий: {cancelled_count}\n\nУчастникам возвращена оплата.\n\nПодробности — в приложении VELO."
+
+# variables: practice_title, scheduled_at
+practice.deleted_by_admin:
+  in_app:
+    title: "Администратор удалил ваш черновик"
+    body: "Администратор удалил ваш черновик «{practice_title}» ({scheduled_at}). Черновик больше недоступен."
+  telegram:
+    title: "Администратор удалил ваш черновик"
+    body: "🗑 Администратор удалил ваш черновик <b>{practice_title}</b> ({scheduled_at}).\n\nЧерновик больше недоступен."
+    button_text: "Открыть мои практики"
+  email:
+    subject: "Администратор удалил ваш черновик"
+    body: "Администратор удалил ваш черновик «{practice_title}» ({scheduled_at}).\n\nЧерновик больше недоступен.\n\nПодробности — в приложении VELO."
+
 # variables: master_name, practice_title, scheduled_at
 practice.one_on_one_assigned:
   in_app:
