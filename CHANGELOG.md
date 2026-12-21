@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.6.11
+
+FE-494, FE-495 (https://linear.app/velo-space/issue/FE-495): **the three-dots menu gets its own border and danger
+colors** (the designer's values for DSGN-19, approved by the owner on 21.12). `skin/` only; the contract becomes `2.10`.
+`texts/` is the 0.6.8 one, `seeds/` the 0.6.5 one.
+
+- `skin/tokens/skin.tokens.json`: `velo.menu.border` = `#aabedc` (new): the frame and the dividers of the open menu.
+  `velo.menu.danger` = `#cf243d` (new): the text and icons of the destructive commands (delete, block); on white it is
+  5.29:1. In velo's core the two equal `velo.border` and `velo.danger.text`, so a skin that does not set them looks as
+  before. velo does not draw the labelled menu yet, so the look of the app does not change.
+- `skin/primer-package.yaml`: `contract: "2.10"`. velo refuses the tokens under an older minor.
+- **Order of release.** A velo before contract `2.10` refuses this package (unknown tokens). The PR of FE-495 in velo
+  brings contract `2.10` and raises the pin to this tag in one PR; the instance passports move to this tag after that
+  velo is deployed.
+
 ## 0.6.10 (prepared; the tag waits for the owner)
 
 FE-244 (https://linear.app/velo-space/issue/FE-244): **the secondary text on the light-blue tint holds WCAG AA

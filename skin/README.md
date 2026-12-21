@@ -6,7 +6,7 @@ of `frontend/public/` (icons, `bg/`, `onboarding/`). The font is VELO Marmelad
 (since 0.3.0, FE-278).
 
 ```
-primer-package.yaml          schema: 1, contract: "2.9"
+primer-package.yaml          schema: 1, contract: "2.10"
 tokens/brand.tokens.json     $extensions["velo-skin"]: displayName, shortName,
                              themeColor, backgroundColor, fonts, supportEmail
 tokens/skin.tokens.json      W3C DTCG values at the paths of velo's
@@ -27,6 +27,12 @@ the golden frames (DSGN-48). velo's core keeps 14. It is the only token of contr
 `velo.text.on.tint.secondary` = `#506686` (contract 2.9, since 0.6.10): the filter chips at rest, the muted badge and
 the picked time zone row sit on the tint `#e7ebf0`, where `velo.text.secondary` is 3.92:1; this value is 4.89:1 there
 (the designer's value of DSGN-37, the owner's decision of 21.12). velo's core sets it to `velo.text.secondary`.
+
+## Menu colors (velo FE-494, FE-495)
+
+`velo.menu.border` = `#aabedc` (the frame and the dividers of the open three-dots menu) and `velo.menu.danger` =
+`#cf243d` (the text and icons of the destructive commands), contract 2.10, since 0.6.11; the designer's values for
+DSGN-19, the owner's decision of 21.12. velo's core sets them to `velo.border` and `velo.danger.text`.
 
 ## Font: VELO Marmelad (FE-278)
 
