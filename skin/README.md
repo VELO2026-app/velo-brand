@@ -8,8 +8,7 @@ of `frontend/public/` (icons, `bg/`, `onboarding/`). The font is VELO Marmelad
 ```
 primer-package.yaml          schema: 1, contract: "2.8"
 tokens/brand.tokens.json     $extensions["velo-skin"]: displayName, shortName,
-                             themeColor, backgroundColor, fonts,
-                             contrastExceptions, supportEmail
+                             themeColor, backgroundColor, fonts, supportEmail
 tokens/skin.tokens.json      W3C DTCG values at the paths of velo's
                              frontend/tokens.json (velo.*, bare.font-body)
 assets/                      logos, mandalas, favicon, PWA icons;
@@ -61,13 +60,14 @@ TrueType hinting kept in all three).
 
 ## Open (owner / designer decisions)
 
-- **Secondary text.** `velo.text.secondary` (`rgba(76, 101, 137, 0.7)`) on the
-  white card `velo.bg.card.solid` is 3.12:1; the contract floor is 4.5:1. Since
-  0.1.1 the package carries both tokens and declares the pair in
-  `contrastExceptions` of the brand record (contract `2.1`, velo FE-230):
-  `validate-skin` warns with the reason instead of failing, down to 3:1. A
-  value that clears 4.5:1 stays a designer decision; it would drop the
-  declaration.
+- **Contrast (DSGN-37, since 0.6.9).** The text colors hold WCAG AA (4.5:1) on
+  their surfaces with the designer's values of 15.12 (Linear DSGN-37), approved
+  by the owner on 21.12. `velo.text.secondary` and `velo.text.muted` are 88% of
+  the text hue (`rgba(76, 101, 137, 0.88)`, 4.54:1 on the white card), so the
+  brand record no longer declares `contrastExceptions`. Three white labels stay
+  under 4.5:1 by the owner's decision of 21.12: on the danger fill `velo.error`
+  `#e36374` (3.33:1) and on the success fill `velo.success` `#48c3cd` (2.11:1);
+  velo's accessibility check lists them as decisions, not debts.
 - **Motion tokens** (`--velo-dur-*` except `dur.pulse`, and `--velo-shift-page`)
   are not carried: they are product motion, not brand, and the core's values
   are the golden ones. Since velo FE-230 a skin may set them; the product's
