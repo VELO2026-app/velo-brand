@@ -1,5 +1,37 @@
 # Changelog
 
+## 0.6.9 (prepared; the tag waits for the owner)
+
+FE-252, FE-244, FE-245 (https://linear.app/velo-space/issue/FE-252): **the golden colors hold WCAG AA contrast**, with
+the designer's values of 15.12 in DSGN-37 (https://linear.app/velo-space/issue/DSGN-37), approved by the owner on
+21.12. `skin/` only; the contract stays `2.8`. `texts/` is the 0.6.8 one, `seeds/` the 0.6.5 one.
+
+- `skin/tokens/skin.tokens.json`, ten values (text on surface, ratio):
+  - `velo.primary` `#627a9c` -> `#60789a`: white on the primary fill (buttons, active chips, segments) 4.52:1.
+  - `velo.text.secondary` alpha 0.7 -> 0.88 and `velo.text.muted` alpha 0.5 -> 0.88 (`rgba(76, 101, 137, 0.88)`):
+    4.54:1 on the white card (the designer's 88% of `#4c6589`).
+  - `velo.teal.600` `#2f9ea8` -> `#176d75`: success and info badge on `#d6f5f8` 5.25:1.
+  - `velo.peach.700` `#a16124` -> `#91531f`: warning badge on `#fde6cf` 5.03:1, sand tag on `#fdf3e2` 5.52:1.
+  - `velo.pink.700` `#ad3444` -> `#a23850`: the pink tag and the error badge on `#fde2e2` 5.33:1 (velo of FE-245 draws
+    them in the danger text, which is `pink.700`).
+  - `velo.pink.500` `#d66674` -> `#b84257`: the falling delta and the "no places" value on white 5.31:1.
+  - `velo.blue.400` `#619cd2` -> `#4c6589`: the "free places" pill on `#e2f0fd` 5.13:1 (owner, 21.12; replaces the
+    choice of 30.09).
+  - `velo.error` `var(--velo-pink-300)` -> `#e36374`: the danger fill ("Delete"); white on it is 3.33:1.
+  - `velo.success` `var(--velo-teal-400)` -> `#48c3cd`: the success fill (the "Saved" toast); white on it is 2.11:1.
+  The last two stay under 4.5:1 by the owner's decision of 21.12; velo's accessibility check lists them as decisions.
+  `velo.teal.400` and `velo.pink.300` keep their values: the light fills mixed from them (`#d6f5f8`, the pink plates)
+  and the decorative borders and dots do not change.
+- `skin/tokens/brand.tokens.json`: `contrastExceptions` removed. The declared pair (`velo.text.secondary` on
+  `velo.bg.card.solid`) now clears 4.5:1, and velo's `validate-skin` asks to drop a declaration that clears the floor.
+- Checked with velo's `frontend/scripts/validate-skin.mjs` of `deploy-machine` (`5f581234`): 0 fails; the 8 warnings
+  are the deprecated size tokens, as before. velo's axe check (`frontend/e2e/a11y/`) on a build of this package with the
+  velo of FE-252, on a seeded backend: 97 screens, 0 open violations with the allowlist of that velo.
+- **Order of release.** The package is read by the velo of today (contract `2.8`). The look the designer set needs the
+  velo of FE-252 as well: it draws the danger button in `velo.error`, the pink tag and the error badge in the danger
+  text, and the blue badge and tag in `velo.primary.dark`. Tag `v0.6.9`, the PR of FE-252 raises velo's pin
+  (`.github/brand-skins.json`), then the instance passports move to this tag after that velo is deployed.
+
 ## 0.6.8 (prepared; the tag waits for the customer)
 
 BE-398 (https://linear.app/velo-space/issue/BE-398): **the master hears that an administrator changed his practice,

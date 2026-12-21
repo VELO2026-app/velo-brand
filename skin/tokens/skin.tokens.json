@@ -1,7 +1,7 @@
 {
   "velo": {
     "primary": {
-      "$value": "#627a9c",
+      "$value": "#60789a",
       "dark": {
         "$value": "#4c6589"
       }
@@ -27,10 +27,10 @@
         "$value": "#4c6589"
       },
       "secondary": {
-        "$value": "rgba(76, 101, 137, 0.7)"
+        "$value": "rgba(76, 101, 137, 0.88)"
       },
       "muted": {
-        "$value": "rgba(76, 101, 137, 0.5)"
+        "$value": "rgba(76, 101, 137, 0.88)"
       },
       "placeholder": {
         "$value": "rgba(76, 101, 137, 0.9)",
@@ -62,7 +62,7 @@
       }
     },
     "success": {
-      "$value": "var(--velo-teal-400)",
+      "$value": "#48c3cd",
       "text": {
         "$value": "var(--velo-teal-700)"
       }
@@ -83,7 +83,7 @@
       }
     },
     "error": {
-      "$value": "var(--velo-pink-300)",
+      "$value": "#e36374",
       "bg": {
         "$value": "color-mix(in srgb, var(--velo-pink-100) 40%, transparent)",
         "strong": {
@@ -276,7 +276,7 @@
         "$value": "#76dde6"
       },
       "600": {
-        "$value": "#2f9ea8"
+        "$value": "#176d75"
       },
       "700": {
         "$value": "#26767d"
@@ -290,7 +290,7 @@
         "$value": "#d4863c"
       },
       "700": {
-        "$value": "#a16124"
+        "$value": "#91531f"
       },
       "800": {
         "$value": "#b45309"
@@ -304,10 +304,10 @@
         "$value": "#f795a2"
       },
       "500": {
-        "$value": "#d66674"
+        "$value": "#b84257"
       },
       "700": {
-        "$value": "#ad3444"
+        "$value": "#a23850"
       }
     },
     "blue": {
@@ -321,7 +321,7 @@
         "$value": "#91a2ba"
       },
       "400": {
-        "$value": "#619cd2"
+        "$value": "#4c6589"
       },
       "500": {
         "$value": "#627a9c"
