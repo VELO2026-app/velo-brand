@@ -287,5 +287,18 @@
       "replacing": "A new file in place of “{name}”",
       "removeConfirm": "Delete the document “{name}”? The file cannot be restored."
     }
+  },
+  "legal": {
+    "viewer": {
+      "label": "Document",
+      "meta": "Version {version} · Effective from {date}",
+      "sample": "Sample document",
+      "newVersion": "New version",
+      "newVersionSample": "New version · sample",
+      "failed": "Could not open the document",
+      "failedHint": "Check your internet connection.",
+      "unavailable": "The document is not available yet",
+      "unavailableHint": "Try again later."
+    }
   }
 }

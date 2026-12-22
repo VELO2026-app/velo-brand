@@ -5,13 +5,15 @@ out of its core, as the `texts` slot package of VELO instances (velo `tz-i18n.md
 7.4; data only, no code).
 
 ```
-primer-package.yaml   schema: 1, contract: "1.0"
+primer-package.yaml   schema: 1, contract: "1.2"
 comms/ru.yaml         the message templates, ru
 comms/en.yaml         same for en
 comms/uk.yaml         same for uk
 ui/ru.json            the interface texts velo reads only from a brand, ru (0.7.0 and later)
 ui/en.json            same for en
 ui/uk.json            same for uk
+legal/index.json      the legal documents: id, set, version, date, titles (0.7.10 and later)
+legal/<id>/<version>/<lang>.md  their texts
 README.md
 ```
 
@@ -227,7 +229,7 @@ The keys (0.7.9, velo FE-448, the switch of the meetings' platform in the consol
 | `console.settings.platform.saved` | Новые встречи создаются на {platform} | Нові зустрічі створюються на {platform} | New meetings are created on {platform} |
 | `console.settings.platform.failed` | Не удалось переключить площадку | Не вдалося перемкнути майданчик | Could not switch the platform |
 
-The keys (0.7.10, velo FE-505, the move of a session to Zoom), under `user.screens.meetCall`:
+The keys (0.7.12, velo FE-505, the move of a session to Zoom), under `user.screens.meetCall`:
 
 | key | ru | uk | en |
 |---|---|---|---|
@@ -243,6 +245,42 @@ The keys (0.7.10, velo FE-505, the move of a session to Zoom), under `user.scree
 | `move.failed` | Перенести не получилось. Проверьте интернет и повторите | Перенести не вдалося. Перевірте інтернет і повторіть | Could not move the practice. Check your internet connection and try again |
 | `move.refused` | Перенести эту практику уже нельзя | Перенести цю практику вже не можна | This practice can no longer be moved |
 | `move.mayCome` | Если связь не вернётся, мастер перенесёт практику в Zoom. Мы пришлём уведомление. | Якщо зв’язок не повернеться, майстер перенесе практику в Zoom. Ми надішлемо сповіщення. | If the connection does not come back, the master will move the practice to Zoom. We will notify you. |
+
+### `ui/`: the screen of a legal document (velo FE-194)
+
+The texts of the documents themselves are in `legal/`, below.
+
+| key | ru | uk | en |
+|---|---|---|---|
+| `legal.viewer.label` | Документ | Документ | Document |
+| `legal.viewer.meta` | Версия {version} · Действует с {date} | Версія {version} · Діє з {date} | Version {version} · Effective from {date} |
+| `legal.viewer.sample` | Пример документа | Приклад документа | Sample document |
+| `legal.viewer.newVersion` | Новая версия | Нова версія | New version |
+| `legal.viewer.newVersionSample` | Новая версия · пример | Нова версія · приклад | New version · sample |
+| `legal.viewer.failed` | Не удалось открыть документ | Не вдалося відкрити документ | Could not open the document |
+| `legal.viewer.failedHint` | Проверьте подключение к интернету. | Перевірте підключення до інтернету. | Check your internet connection. |
+| `legal.viewer.unavailable` | Документ пока недоступен | Документ поки недоступний | The document is not available yet |
+| `legal.viewer.unavailableHint` | Попробуйте ещё раз позже. | Спробуйте ще раз пізніше. | Try again later. |
+
+## `legal/`: the legal documents
+
+What a person accepts when signing up (the set `user`) and a master in the application (the set `master`). velo shows
+the texts as they are and records each consent: who, which document, which version, in which language, when (velo BE-225).
+
+| id | set | ru | uk | en |
+|---|---|---|---|---|
+| `terms` | user | Условия использования | Умови використання | Terms of Use |
+| `privacy` | user | Политика конфиденциальности | Політика конфіденційності | Privacy Policy |
+| `master-agreement` | master | Соглашение с мастером | Угода з майстром | Agreement with the Master |
+
+Version `0.1` is a temporary line in every one until the lawyer's texts come.
+A version below `1.0` is a draft: velo marks its text as a sample (`legal.viewer.sample` in `ui/`, velo FE-194). The
+lawyer's first text comes as `1.0`.
+
+- `index.json` names the documents: `id` (a-z, 0-9, "-"), `set`, `version` (`X.Y`), `effective_from`, a `title` per
+  language. `<id>/<version>/<lang>.md` is the text: Markdown, no HTML, no images, one for every sheet of `comms/`.
+- **A new version**: a new folder, the new `version` and `effective_from` in the index, the old folder deleted. A text is
+  never changed under a version that was released: the consents name the version.
 
 ## Check
 

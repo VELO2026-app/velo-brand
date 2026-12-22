@@ -1,5 +1,7 @@
 # A VELO texts package: data only (slot `texts`, velo tz-i18n.md section 7.4).
 # Languages: ru, en, uk (one comms/<lang>.yaml and one ui/<lang>.json each;
 # ui/ since 0.7.0, velo BE-409).
+# legal/ is the legal documents of the instance (contract 1.2, velo BE-225):
+# index.json names them, <id>/<version>/<lang>.md are their texts.
 schema: 1
-contract: "1.0"
+contract: "1.2"
