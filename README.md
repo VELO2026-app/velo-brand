@@ -54,8 +54,8 @@ screen of FE-197 after its review; the rest is the 0.7.2 one), v0.7.4 (texts onl
 `texts/ui/` and the three templates of a session moved to Zoom in `texts/comms/`, BE-372, BE-407; the velo of those
 needs it, see CHANGELOG; the rest is the 0.7.3 one), v0.7.5 (texts only: the comment of a method request,
 `user.screens.editProfile.methods.comment` in `texts/ui/`; goes with the velo of FE-515; the rest is the 0.7.4 one),
-v0.7.6 (texts only: the document of a method request, `user.screens.editProfile.methods.document` in `texts/ui/`; goes
-with the velo of FE-518; the rest is the 0.7.5 one):
+v0.7.7 (texts only: the document of a method request, `user.screens.editProfile.methods.document` in `texts/ui/`; goes
+with the velo of FE-518; the rest is the 0.7.6 one):
 
 ```yaml
 packages:

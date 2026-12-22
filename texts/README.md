@@ -167,7 +167,7 @@ The keys (0.7.5, velo FE-515, the comment of a request to change methods):
 | `user.screens.editProfile.methods.comment.label` | Комментарий для администратора (необязательно) | Коментар для адміністратора (необов’язково) | Comment for the administrator (optional) |
 | `user.screens.editProfile.methods.comment.placeholder` | Например, какое обучение вы прошли | Наприклад, яке навчання ви пройшли | For example, the training you have completed |
 
-The keys (0.7.6, velo FE-518, the document of a request to change methods), under `user.screens.editProfile.methods.document`:
+The keys (0.7.7, velo FE-518, the document of a request to change methods), under `user.screens.editProfile.methods.document`:
 
 | key | ru | uk | en |
 |---|---|---|---|
