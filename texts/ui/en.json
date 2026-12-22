@@ -197,6 +197,15 @@
           "comment": {
             "label": "Comment for the administrator (optional)",
             "placeholder": "For example, the training you have completed"
+          },
+          "document": {
+            "add": "Attach a document",
+            "title": "Document for the request (optional)",
+            "hint": "A diploma or a certificate: PDF, JPEG or PNG, up to 10 MB. The administrator will see it with the request.",
+            "none": "No document",
+            "upload": "Upload a file",
+            "remove": "Delete the chosen document",
+            "consentRequired": "Give your consent to the processing of the documents"
           }
         }
       }
