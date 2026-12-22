@@ -122,7 +122,8 @@ before BE-137, which drops them:
 | `masterScreens.masterApply.document.tooMany` | Можно загрузить не больше 20 документов | Можна завантажити не більше 20 документів | You can upload at most 20 documents |
 | `masterScreens.masterApply.document.failed` | Не получилось. Попробуйте ещё раз | Не вийшло. Спробуйте ще раз | That did not work. Please try again |
 
-The keys (0.7.1, velo FE-197, the call screen of a practice on meet): the whole group `user.screens.meetCall`, 77 keys.
+The keys (0.7.1, velo FE-197, the call screen of a practice on meet): the whole group `user.screens.meetCall`, 79 keys (two of
+them, `end.replaced`, since 0.7.3).
 `{n}` is how many people are in the call, `{name}` a person's name, `{time}` when the entry opens.
 
 The keys (0.7.2, velo FE-405 and FE-406, the screens that show the documents):
