@@ -1,5 +1,25 @@
 # Changelog
 
+## 0.7.2 (prepared; the tag waits for the owner)
+
+FE-405, FE-406 (https://linear.app/velo-space/issue/FE-405, https://linear.app/velo-space/issue/FE-406): **the words of
+the screens that show a master's education documents.** `texts/ui/` only; `skin/` is the 0.6.12 one (contract `2.11`), `texts/comms/` the 0.6.8 one, `seeds/` the 0.6.5 one.
+
+- `texts/ui/{ru,uk,en}.json`, a new root `education`, 21 keys per language, none of them in velo's catalogs:
+  - `education.title`, `education.status.*`, `education.mine.*`: the documents screen of the master's profile and the
+    section of the client's card;
+  - `education.mine.hint.*`: what the statuses mean for the master. The app is not told whether the instance shows the
+    documents to clients (`education_documents_public`), so gold says "may be shown to clients": true with the setting on
+    and off;
+  - `education.viewer.*`: the scan on the whole screen (its slider's name, a document taken back, a file that cannot be
+    shown);
+  - `education.admin.*`: the card of the console (add, check, replace, delete).
+- Checked with velo's `frontend/scripts/validate-texts.mjs` of the FE-405 branch: 0 problems; `education` is named a dead
+  key in each language, by design.
+- **Order of release.** The tag first: on a velo without FE-405 the keys are dead keys, nothing on screen changes. Then
+  velo raises its pin (`.github/brand-skins.json`) to `v0.7.2`. The velo of FE-405 with an older tag shows the keys'
+  paths, only where one of the two education settings is on or a master has documents.
+
 ## 0.7.1 (prepared; the tag waits for the customer)
 
 FE-197 (https://linear.app/velo-space/issue/FE-197): **the words of the call screen of a practice on meet.**

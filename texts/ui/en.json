@@ -166,5 +166,38 @@
         }
       }
     }
+  },
+  "education": {
+    "title": "Education and certificates",
+    "status": {
+      "verified": "Verified",
+      "onReview": "On review"
+    },
+    "mine": {
+      "list": "Your documents",
+      "none": "No documents yet.",
+      "support": "Change or add a document → Support",
+      "hint": {
+        "none": "Diplomas and certificates are checked by an administrator.",
+        "review": "An administrator is checking your documents.",
+        "verified": "All your documents are verified. They may be shown to clients in your profile.",
+        "partial": "Some of your documents are verified and may be shown to clients in your profile. An administrator is still checking the rest."
+      }
+    },
+    "viewer": {
+      "slides": "Documents",
+      "gone": "This document is no longer available",
+      "unreadable": "The file cannot be shown: it is damaged or protected with a password"
+    },
+    "admin": {
+      "none": "No documents yet.",
+      "add": "Add a document",
+      "verify": "Mark as verified",
+      "unverify": "Remove the mark",
+      "pickFile": "Choose a file",
+      "replace": "Replace the file",
+      "replacing": "A new file in place of “{name}”",
+      "removeConfirm": "Delete the document “{name}”? The file cannot be restored."
+    }
   }
 }
