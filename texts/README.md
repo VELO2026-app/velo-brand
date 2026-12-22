@@ -167,6 +167,17 @@ The keys (0.7.5, velo FE-515, the comment of a request to change methods):
 | `user.screens.editProfile.methods.comment.label` | Комментарий для администратора (необязательно) | Коментар для адміністратора (необов’язково) | Comment for the administrator (optional) |
 | `user.screens.editProfile.methods.comment.placeholder` | Например, какое обучение вы прошли | Наприклад, яке навчання ви пройшли | For example, the training you have completed |
 
+The keys (0.7.6, velo FE-518, the document of a request to change methods), under `user.screens.editProfile.methods.document`:
+
+| key | ru | uk | en |
+|---|---|---|---|
+| `add` | Приложить документ | Додати документ | Attach a document |
+| `title` | Документ к заявке (необязательно) | Документ до заявки (необов’язково) | Document for the request (optional) |
+| `hint` | Диплом или сертификат: PDF, JPEG или PNG, до 10 МБ. Администратор увидит его вместе с заявкой. | Диплом або сертифікат: PDF, JPEG або PNG, до 10 МБ. Адміністратор побачить його разом із заявкою. | A diploma or a certificate: PDF, JPEG or PNG, up to 10 MB. The administrator will see it with the request. |
+| `none` | Без документа | Без документа | No document |
+| `upload` | Загрузить новый документ | Завантажити новий документ | Upload a new document |
+| `consentRequired` | Дайте согласие на обработку документов | Дайте згоду на обробку документів | Give your consent to the processing of the documents |
+
 ## Check
 
 Needs comms with `comms validate --profile <velo>/comms-profile --texts <this dir>`
