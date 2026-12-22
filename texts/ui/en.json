@@ -33,6 +33,21 @@
           }
         }
       }
+    },
+    "companies": {
+      "invite": {
+        "title": "Invite link",
+        "hint": "Employees and their families join the company by the link or the QR code.",
+        "frozen": "The company is frozen: nobody can join by the link for now.",
+        "copy": "Copy link",
+        "copyFailed": "Could not copy. Select the link on the card",
+        "download": "Download QR",
+        "downloadFailed": "Could not download the QR code",
+        "change": "Change link",
+        "changeConfirm": "The old link and QR code will stop working. Everyone who has already joined stays in the company.",
+        "changed": "Link changed",
+        "changeFailed": "Could not change the link"
+      }
     }
   },
   "masterScreens": {

@@ -13,6 +13,19 @@ methods.** `texts/ui/` only; `skin/` is the 0.6.12 one (contract `2.11`), `texts
   FE-518 the seven keys are dead keys, nothing on screen changes. The velo of FE-518 with an older tag shows the keys' paths
   at the document.
 
+## 0.7.6 (prepared; the tag waits for the owner)
+
+FE-456 (https://linear.app/velo-space/issue/FE-456): **the words of a company's invite link and QR code on its card in the
+console.** `texts/ui/` only; `skin/` is the 0.6.12 one (contract `2.11`), `texts/comms/` the 0.7.4 one, `seeds/`
+the 0.6.5 one.
+
+- `texts/ui/{ru,uk,en}.json`, new, in no catalog of velo: 11 keys per language under `console.companies.invite` -- `title`,
+  `hint`, `frozen`, `copy`, `copyFailed`, `download`, `downloadFailed`, `change`, `changeConfirm`, `changed`, `changeFailed`.
+- Checked with velo's `frontend/scripts/validate-texts.mjs` of the FE-456 branch: 0 problems.
+- **Order of release.** The tag first, then velo raises its pin (`.github/brand-skins.json`) to `v0.7.6`: on a velo without
+  FE-456 the keys are dead keys, nothing on screen changes. The velo of FE-456 with an older tag shows the keys' paths on
+  the card.
+
 ## 0.7.5 (prepared; the tag waits for the owner)
 
 FE-515 (https://linear.app/velo-space/issue/FE-515): **the words of the comment a master sends with a request to change
