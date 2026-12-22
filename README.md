@@ -61,7 +61,9 @@ with the velo of FE-518; the rest is the 0.7.6 one),
 v0.7.8 (texts only: the admins' note about an employee of a company, `console.companies.employees` in `texts/ui/`; goes
 with the velo of FE-484; the rest is the 0.7.7 one),
 v0.7.9 (texts only: the switch of the meetings' platform, `console.settings.platform` in `texts/ui/`; goes with the velo of
-FE-448; the rest is the 0.7.8 one):
+FE-448; the rest is the 0.7.8 one),
+v0.7.10 (texts only: the move of a session to Zoom, `user.screens.meetCall.move` and `.end.moved` in `texts/ui/`; goes with
+the velo of FE-505; the rest is the 0.7.9 one):
 
 ```yaml
 packages:

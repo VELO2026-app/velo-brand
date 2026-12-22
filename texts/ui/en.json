@@ -212,12 +212,28 @@
           },
           "back": "Back",
           "toDashboard": "To the home screen",
-          "toFeedback": "Share your impression"
+          "toFeedback": "Share your impression",
+          "moved": {
+            "title": "The practice continues in Zoom",
+            "text": "Press “Join” to be together again."
+          }
         },
         "entry": {
           "unavailable": "Entry is unavailable",
           "unavailableText": "This meeting cannot be joined. Contact support.",
           "notBookedHint": "Book the practice and the entry will open here"
+        },
+        "move": {
+          "action": "Move to Zoom",
+          "lostTitle": "The video call is not working",
+          "wait": "Wait a little longer",
+          "askTitle": "Move the practice to Zoom?",
+          "askText": "The participants will be notified and will join in Zoom. The practice cannot be moved back here.",
+          "zoomBusy": "Zoom is busy with another practice now. Try again in a minute",
+          "inProgress": "The practice is already being moved. Try again in a minute",
+          "failed": "Could not move the practice. Check your internet connection and try again",
+          "refused": "This practice can no longer be moved",
+          "mayCome": "If the connection does not come back, the master will move the practice to Zoom. We will notify you."
         }
       },
       "editProfile": {

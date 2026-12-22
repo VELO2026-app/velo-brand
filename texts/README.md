@@ -227,6 +227,23 @@ The keys (0.7.9, velo FE-448, the switch of the meetings' platform in the consol
 | `console.settings.platform.saved` | Новые встречи создаются на {platform} | Нові зустрічі створюються на {platform} | New meetings are created on {platform} |
 | `console.settings.platform.failed` | Не удалось переключить площадку | Не вдалося перемкнути майданчик | Could not switch the platform |
 
+The keys (0.7.10, velo FE-505, the move of a session to Zoom), under `user.screens.meetCall`:
+
+| key | ru | uk | en |
+|---|---|---|---|
+| `end.moved.title` | Практика продолжится в Zoom | Практика продовжиться в Zoom | The practice continues in Zoom |
+| `end.moved.text` | Нажмите «Войти», и вы снова будете вместе. | Натисніть «Увійти», і ви знову будете разом. | Press “Join” to be together again. |
+| `move.action` | Перенести в Zoom | Перенести в Zoom | Move to Zoom |
+| `move.lostTitle` | Видеосвязь не работает | Відеозв’язок не працює | The video call is not working |
+| `move.wait` | Подождать ещё | Зачекати ще | Wait a little longer |
+| `move.askTitle` | Перенести практику в Zoom? | Перенести практику в Zoom? | Move the practice to Zoom? |
+| `move.askText` | Участники получат уведомление и войдут в Zoom. Вернуть практику сюда не получится. | Учасники отримають сповіщення й увійдуть до Zoom. Повернути практику сюди не вийде. | The participants will be notified and will join in Zoom. The practice cannot be moved back here. |
+| `move.zoomBusy` | Сейчас Zoom занят другой практикой. Попробуйте через минуту | Зараз Zoom зайнятий іншою практикою. Спробуйте за хвилину | Zoom is busy with another practice now. Try again in a minute |
+| `move.inProgress` | Практика уже переносится. Повторите через минуту | Практику вже переносять. Повторіть за хвилину | The practice is already being moved. Try again in a minute |
+| `move.failed` | Перенести не получилось. Проверьте интернет и повторите | Перенести не вдалося. Перевірте інтернет і повторіть | Could not move the practice. Check your internet connection and try again |
+| `move.refused` | Перенести эту практику уже нельзя | Перенести цю практику вже не можна | This practice can no longer be moved |
+| `move.mayCome` | Если связь не вернётся, мастер перенесёт практику в Zoom. Мы пришлём уведомление. | Якщо зв’язок не повернеться, майстер перенесе практику в Zoom. Ми надішлемо сповіщення. | If the connection does not come back, the master will move the practice to Zoom. We will notify you. |
+
 ## Check
 
 Needs comms with `comms validate --profile <velo>/comms-profile --texts <this dir>`
