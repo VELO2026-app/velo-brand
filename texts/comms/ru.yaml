@@ -715,45 +715,6 @@ practice.deleted_by_admin:
     subject: "Администратор удалил ваш черновик"
     body: "Администратор удалил ваш черновик «{practice_title}» ({scheduled_at}).\n\nЧерновик больше недоступен.\n\nПодробности — в приложении VELO."
 
-# variables: master_name, practice_title
-practice.moved_to_zoom:
-  in_app:
-    title: "Практика продолжится в Zoom"
-    body: "Практика «{practice_title}» продолжится в Zoom. Нажмите «Войти»."
-  telegram:
-    title: "Практика продолжится в Zoom"
-    body: "🔁 Практика <b>{practice_title}</b> продолжится в Zoom.\n\nНажмите «Войти»."
-    button_text: "Открыть практику"
-  email:
-    subject: "Практика продолжится в Zoom"
-    body: "Практика «{practice_title}» продолжится в Zoom.\n\nНажмите «Войти» в приложении VELO."
-
-# variables: master_name, practice_title
-practice.moved_to_zoom_admins:
-  in_app:
-    title: "Практику перенесли в Zoom"
-    body: "Практику «{practice_title}» мастера {master_name} перенесли в Zoom."
-  telegram:
-    title: "Практику перенесли в Zoom"
-    body: "🔁 Практику <b>{practice_title}</b> мастера {master_name} перенесли в Zoom."
-    button_text: "Открыть практику"
-  email:
-    subject: "Практику перенесли в Zoom"
-    body: "Практику «{practice_title}» мастера {master_name} перенесли в Zoom."
-
-# variables: master_name, practice_title
-practice.zoom_busy_admins:
-  in_app:
-    title: "Zoom занят"
-    body: "Практику «{practice_title}» мастера {master_name} не удалось перенести в Zoom: Zoom занят другой практикой."
-  telegram:
-    title: "Zoom занят"
-    body: "⛔ Практику <b>{practice_title}</b> мастера {master_name} не удалось перенести в Zoom: Zoom занят другой практикой."
-    button_text: "Открыть практику"
-  email:
-    subject: "Zoom занят"
-    body: "Практику «{practice_title}» мастера {master_name} не удалось перенести в Zoom: Zoom занят другой практикой."
-
 # variables: master_name, practice_title, scheduled_at
 practice.one_on_one_assigned:
   in_app:

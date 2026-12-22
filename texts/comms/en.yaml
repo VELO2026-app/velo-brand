@@ -715,45 +715,6 @@ practice.deleted_by_admin:
     subject: "An administrator deleted your draft"
     body: "An administrator deleted your draft “{practice_title}” ({scheduled_at}).\n\nThe draft is no longer available.\n\nDetails are in the VELO app."
 
-# variables: master_name, practice_title
-practice.moved_to_zoom:
-  in_app:
-    title: "Practice continues in Zoom"
-    body: "Practice “{practice_title}” continues in Zoom. Press “Join”."
-  telegram:
-    title: "Practice continues in Zoom"
-    body: "🔁 Practice <b>{practice_title}</b> continues in Zoom.\n\nPress “Join”."
-    button_text: "Open practice"
-  email:
-    subject: "Practice continues in Zoom"
-    body: "Practice “{practice_title}” continues in Zoom.\n\nPress “Join” in the VELO app."
-
-# variables: master_name, practice_title
-practice.moved_to_zoom_admins:
-  in_app:
-    title: "Practice moved to Zoom"
-    body: "The practice “{practice_title}” of the master {master_name} was moved to Zoom."
-  telegram:
-    title: "Practice moved to Zoom"
-    body: "🔁 The practice <b>{practice_title}</b> of the master {master_name} was moved to Zoom."
-    button_text: "Open practice"
-  email:
-    subject: "Practice moved to Zoom"
-    body: "The practice “{practice_title}” of the master {master_name} was moved to Zoom."
-
-# variables: master_name, practice_title
-practice.zoom_busy_admins:
-  in_app:
-    title: "Zoom is busy"
-    body: "The practice “{practice_title}” of the master {master_name} could not be moved to Zoom: Zoom is busy with another practice."
-  telegram:
-    title: "Zoom is busy"
-    body: "⛔ The practice <b>{practice_title}</b> of the master {master_name} could not be moved to Zoom: Zoom is busy with another practice."
-    button_text: "Open practice"
-  email:
-    subject: "Zoom is busy"
-    body: "The practice “{practice_title}” of the master {master_name} could not be moved to Zoom: Zoom is busy with another practice."
-
 # variables: master_name, practice_title, scheduled_at
 practice.one_on_one_assigned:
   in_app:

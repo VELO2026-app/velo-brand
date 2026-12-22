@@ -122,13 +122,34 @@ before BE-137, which drops them:
 | `masterScreens.masterApply.document.tooMany` | Можно загрузить не больше 20 документов | Можна завантажити не більше 20 документів | You can upload at most 20 documents |
 | `masterScreens.masterApply.document.failed` | Не получилось. Попробуйте ещё раз | Не вийшло. Спробуйте ще раз | That did not work. Please try again |
 
-The keys (0.7.1, velo BE-372, the option `meet` of the console's instance panel). They are in the core of a velo
-before BE-372, which drops them:
+The keys (0.7.1, velo FE-197, the call screen of a practice on meet): the whole group `user.screens.meetCall`, 77 keys.
+`{n}` is how many people are in the call, `{name}` a person's name, `{time}` when the entry opens.
+
+The keys (0.7.2, velo FE-405 and FE-406, the screens that show the documents):
 
 | key | ru | uk | en |
 |---|---|---|---|
-| `console.settings.instance.option.meet.title` | Meet | Meet | Meet |
-| `console.settings.instance.option.meet.hint` | Встречи практик в Meet | Зустрічі практик у Meet | Practice meetings in Meet |
+| `education.title` | Образование и сертификаты | Освіта та сертифікати | Education and certificates |
+| `education.status.verified` | Проверено | Перевірено | Verified |
+| `education.status.onReview` | На проверке | На перевірці | On review |
+| `education.mine.list` | Ваши документы | Ваші документи | Your documents |
+| `education.mine.none` | Документов пока нет. | Документів ще немає. | No documents yet. |
+| `education.mine.support` | Изменить или добавить документ → Поддержка | Змінити або додати документ → Підтримка | Change or add a document → Support |
+| `education.mine.hint.none` | Дипломы и сертификаты проверяет администратор. | Дипломи та сертифікати перевіряє адміністратор. | Diplomas and certificates are checked by an administrator. |
+| `education.mine.hint.review` | Администратор проверяет ваши документы. | Адміністратор перевіряє ваші документи. | An administrator is checking your documents. |
+| `education.mine.hint.verified` | Все документы проверены. Они могут быть показаны клиентам в вашем профиле. | Усі документи перевірено. Їх можуть бачити клієнти у вашому профілі. | All your documents are verified. They may be shown to clients in your profile. |
+| `education.mine.hint.partial` | Часть документов проверена и может быть показана клиентам в вашем профиле. Остальные ещё проверяет администратор. | Частину документів перевірено, її можуть бачити клієнти у вашому профілі. Решту ще перевіряє адміністратор. | Some of your documents are verified and may be shown to clients in your profile. An administrator is still checking the rest. |
+| `education.viewer.slides` | Документы | Документи | Documents |
+| `education.viewer.gone` | Документ больше недоступен | Документ більше недоступний | This document is no longer available |
+| `education.viewer.unreadable` | Не получилось показать файл: он повреждён или защищён паролем | Не вдалося показати файл: він пошкоджений або захищений паролем | The file cannot be shown: it is damaged or protected with a password |
+| `education.admin.none` | Документов пока нет. | Документів ще немає. | No documents yet. |
+| `education.admin.add` | Добавить документ | Додати документ | Add a document |
+| `education.admin.verify` | Отметить проверенным | Позначити перевіреним | Mark as verified |
+| `education.admin.unverify` | Снять отметку | Зняти позначку | Remove the mark |
+| `education.admin.pickFile` | Выбрать файл | Вибрати файл | Choose a file |
+| `education.admin.replace` | Заменить файл | Замінити файл | Replace the file |
+| `education.admin.replacing` | Новый файл вместо «{name}» | Новий файл замість «{name}» | A new file in place of “{name}” |
+| `education.admin.removeConfirm` | Удалить документ «{name}»? Файл не восстановить. | Видалити документ «{name}»? Файл не можна буде відновити. | Delete the document “{name}”? The file cannot be restored. |
 
 ## Check
 
