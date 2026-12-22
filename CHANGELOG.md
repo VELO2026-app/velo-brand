@@ -1,5 +1,24 @@
 # Changelog
 
+## 0.7.1 (prepared; the tag waits for the customer)
+
+FE-197 (https://linear.app/velo-space/issue/FE-197): **the words of the call screen of a practice on meet.**
+`texts/ui/` only; `skin/` is the 0.6.12 one (contract `2.11`), `texts/comms/` the 0.6.8 one, `seeds/` the 0.6.5 one. The owner's ruling of 22.12 again: a new text of a velo delivery is written into the brands
+only (velo lists the keys in `frontend/src/locales/brand-keys.json`).
+
+- `texts/ui/{ru,uk,en}.json`, the group `user.screens.meetCall`, 77 new keys per language: the check of the camera and
+  the microphone, the entry and the wait for the host, the controls and their names for a screen reader, a lost
+  connection, leaving and ending for everybody, the end screens (too early, ended, full, too many attempts, changed,
+  removed, unavailable, unsupported browser, failed), and the entry block of the practice screen.
+  The meeting is a "практика" led by a "мастер", as everywhere in the gold package.
+  Nothing names the product behind the calls.
+- The words are the frontend's draft: the owner let the screen be made before the designer (23.12); she and the PM may
+  change them here, without a delivery of velo.
+- Checked with velo's `frontend/scripts/validate-texts.mjs` of the FE-197 branch: 0 problems.
+- **Order of release.** The tag first: on a velo without FE-197 the keys are dead keys (warnings; the machine takes the
+  package), nothing on screen changes. Then velo's FE-197 raises its pin (`.github/brand-skins.json`) to `v0.7.1`. The
+  other way round a call screen shows key paths instead of words.
+
 ## 0.7.0 (prepared; the tag waits for the customer)
 
 BE-409 (https://linear.app/velo-space/issue/BE-409): **the words of the translation quotas, and the first interface
