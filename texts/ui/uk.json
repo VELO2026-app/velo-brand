@@ -1,0 +1,24 @@
+{
+  "adminScreens": {
+    "adminSupportDetail": {
+      "translation": {
+        "quota": "Не перекладено: квота",
+        "translate": "Перекласти"
+      }
+    }
+  },
+  "console": {
+    "settings": {
+      "values": {
+        "field": {
+          "support_translation_daily_limit": {
+            "label": "Перекладів повідомлень у підтримку на день на людину"
+          },
+          "bio_translation_daily_versions": {
+            "label": "Перекладів «Про себе» на день на майстра"
+          }
+        }
+      }
+    }
+  }
+}

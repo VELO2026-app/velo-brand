@@ -1,5 +1,38 @@
 # Changelog
 
+## 0.7.0 (prepared; the tag waits for the customer)
+
+BE-409 (https://linear.app/velo-space/issue/BE-409): **the words of the translation quotas, and the first interface
+texts of the gold package.** `texts/` only: `texts/comms/` is the 0.6.8 one, `skin/` the 0.6.12 one (contract `2.11`),
+`seeds/` the 0.6.5 one. Owner's ruling of 22.12: what differs between instances, the interface texts included, lives in
+the brands; velo's core keeps its old strings until BE-411, and a new text of a velo delivery is written into the brands
+only (velo lists such keys in `frontend/src/locales/brand-keys.json`).
+
+- `texts/ui/{ru,uk,en}.json`, new -- a new part of the package, so the minor goes up (as `seeds/` did at 0.5.0). Four
+  keys per language, none of them in velo's catalogs:
+  - `adminScreens.adminSupportDetail.translation.quota`: "Не переведено: квота" / "Не перекладено: квота" / "Not
+    translated: quota" -- the mark of a user's support message over their day's quota, in the admin's feed;
+  - `adminScreens.adminSupportDetail.translation.translate`: "Перевести" / "Перекласти" / "Translate" -- the button
+    next to it (the admin's own retry; a failed job keeps velo's "Повторить");
+  - `console.settings.values.field.support_translation_daily_limit.label`: "Переводов сообщений в поддержку в день на
+    человека" / "Перекладів повідомлень у підтримку на день на людину" / "Support message translations per person a
+    day";
+  - `console.settings.values.field.bio_translation_daily_versions.label`: "Переводов «О себе» в день на мастера" /
+    "Перекладів «Про себе» на день на майстра" / "“About” translations per master a day" -- the en "About" in quotes, as
+    the console names the field.
+
+  The words were approved by the owner (22.12). No hint for the two settings, as their neighbour
+  `transcription_daily_limit` has none.
+- `texts/primer-package.yaml`: the comment names `ui/`; `contract: "1.0"` stays (`ui/` is part of contract 1.0).
+- `texts/README.md`: the section `ui/`; `README.md`: the layout and the tag.
+- Checked with velo's `frontend/scripts/validate-texts.mjs` of the BE-409 branch: 0 problems, 12 warnings -- the four
+  keys in each language named dead keys (velo's catalogs do not hold them, by design, until velo BE-411). `texts/comms/`
+  is not changed.
+- **Order of release.** The tag first: on a velo without BE-409 the keys are dead keys (warnings; the machine takes the
+  package), nothing on screen changes. Then velo's BE-409 raises its pin (`.github/brand-skins.json`) and the skinned
+  bundle budget's tag (`frontend/bundle-budget.json`) to `v0.7.0`. The instance passport takes this tag together with
+  that velo: the velo of BE-409 with an older tag shows the four keys' paths.
+
 ## 0.6.12
 
 FE-496 to FE-502 (https://linear.app/velo-space/issue/FE-496): **seven gold colors of DSGN-19** (the designer's

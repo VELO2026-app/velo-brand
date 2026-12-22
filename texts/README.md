@@ -1,13 +1,17 @@
 # VELO texts
 
-The VELO wording of the messages a person receives, as the `texts` slot package of
-VELO instances (velo `tz-i18n.md` section 7.4; data only, no code).
+The VELO wording of the messages a person receives and of the interface texts velo keeps
+out of its core, as the `texts` slot package of VELO instances (velo `tz-i18n.md` section
+7.4; data only, no code).
 
 ```
 primer-package.yaml   schema: 1, contract: "1.0"
 comms/ru.yaml         the message templates, ru
 comms/en.yaml         same for en
 comms/uk.yaml         same for uk
+ui/ru.json            the interface texts velo reads only from a brand, ru (0.7.0 and later)
+ui/en.json            same for en
+ui/uk.json            same for uk
 README.md
 ```
 
@@ -69,7 +73,36 @@ pages of an AI client (comms `deploy/contract/profile.schema.json` `$defs/oauthT
   may stand in a text of the page alone -- here in `consent_heading`; a text of a right takes no placeholder.
   `signin_retry` shows both after a refused address and after a wrong code.
 
+## `ui/`: the interface texts velo reads only from a brand (0.7.0 and later)
+
+Owner's ruling of 22.12 (velo BE-409): what differs between instances, the interface texts
+included, lives in the brands; velo's core keeps its old strings until velo BE-411, and a
+new text of a velo delivery is written into the brands only, never into velo's catalogs.
+velo lists the keys it reads that way in `frontend/src/locales/brand-keys.json`.
+
+- The form of velo's catalogs (`frontend/src/locales/<lang>/*.json` merged root-wise):
+  nested objects, string leaves. The instance serves the folder at `/texts/ui/<lang>.json`
+  and the app lays it over its catalogs at start (velo `src/platform/texts.ts`).
+- Only keys velo's core does not hold: the gold words of everything else are velo's own
+  catalogs, so nothing here re-words them.
+- A velo that reads a key and an instance whose package lacks it (an older tag, no
+  package) shows the key's path on screen (velo's ruling 26): a velo delivery that adds a
+  key here raises velo's pin to the tag that has it.
+- velo's `frontend/scripts/validate-texts.mjs` names these keys dead keys -- warnings, 0
+  problems: it compares a package with velo's catalogs alone, and these keys are not in
+  them by design (until velo BE-411).
+
+The keys (0.7.0, velo BE-409, the translation quotas):
+
+| key | ru | uk | en |
+|---|---|---|---|
+| `adminScreens.adminSupportDetail.translation.quota` | Не переведено: квота | Не перекладено: квота | Not translated: quota |
+| `adminScreens.adminSupportDetail.translation.translate` | Перевести | Перекласти | Translate |
+| `console.settings.values.field.support_translation_daily_limit.label` | Переводов сообщений в поддержку в день на человека | Перекладів повідомлень у підтримку на день на людину | Support message translations per person a day |
+| `console.settings.values.field.bio_translation_daily_versions.label` | Переводов «О себе» в день на мастера | Перекладів «Про себе» на день на майстра | “About” translations per master a day |
+
 ## Check
 
 Needs comms with `comms validate --profile <velo>/comms-profile --texts <this dir>`
-(comms 4.4). The velo CI runs it on the pinned tag.
+(comms 4.4). The velo CI runs it on the pinned tag. `ui/`: `node
+frontend/scripts/validate-texts.mjs <this dir>` from a velo checkout -- 0 problems.

@@ -6,7 +6,8 @@ version an instance shows is in its passport. Same layout as `goodo-brand`.
 
 ```
 skin/       the look -- slot packages.skin of velo (apply: build)
-texts/      the message templates, comms/{ru,en,uk}.yaml -- slot texts of velo (FE-280)
+texts/      the message templates, comms/{ru,en,uk}.yaml, and the interface texts velo
+            reads only from a brand, ui/{ru,en,uk}.json (0.7.0) -- slot texts of velo (FE-280)
 seeds/      demo data, the sets demo and loadtest -- slot seeds of velo (BE-232)
 fonts-src/  sources of the VELO Marmelad fonts (TTF, SFD, OFL.txt); not part of
             any package
@@ -42,7 +43,9 @@ FE-245; goes with the velo of those tasks, see CHANGELOG; `texts/` is the 0.6.8 
 v0.6.12 (contract 2.11, velo with FE-496 and later: seven colors of DSGN-19; `texts/` is the 0.6.8 one, `seeds/` the
 0.6.5 one), v0.6.11 (contract 2.10, velo with FE-495 and later: the menu's `velo.menu.border` and
 `velo.menu.danger`; `texts/` is the 0.6.8 one, `seeds/` the 0.6.5 one), v0.6.10 (contract 2.9, velo with FE-244 and later: the secondary text on the light-blue tint
-`velo.text.on.tint.secondary`; `texts/` is the 0.6.8 one, `seeds/` the 0.6.5 one):
+`velo.text.on.tint.secondary`; `texts/` is the 0.6.8 one, `seeds/` the 0.6.5 one), v0.7.0 (texts only: adds
+`texts/ui/`, the interface texts velo reads only from a brand -- first the four of the translation quotas, BE-409;
+goes with the velo of BE-409, see CHANGELOG; `skin/` is the 0.6.12 one, contract 2.11, `seeds/` the 0.6.5 one):
 
 ```yaml
 packages:

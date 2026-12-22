@@ -1,0 +1,24 @@
+{
+  "adminScreens": {
+    "adminSupportDetail": {
+      "translation": {
+        "quota": "Not translated: quota",
+        "translate": "Translate"
+      }
+    }
+  },
+  "console": {
+    "settings": {
+      "values": {
+        "field": {
+          "support_translation_daily_limit": {
+            "label": "Support message translations per person a day"
+          },
+          "bio_translation_daily_versions": {
+            "label": "“About” translations per master a day"
+          }
+        }
+      }
+    }
+  }
+}
