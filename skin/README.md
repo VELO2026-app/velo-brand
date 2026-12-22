@@ -6,7 +6,7 @@ of `frontend/public/` (icons, `bg/`, `onboarding/`). The font is VELO Marmelad
 (since 0.3.0, FE-278).
 
 ```
-primer-package.yaml          schema: 1, contract: "2.10"
+primer-package.yaml          schema: 1, contract: "2.11"
 tokens/brand.tokens.json     $extensions["velo-skin"]: displayName, shortName,
                              themeColor, backgroundColor, fonts, supportEmail
 tokens/skin.tokens.json      W3C DTCG values at the paths of velo's
@@ -33,6 +33,24 @@ the picked time zone row sit on the tint `#e7ebf0`, where `velo.text.secondary` 
 `velo.menu.border` = `#aabedc` (the frame and the dividers of the open three-dots menu) and `velo.menu.danger` =
 `#cf243d` (the text and icons of the destructive commands), contract 2.10, since 0.6.11; the designer's values for
 DSGN-19, the owner's decision of 21.12. velo's core sets them to `velo.border` and `velo.danger.text`.
+
+## Colors of DSGN-19 (velo FE-496 to FE-502)
+
+Contract 2.11, since 0.6.12; the designer's values for DSGN-19, the owner's decision of 22.12. In velo's core each one
+equals an existing token.
+
+| Token | Value | Where | Core |
+|---|---|---|---|
+| `velo.secondary.text.70` | `rgba(76, 101, 137, 0.7)` | secondary text and dates, student profile, check-ins | `velo.text.secondary` |
+| `velo.feedback.danger.text` | `#ad3444` | block notice, record-deleted notice | `velo.danger.text` |
+| `velo.diary.input.bg` | `rgba(98, 122, 156, 0.15)` | the student's input and search fields | `velo.glass.blue.15` |
+| `velo.checkin.done.bg` | `rgba(118, 221, 230, 0.3)` | Done status of a check-in, fill | `velo.glass.teal.30` |
+| `velo.checkin.done.text` | `#2f9ea8` | Done status of a check-in, text | `velo.success.text` |
+| `velo.practice.checkins.bg` | `rgba(255, 255, 255, 0.01)` | Check-ins button of a practice | `velo.glass.white.01` |
+| `velo.friend.badge.bg` | `#feecdb` | "Friend" badge | `velo.glass.peach.40` |
+
+Two text colors are under WCAG AA for small text on white: `velo.secondary.text.70` 3.12:1 and `velo.checkin.done.text`
+3.19:1. The owner knows and approved them.
 
 ## Font: VELO Marmelad (FE-278)
 
