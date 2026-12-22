@@ -167,6 +167,34 @@ The keys (0.7.5, velo FE-515, the comment of a request to change methods):
 | `user.screens.editProfile.methods.comment.label` | Комментарий для администратора (необязательно) | Коментар для адміністратора (необов’язково) | Comment for the administrator (optional) |
 | `user.screens.editProfile.methods.comment.placeholder` | Например, какое обучение вы прошли | Наприклад, яке навчання ви пройшли | For example, the training you have completed |
 
+The keys (0.7.6, velo FE-456, a company's invite link and QR code in the console):
+
+| key | ru | uk | en |
+|---|---|---|---|
+| `console.companies.invite.title` | Ссылка-приглашение | Посилання-запрошення | Invite link |
+| `console.companies.invite.hint` | По ссылке или QR в компанию вступают сотрудники и их близкие. | За посиланням або QR до компанії вступають співробітники та їхні близькі. | Employees and their families join the company by the link or the QR code. |
+| `console.companies.invite.frozen` | Компания заморожена: пока вступить по ссылке нельзя. | Компанію заморожено: поки що вступити за посиланням не можна. | The company is frozen: nobody can join by the link for now. |
+| `console.companies.invite.copy` | Скопировать ссылку | Скопіювати посилання | Copy link |
+| `console.companies.invite.copyFailed` | Не удалось скопировать. Выделите ссылку на карточке | Не вдалося скопіювати. Виділіть посилання на картці | Could not copy. Select the link on the card |
+| `console.companies.invite.download` | Скачать QR | Завантажити QR | Download QR |
+| `console.companies.invite.downloadFailed` | Не удалось скачать QR | Не вдалося завантажити QR | Could not download the QR code |
+| `console.companies.invite.change` | Сменить ссылку | Змінити посилання | Change link |
+| `console.companies.invite.changeConfirm` | Старая ссылка и QR перестанут работать. Кто уже вступил, останется в компании. | Старе посилання та QR перестануть працювати. Хто вже вступив, залишиться в компанії. | The old link and QR code will stop working. Everyone who has already joined stays in the company. |
+| `console.companies.invite.changed` | Ссылка изменена | Посилання змінено | Link changed |
+| `console.companies.invite.changeFailed` | Не удалось сменить ссылку | Не вдалося змінити посилання | Could not change the link |
+
+The keys (0.7.7, velo FE-518, the document of a request to change methods), under `user.screens.editProfile.methods.document`:
+
+| key | ru | uk | en |
+|---|---|---|---|
+| `add` | Приложить документ | Додати документ | Attach a document |
+| `title` | Документ к заявке (необязательно) | Документ до заявки (необов’язково) | Document for the request (optional) |
+| `hint` | Диплом или сертификат: PDF, JPEG или PNG, до 10 МБ. Администратор увидит его вместе с заявкой. | Диплом або сертифікат: PDF, JPEG або PNG, до 10 МБ. Адміністратор побачить його разом із заявкою. | A diploma or a certificate: PDF, JPEG or PNG, up to 10 MB. The administrator will see it with the request. |
+| `none` | Без документа | Без документа | No document |
+| `upload` | Загрузить файл | Завантажити файл | Upload a file |
+| `remove` | Удалить выбранный документ | Видалити вибраний документ | Delete the chosen document |
+| `consentRequired` | Дайте согласие на обработку документов | Дайте згоду на обробку документів | Give your consent to the processing of the documents |
+
 The keys (0.7.8, velo FE-484, the admins' note about an employee of a company):
 
 | key | ru | uk | en |
