@@ -16,35 +16,8 @@
           },
           "bio_translation_daily_versions": {
             "label": "“About” translations per master a day"
-          },
-          "education_document_required": {
-            "label": "Education document required in the application"
-          },
-          "education_documents_public": {
-            "label": "Clients see verified education documents"
           }
         }
-      }
-    }
-  },
-  "masterScreens": {
-    "masterApply": {
-      "step3": {
-        "privacyNote": "An administrator checks diplomas and certificates. Verified documents may be shown to clients in your profile.",
-        "docsConsent": "I consent to the processing of the uploaded documents for verification and to showing the verified documents to clients"
-      },
-      "document": {
-        "title": "Title",
-        "institution": "Educational institution",
-        "year": "Year",
-        "remove": "Delete the document: {name}",
-        "required": "Upload a diploma or a certificate",
-        "fillCaption": "Fill in the title, the institution and the year",
-        "wrongYear": "Check the year",
-        "wrongFile": "The file must be a PDF, a JPEG or a PNG",
-        "tooLarge": "The file is larger than 10 MB",
-        "tooMany": "You can upload at most 20 documents",
-        "failed": "That did not work. Please try again"
       }
     }
   }

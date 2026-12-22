@@ -101,27 +101,6 @@ The keys (0.7.0, velo BE-409, the translation quotas):
 | `console.settings.values.field.support_translation_daily_limit.label` | Переводов сообщений в поддержку в день на человека | Перекладів повідомлень у підтримку на день на людину | Support message translations per person a day |
 | `console.settings.values.field.bio_translation_daily_versions.label` | Переводов «О себе» в день на мастера | Перекладів «Про себе» на день на майстра | “About” translations per master a day |
 
-The keys (0.7.0, velo BE-137 and BE-338, a master's education documents). The two of `step3` are in the core of a velo
-before BE-137, which drops them:
-
-| key | ru | uk | en |
-|---|---|---|---|
-| `console.settings.values.field.education_document_required.label` | Документ об образовании обязателен в заявке | Документ про освіту обов'язковий у заявці | Education document required in the application |
-| `console.settings.values.field.education_documents_public.label` | Клиенты видят проверенные документы об образовании | Клієнти бачать перевірені документи про освіту | Clients see verified education documents |
-| `masterScreens.masterApply.step3.privacyNote` | Дипломы и сертификаты проверяет администратор. Проверенные документы могут быть показаны клиентам в вашем профиле. | Дипломи та сертифікати перевіряє адміністратор. Перевірені документи можуть бути показані клієнтам у вашому профілі. | An administrator checks diplomas and certificates. Verified documents may be shown to clients in your profile. |
-| `masterScreens.masterApply.step3.docsConsent` | Я даю согласие на обработку загруженных документов для проверки и на показ проверенных документов клиентам | Я даю згоду на обробку завантажених документів для перевірки та на показ перевірених документів клієнтам | I consent to the processing of the uploaded documents for verification and to showing the verified documents to clients |
-| `masterScreens.masterApply.document.title` | Название | Назва | Title |
-| `masterScreens.masterApply.document.institution` | Учебное заведение | Навчальний заклад | Educational institution |
-| `masterScreens.masterApply.document.year` | Год | Рік | Year |
-| `masterScreens.masterApply.document.remove` | Удалить документ: {name} | Видалити документ: {name} | Delete the document: {name} |
-| `masterScreens.masterApply.document.required` | Загрузите диплом или сертификат | Завантажте диплом або сертифікат | Upload a diploma or a certificate |
-| `masterScreens.masterApply.document.fillCaption` | Укажите название, учебное заведение и год | Вкажіть назву, навчальний заклад і рік | Fill in the title, the institution and the year |
-| `masterScreens.masterApply.document.wrongYear` | Проверьте год | Перевірте рік | Check the year |
-| `masterScreens.masterApply.document.wrongFile` | Подойдёт файл PDF, JPEG или PNG | Підійде файл PDF, JPEG або PNG | The file must be a PDF, a JPEG or a PNG |
-| `masterScreens.masterApply.document.tooLarge` | Файл больше 10 МБ | Файл більший за 10 МБ | The file is larger than 10 MB |
-| `masterScreens.masterApply.document.tooMany` | Можно загрузить не больше 20 документов | Можна завантажити не більше 20 документів | You can upload at most 20 documents |
-| `masterScreens.masterApply.document.failed` | Не получилось. Попробуйте ещё раз | Не вийшло. Спробуйте ще раз | That did not work. Please try again |
-
 ## Check
 
 Needs comms with `comms validate --profile <velo>/comms-profile --texts <this dir>`
