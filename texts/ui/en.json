@@ -47,5 +47,124 @@
         "failed": "That did not work. Please try again"
       }
     }
+  },
+  "user": {
+    "screens": {
+      "meetCall": {
+        "host": "host",
+        "guest": "Guest",
+        "you": "You",
+        "micIsOff": "Microphone is off",
+        "camera": "Camera",
+        "mic": "Microphone",
+        "speaker": "Sound",
+        "controls": "Meeting controls",
+        "turnMicOn": "Turn the microphone on",
+        "turnMicOff": "Turn the microphone off",
+        "turnCameraOn": "Turn the camera on",
+        "turnCameraOff": "Turn the camera off",
+        "arrangement": "View",
+        "showOne": "Show one person large",
+        "showAll": "Show everybody",
+        "pin": "Show large: {name}",
+        "unpin": "Back to the usual view: {name}",
+        "devices": "Camera and sound",
+        "devicesShort": "Settings",
+        "oneDevice": "This device has one camera and one microphone, so there is nothing to choose from.",
+        "inCall": "In the meeting: {n}",
+        "onlyYou": "Only you are here so far",
+        "asking": "Allow access to the camera and microphone",
+        "saySomething": "Say something",
+        "hearsYou": "We can hear you",
+        "enterNow": "Join",
+        "startNow": "Start",
+        "check": {
+          "title": "Check your camera and microphone",
+          "text": "This is how others will see you. Nobody can see or hear you yet."
+        },
+        "entering": {
+          "title": "Connecting you",
+          "text": "This usually takes a few seconds"
+        },
+        "waiting": {
+          "title": "Waiting for the master",
+          "text": "The practice starts as soon as the master joins. You will be let in automatically."
+        },
+        "reconnecting": "Connection lost, bringing you back",
+        "stalled": "The connection is unstable, waiting for it to recover",
+        "soundBlocked": "The browser turned the meeting sound off",
+        "turnSoundOn": "Turn sound on",
+        "problem": {
+          "bothDenied": "No access to the camera and microphone. Allow it in the browser settings, or join without them.",
+          "mic": {
+            "denied": "No access to the microphone. Allow it in the browser settings.",
+            "missing": "No microphone found. Connect one, or join without it.",
+            "busy": "The microphone did not start. Another program may be using it."
+          },
+          "camera": {
+            "denied": "No access to the camera. Allow it in the browser settings.",
+            "missing": "No camera found. Others will only hear you.",
+            "busy": "The camera did not start. Another program may be using it."
+          }
+        },
+        "leave": {
+          "action": "Leave",
+          "title": "Leave the meeting?",
+          "text": "You can come back while the meeting is on.",
+          "hostText": "You can end the meeting for everybody, or just leave: the others will go on without you.",
+          "endForAll": "End for everybody",
+          "stay": "Stay",
+          "endFailed": "The meeting did not end. Try again."
+        },
+        "end": {
+          "tooEarly": {
+            "title": "The door is not open yet",
+            "text": "It opens at {time}. Keep this screen open and you will be let in automatically.",
+            "textNoTime": "Try again closer to the start."
+          },
+          "ended": {
+            "title": "The practice is over",
+            "text": "Thank you for being there.",
+            "textMissed": "The meeting has already ended and cannot be joined."
+          },
+          "full": {
+            "title": "No free places",
+            "text": "The meeting has reached its limit of participants. Try again a little later."
+          },
+          "busy": {
+            "title": "Too many attempts",
+            "text": "Wait a minute and join again."
+          },
+          "changed": {
+            "title": "The entry has changed",
+            "text": "Go back to the practice screen to see where it stands."
+          },
+          "removed": {
+            "title": "You are no longer in the meeting",
+            "text": "The master disconnected you. If this is a mistake, join again."
+          },
+          "unavailable": {
+            "title": "The meeting does not open right now",
+            "text": "The failure is on our side. Try again in a couple of minutes."
+          },
+          "unsupported": {
+            "title": "Video calls do not work here",
+            "text": "Open this page in the latest Chrome, Safari or Firefox."
+          },
+          "failed": {
+            "title": "Could not connect",
+            "text": "Check your internet connection and try again."
+          },
+          "back": "Back",
+          "toDashboard": "To the home screen",
+          "toFeedback": "Share your impression"
+        },
+        "entry": {
+          "unavailable": "Entry is unavailable",
+          "unavailableText": "This meeting cannot be joined. Contact support.",
+          "notBookedHint": "Book the practice and the entry will open here"
+        }
+      }
+    }
   }
 }
