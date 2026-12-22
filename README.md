@@ -39,7 +39,8 @@ one), v0.6.6 (skin only: the support address `support@vel-app.com` is back in th
 `practice.cancelled_by_admin`, `practice.deleted_by_admin`; goes with the velo of BE-398, see CHANGELOG; `skin/` is the
 0.6.6 one, `seeds/` the 0.6.5 one), v0.6.9 (skin only: the colors of DSGN-37 for WCAG AA contrast, FE-252, FE-244,
 FE-245; goes with the velo of those tasks, see CHANGELOG; `texts/` is the 0.6.8 one, `seeds/` the 0.6.5 one),
-v0.6.11 (contract 2.10, velo with FE-495 and later: the menu's `velo.menu.border` and
+v0.6.12 (contract 2.11, velo with FE-496 and later: seven colors of DSGN-19; `texts/` is the 0.6.8 one, `seeds/` the
+0.6.5 one), v0.6.11 (contract 2.10, velo with FE-495 and later: the menu's `velo.menu.border` and
 `velo.menu.danger`; `texts/` is the 0.6.8 one, `seeds/` the 0.6.5 one), v0.6.10 (contract 2.9, velo with FE-244 and later: the secondary text on the light-blue tint
 `velo.text.on.tint.secondary`; `texts/` is the 0.6.8 one, `seeds/` the 0.6.5 one):
 

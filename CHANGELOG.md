@@ -1,5 +1,31 @@
 # Changelog
 
+## 0.6.12
+
+FE-496 to FE-502 (https://linear.app/velo-space/issue/FE-496): **seven gold colors of DSGN-19** (the designer's
+values, approved by the owner on 22.12). `skin/` only; the contract becomes `2.11`. `texts/` is the 0.6.8 one, `seeds/`
+the 0.6.5 one.
+
+- `skin/tokens/skin.tokens.json`, all new:
+  - `velo.secondary.text.70` = `rgba(76, 101, 137, 0.7)` (FE-496): the secondary text and dates of the student profile
+    and the check-ins. The alpha is written as 0.7, not as hex8 `b2` (178/255 = 0.698), so the value stays the
+    designer's one. On white it is 3.12:1, under WCAG AA for small text; the owner knows and approved it.
+  - `velo.feedback.danger.text` = `#ad3444` (FE-497): the text of the block notice and the record-deleted notice.
+  - `velo.diary.input.bg` = `rgba(98, 122, 156, 0.15)` (FE-498): the fill of the student's input and search fields.
+  - `velo.checkin.done.bg` = `rgba(118, 221, 230, 0.3)` (FE-499): the fill of the Done status of a check-in.
+  - `velo.checkin.done.text` = `#2f9ea8` (FE-500): the text of the Done status. On white it is 3.19:1, under WCAG AA for
+    small text; the owner knows and approved it.
+  - `velo.practice.checkins.bg` = `rgba(255, 255, 255, 0.01)` (FE-501): the fill of the Check-ins button of a practice.
+  - `velo.friend.badge.bg` = `#feecdb` (FE-502): the fill of the "Friend" badge.
+
+  In velo's core the seven equal existing tokens (`velo.text.secondary`, `velo.danger.text`, `velo.glass.blue.15`,
+  `velo.glass.teal.30`, `velo.success.text`, `velo.glass.white.01`, `velo.glass.peach.40`), so a skin that does not set
+  them looks as before. velo has no consumer of the seven yet, so the look of the app does not change.
+- `skin/primer-package.yaml`: `contract: "2.11"`. velo refuses the tokens under an older minor.
+- **Order of release.** A velo before contract `2.11` refuses this package (unknown tokens). The PR of FE-496 in velo
+  brings contract `2.11` and raises the pin to this tag in one PR; the instance passports move to this tag after that
+  velo is deployed.
+
 ## 0.6.11
 
 FE-494, FE-495 (https://linear.app/velo-space/issue/FE-495): **the three-dots menu gets its own border and danger
