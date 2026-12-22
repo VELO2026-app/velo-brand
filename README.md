@@ -59,7 +59,9 @@ invite link in the console, `console.companies.invite` in `texts/ui/`; goes with
 v0.7.7 (texts only: the document of a method request, `user.screens.editProfile.methods.document` in `texts/ui/`; goes
 with the velo of FE-518; the rest is the 0.7.6 one),
 v0.7.8 (texts only: the admins' note about an employee of a company, `console.companies.employees` in `texts/ui/`; goes
-with the velo of FE-484; the rest is the 0.7.7 one):
+with the velo of FE-484; the rest is the 0.7.7 one),
+v0.7.9 (texts only: the switch of the meetings' platform, `console.settings.platform` in `texts/ui/`; goes with the velo of
+FE-448; the rest is the 0.7.8 one):
 
 ```yaml
 packages:
