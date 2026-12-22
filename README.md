@@ -65,7 +65,9 @@ FE-448; the rest is the 0.7.8 one),
 v0.7.10 (texts only: adds `texts/legal/`, the legal documents, contract 1.2 of `texts/`; needs the velo of BE-225, see
 CHANGELOG; the rest is the 0.7.9 one),
 v0.7.11 (texts only: the screen of a legal document, `legal.viewer` in `texts/ui/`; goes with the velo of FE-194; the
-rest is the 0.7.10 one):
+rest is the 0.7.10 one),
+v0.7.12 (texts only: the move of a session to Zoom, `user.screens.meetCall.move` and `.end.moved` in `texts/ui/`; goes with
+the velo of FE-505; the rest is the 0.7.11 one):
 
 ```yaml
 packages:

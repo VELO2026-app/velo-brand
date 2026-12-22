@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.7.12 (prepared; the tag waits for the owner)
+
+FE-505 (https://linear.app/velo-space/issue/FE-505): **the words of a session that goes on in Zoom when the call does
+not work.** `texts/ui/` only; `skin/` is the 0.6.12 one (contract `2.11`), `texts/legal/` the 0.7.10 one, `texts/comms/` the 0.7.4 one,
+`seeds/` the 0.6.5 one.
+
+- `texts/ui/{ru,uk,en}.json`, new, in no catalog of velo: `user.screens.meetCall.move.` `action`, `lostTitle`, `wait`,
+  `askTitle`, `askText`, `zoomBusy`, `inProgress`, `failed`, `refused`, `mayCome` -- the question to the host and its
+  refusals, and what a participant is told while the call is down; `user.screens.meetCall.end.moved.` `title`, `text` --
+  the session went to Zoom. No key of before is changed.
+- Checked with velo's `frontend/scripts/validate-texts.mjs` of the FE-505 branch: 0 problems.
+- **Order of release.** The tag first, then velo raises its pin (`.github/brand-skins.json`) to `v0.7.12`. On a velo without
+  FE-505 the twelve keys are dead keys, nothing on screen changes. The velo of FE-505 with an older tag shows the keys'
+  paths in the question and in the notice.
+
 ## 0.7.11 (prepared; the tag waits for the owner)
 
 FE-194 (https://linear.app/velo-space/issue/FE-194): **the words of the screen that shows a legal document in the app.**
