@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.7.5 (prepared; the tag waits for the owner)
+
+FE-515 (https://linear.app/velo-space/issue/FE-515): **the words of the comment a master sends with a request to change
+methods.** `texts/ui/` only; `skin/` is the 0.6.12 one (contract `2.11`), `texts/comms/` the 0.7.4 one, `seeds/` the 0.6.5 one.
+
+- `texts/ui/{ru,uk,en}.json`, new, in no catalog of velo: `user.screens.editProfile.methods.comment.label` and
+  `user.screens.editProfile.methods.comment.placeholder`, the optional field of the profile screen.
+- Checked with velo's `frontend/scripts/validate-texts.mjs` of the FE-515 branch: 0 problems.
+- **Order of release.** The tag first, then velo raises its pin (`.github/brand-skins.json`) to `v0.7.5`: on a velo without
+  FE-515 the two keys are dead keys, nothing on screen changes. The velo of FE-515 with an older tag shows the keys' paths
+  at the field.
+
 ## 0.7.4 (prepared; the tag waits for the owner)
 
 BE-372, BE-407 (https://linear.app/velo-space/issue/BE-372, https://linear.app/velo-space/issue/BE-407): **the label of

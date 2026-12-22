@@ -160,6 +160,13 @@ before BE-372, which drops them:
 | `console.settings.instance.option.meet.title` | Meet | Meet | Meet |
 | `console.settings.instance.option.meet.hint` | Встречи практик в Meet | Зустрічі практик у Meet | Practice meetings in Meet |
 
+The keys (0.7.5, velo FE-515, the comment of a request to change methods):
+
+| key | ru | uk | en |
+|---|---|---|---|
+| `user.screens.editProfile.methods.comment.label` | Комментарий для администратора (необязательно) | Коментар для адміністратора (необов’язково) | Comment for the administrator (optional) |
+| `user.screens.editProfile.methods.comment.placeholder` | Например, какое обучение вы прошли | Наприклад, яке навчання ви пройшли | For example, the training you have completed |
+
 ## Check
 
 Needs comms with `comms validate --profile <velo>/comms-profile --texts <this dir>`

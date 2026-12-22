@@ -52,7 +52,8 @@ of the call screen, `user.screens.meetCall` in `texts/ui/`; goes with the velo o
 and FE-406; the rest is the 0.7.1 one), v0.7.3 (texts only: the call
 screen of FE-197 after its review; the rest is the 0.7.2 one), v0.7.4 (texts only: the label of the option `meet` in
 `texts/ui/` and the three templates of a session moved to Zoom in `texts/comms/`, BE-372, BE-407; the velo of those
-needs it, see CHANGELOG; the rest is the 0.7.3 one):
+needs it, see CHANGELOG; the rest is the 0.7.3 one), v0.7.5 (texts only: the comment of a method request,
+`user.screens.editProfile.methods.comment` in `texts/ui/`; goes with the velo of FE-515; the rest is the 0.7.4 one):
 
 ```yaml
 packages:
