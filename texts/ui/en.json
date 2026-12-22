@@ -32,6 +32,20 @@
             "label": "Clients see verified education documents"
           }
         }
+      },
+      "platform": {
+        "title": "Meeting platform",
+        "hint": "New meetings are created on it. A switch takes effect at once.",
+        "meet": "Jitsi",
+        "zoom": "Zoom",
+        "none": "No new meetings are being created: the chosen platform is off. Choose another one.",
+        "moving": "Moving the scheduled meetings, left: {n}",
+        "ask": "{n} meeting is scheduled. Move it to {platform}? | {n} meetings are scheduled. Move them to {platform}?",
+        "askHint": "Meetings already in progress stay where they are.",
+        "onlyNew": "New only",
+        "newAndScheduled": "New and scheduled",
+        "saved": "New meetings are created on {platform}",
+        "failed": "Could not switch the platform"
       }
     },
     "companies": {

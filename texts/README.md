@@ -210,6 +210,23 @@ The keys (0.7.8, velo FE-484, the admins' note about an employee of a company):
 | `console.companies.employees.note.failed` | Не удалось сохранить заметку | Не вдалося зберегти нотатку | Could not save the note |
 | `console.companies.employees.search` (over velo's own) | Имя, почта или заметка | Ім’я, пошта або нотатка | Name, email or note |
 
+The keys (0.7.9, velo FE-448, the switch of the meetings' platform in the console):
+
+| key | ru | uk | en |
+|---|---|---|---|
+| `console.settings.platform.title` | Площадка встреч | Майданчик зустрічей | Meeting platform |
+| `console.settings.platform.hint` | На ней создаются новые встречи. Переключение действует сразу. | На ньому створюються нові зустрічі. Перемикання діє одразу. | New meetings are created on it. A switch takes effect at once. |
+| `console.settings.platform.meet` | Jitsi | Jitsi | Jitsi |
+| `console.settings.platform.zoom` | Zoom | Zoom | Zoom |
+| `console.settings.platform.none` | Новые встречи сейчас не создаются: выбранная площадка выключена. Выберите другую. | Нові зустрічі зараз не створюються: обраний майданчик вимкнено. Оберіть інший. | No new meetings are being created: the chosen platform is off. Choose another one. |
+| `console.settings.platform.moving` | Переносим запланированные встречи, осталось: {n} | Переносимо заплановані зустрічі, залишилося: {n} | Moving the scheduled meetings, left: {n} |
+| `console.settings.platform.ask` | Запланирована {n} встреча. Перевести её на {platform}? \| Запланировано {n} встречи. Перевести их на {platform}? \| Запланировано {n} встреч. Перевести их на {platform}? | Заплановано {n} зустріч. Перевести її на {platform}? \| Заплановано {n} зустрічі. Перевести їх на {platform}? \| Заплановано {n} зустрічей. Перевести їх на {platform}? | {n} meeting is scheduled. Move it to {platform}? \| {n} meetings are scheduled. Move them to {platform}? |
+| `console.settings.platform.askHint` | Встречи, которые уже идут, останутся на своей площадке. | Зустрічі, які вже тривають, залишаться на своєму майданчику. | Meetings already in progress stay where they are. |
+| `console.settings.platform.onlyNew` | Только новые | Лише нові | New only |
+| `console.settings.platform.newAndScheduled` | Новые и запланированные | Нові та заплановані | New and scheduled |
+| `console.settings.platform.saved` | Новые встречи создаются на {platform} | Нові зустрічі створюються на {platform} | New meetings are created on {platform} |
+| `console.settings.platform.failed` | Не удалось переключить площадку | Не вдалося перемкнути майданчик | Could not switch the platform |
+
 ## Check
 
 Needs comms with `comms validate --profile <velo>/comms-profile --texts <this dir>`

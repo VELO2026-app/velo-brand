@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.7.9 (prepared; the tag waits for the owner)
+
+FE-448 (https://linear.app/velo-space/issue/FE-448): **the words of the switch of the meetings' platform, Jitsi or Zoom.**
+`texts/ui/` only; `skin/` is the 0.6.12 one (contract `2.11`), `texts/comms/` the 0.7.4 one, `seeds/` the 0.6.5 one.
+
+- `texts/ui/{ru,uk,en}.json`, new, in no catalog of velo: `console.settings.platform.*` -- `title`, `hint`, `meet`, `zoom`,
+  `none`, `moving`, `ask`, `askHint`, `onlyNew`, `newAndScheduled`, `saved`, `failed`. `ask` has the plural forms of its
+  language.
+- Checked with velo's `frontend/scripts/validate-texts.mjs` of the FE-448 branch: 0 problems.
+- **Order of release.** The tag first, then velo raises its pin (`.github/brand-skins.json`) to `v0.7.9`: on a velo without
+  FE-448 the keys are dead keys, nothing on screen changes. The velo of FE-448 with an older tag shows the keys' paths on
+  the card.
+
 ## 0.7.8 (prepared; the tag waits for the owner)
 
 FE-484 (https://linear.app/velo-space/issue/FE-484): **the words of the admins' note about an employee of a company.**
