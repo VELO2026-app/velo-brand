@@ -33,6 +33,22 @@
           }
         }
       }
+    },
+    "companies": {
+      "employees": {
+        "search": "Name, email or note",
+        "note": {
+          "label": "Note",
+          "edit": "Edit note",
+          "editName": "Edit note: {name}",
+          "placeholder": "For example: Relative of Ivan Petrov",
+          "erase": "Erase",
+          "eraseConfirm": "Erase the note? It cannot be brought back.",
+          "saved": "The note is saved",
+          "erased": "The note is erased",
+          "failed": "Could not save the note"
+        }
+      }
     }
   },
   "masterScreens": {

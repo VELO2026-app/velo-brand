@@ -167,6 +167,21 @@ The keys (0.7.5, velo FE-515, the comment of a request to change methods):
 | `user.screens.editProfile.methods.comment.label` | Комментарий для администратора (необязательно) | Коментар для адміністратора (необов’язково) | Comment for the administrator (optional) |
 | `user.screens.editProfile.methods.comment.placeholder` | Например, какое обучение вы прошли | Наприклад, яке навчання ви пройшли | For example, the training you have completed |
 
+The keys (0.7.8, velo FE-484, the admins' note about an employee of a company):
+
+| key | ru | uk | en |
+|---|---|---|---|
+| `console.companies.employees.note.label` | Заметка | Нотатка | Note |
+| `console.companies.employees.note.edit` | Изменить заметку | Змінити нотатку | Edit note |
+| `console.companies.employees.note.editName` | Изменить заметку: {name} | Змінити нотатку: {name} | Edit note: {name} |
+| `console.companies.employees.note.placeholder` | Например: Близкий — Иван Петров | Наприклад: Близький — Іван Петров | For example: Relative of Ivan Petrov |
+| `console.companies.employees.note.erase` | Стереть | Стерти | Erase |
+| `console.companies.employees.note.eraseConfirm` | Стереть заметку? Вернуть её не получится. | Стерти нотатку? Повернути її не вийде. | Erase the note? It cannot be brought back. |
+| `console.companies.employees.note.saved` | Заметка сохранена | Нотатку збережено | The note is saved |
+| `console.companies.employees.note.erased` | Заметка стёрта | Нотатку стерто | The note is erased |
+| `console.companies.employees.note.failed` | Не удалось сохранить заметку | Не вдалося зберегти нотатку | Could not save the note |
+| `console.companies.employees.search` (over velo's own) | Имя, почта или заметка | Ім’я, пошта або нотатка | Name, email or note |
+
 ## Check
 
 Needs comms with `comms validate --profile <velo>/comms-profile --texts <this dir>`
