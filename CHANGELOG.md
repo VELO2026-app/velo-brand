@@ -1,5 +1,29 @@
 # Changelog
 
+## 0.7.4 (prepared; the tag waits for the owner)
+
+BE-372, BE-407 (https://linear.app/velo-space/issue/BE-372, https://linear.app/velo-space/issue/BE-407): **the label of
+the option `meet` and the words of a session moved to Zoom.** `texts/` only; `skin/` is the 0.6.12 one (contract `2.11`), `seeds/` the 0.6.5 one; the rest is the 0.7.3 one.
+
+- `texts/ui/{ru,uk,en}.json`, 2 keys per language, which velo's core drops with BE-372 (what differs between instances
+  lives in the brands; velo lists the keys in `frontend/src/locales/brand-keys.json`):
+  - `console.settings.instance.option.meet.title`: "Meet" in every language;
+  - `console.settings.instance.option.meet.hint`: "Встречи практик в Meet" / "Зустрічі практик у Meet" / "Practice meetings in Meet" -- the row of
+    the option in the console's instance panel.
+- `texts/comms/{ru,uk,en}.yaml`: three new types right after `practice.deleted_by_admin` (68 types and the section
+  `oauth` in each sheet; the other 65 types and `oauth` unchanged), each with `in_app` (title, body), `telegram` (title,
+  body, button_text) and `email` (subject, body); variables `practice_title`, `master_name`:
+  - `practice.moved_to_zoom` -- to every person booked on a session its psychologist moved from meet to Zoom:
+    "Практика «…» продолжится в Zoom. Нажмите «Войти»." (BE-407's words, the app's button);
+  - `practice.moved_to_zoom_admins` -- to the admins: "Практику «…» мастера … перенесли в Zoom.";
+  - `practice.zoom_busy_admins` -- to the admins: a move refused, the one Zoom licence runs another session.
+- Checked with velo's `frontend/scripts/validate-texts.mjs` and `backend/scripts/check_comms_texts.py` of the BE-372
+  branch: 0 problems.
+- **Order of release.** The tag first. The velo of BE-372 / BE-407 names the three types in its profile, and comms
+  refuses to start while a type lacks a template in a language the instance has on: that velo needs this tag (and
+  velo's CI job "comms texts" checks its profile against the pinned tag). A velo without BE-372 takes this tag: two
+  dead keys (warnings), three templates of types it does not send.
+
 ## 0.7.3 (prepared; the tag waits for the owner)
 
 FE-197 (https://linear.app/velo-space/issue/FE-197): **two words of the call screen after its review.** `texts/ui/`

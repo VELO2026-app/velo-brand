@@ -152,6 +152,14 @@ The keys (0.7.2, velo FE-405 and FE-406, the screens that show the documents):
 | `education.admin.replacing` | Новый файл вместо «{name}» | Новий файл замість «{name}» | A new file in place of “{name}” |
 | `education.admin.removeConfirm` | Удалить документ «{name}»? Файл не восстановить. | Видалити документ «{name}»? Файл не можна буде відновити. | Delete the document “{name}”? The file cannot be restored. |
 
+The keys (0.7.4, velo BE-372, the option `meet` of the console's instance panel). They are in the core of a velo
+before BE-372, which drops them:
+
+| key | ru | uk | en |
+|---|---|---|---|
+| `console.settings.instance.option.meet.title` | Meet | Meet | Meet |
+| `console.settings.instance.option.meet.hint` | Встречи практик в Meet | Зустрічі практик у Meet | Practice meetings in Meet |
+
 ## Check
 
 Needs comms with `comms validate --profile <velo>/comms-profile --texts <this dir>`

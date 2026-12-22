@@ -9,6 +9,14 @@
   },
   "console": {
     "settings": {
+      "instance": {
+        "option": {
+          "meet": {
+            "title": "Meet",
+            "hint": "Встречи практик в Meet"
+          }
+        }
+      },
       "values": {
         "field": {
           "support_translation_daily_limit": {
