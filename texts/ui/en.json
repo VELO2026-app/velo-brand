@@ -47,6 +47,20 @@
         "changeConfirm": "The old link and QR code will stop working. Everyone who has already joined stays in the company.",
         "changed": "Link changed",
         "changeFailed": "Could not change the link"
+      },
+      "employees": {
+        "search": "Name, email or note",
+        "note": {
+          "label": "Note",
+          "edit": "Edit note",
+          "editName": "Edit note: {name}",
+          "placeholder": "For example: Relative of Ivan Petrov",
+          "erase": "Erase",
+          "eraseConfirm": "Erase the note? It cannot be brought back.",
+          "saved": "The note is saved",
+          "erased": "The note is erased",
+          "failed": "Could not save the note"
+        }
       }
     }
   },

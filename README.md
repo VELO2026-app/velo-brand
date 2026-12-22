@@ -57,7 +57,9 @@ needs it, see CHANGELOG; the rest is the 0.7.3 one), v0.7.5 (texts only: the com
 invite link in the console, `console.companies.invite` in `texts/ui/`; goes with the velo of FE-456; the rest is the
 0.7.5 one),
 v0.7.7 (texts only: the document of a method request, `user.screens.editProfile.methods.document` in `texts/ui/`; goes
-with the velo of FE-518; the rest is the 0.7.6 one):
+with the velo of FE-518; the rest is the 0.7.6 one),
+v0.7.8 (texts only: the admins' note about an employee of a company, `console.companies.employees` in `texts/ui/`; goes
+with the velo of FE-484; the rest is the 0.7.7 one):
 
 ```yaml
 packages:
