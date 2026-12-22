@@ -1,0 +1,37 @@
+{
+  "documents": [
+    {
+      "id": "terms",
+      "set": "user",
+      "version": "0.1",
+      "effective_from": "2026-12-22",
+      "title": {
+        "ru": "Условия использования",
+        "uk": "Умови використання",
+        "en": "Terms of Use"
+      }
+    },
+    {
+      "id": "privacy",
+      "set": "user",
+      "version": "0.1",
+      "effective_from": "2026-12-22",
+      "title": {
+        "ru": "Политика конфиденциальности",
+        "uk": "Політика конфіденційності",
+        "en": "Privacy Policy"
+      }
+    },
+    {
+      "id": "master-agreement",
+      "set": "master",
+      "version": "0.1",
+      "effective_from": "2026-12-22",
+      "title": {
+        "ru": "Соглашение с мастером",
+        "uk": "Угода з майстром",
+        "en": "Agreement with the Master"
+      }
+    }
+  ]
+}

@@ -5,13 +5,15 @@ out of its core, as the `texts` slot package of VELO instances (velo `tz-i18n.md
 7.4; data only, no code).
 
 ```
-primer-package.yaml   schema: 1, contract: "1.0"
+primer-package.yaml   schema: 1, contract: "1.2"
 comms/ru.yaml         the message templates, ru
 comms/en.yaml         same for en
 comms/uk.yaml         same for uk
 ui/ru.json            the interface texts velo reads only from a brand, ru (0.7.0 and later)
 ui/en.json            same for en
 ui/uk.json            same for uk
+legal/index.json      the legal documents: id, set, version, date, titles (0.7.10 and later)
+legal/<id>/<version>/<lang>.md  their texts
 README.md
 ```
 
@@ -226,6 +228,24 @@ The keys (0.7.9, velo FE-448, the switch of the meetings' platform in the consol
 | `console.settings.platform.newAndScheduled` | Новые и запланированные | Нові та заплановані | New and scheduled |
 | `console.settings.platform.saved` | Новые встречи создаются на {platform} | Нові зустрічі створюються на {platform} | New meetings are created on {platform} |
 | `console.settings.platform.failed` | Не удалось переключить площадку | Не вдалося перемкнути майданчик | Could not switch the platform |
+
+## `legal/`: the legal documents
+
+What a person accepts when signing up (the set `user`) and a master in the application (the set `master`). velo shows
+the texts as they are and records each consent: who, which document, which version, in which language, when (velo BE-225).
+
+| id | set | ru | uk | en |
+|---|---|---|---|---|
+| `terms` | user | Условия использования | Умови використання | Terms of Use |
+| `privacy` | user | Политика конфиденциальности | Політика конфіденційності | Privacy Policy |
+| `master-agreement` | master | Соглашение с мастером | Угода з майстром | Agreement with the Master |
+
+Version `0.1` is a temporary line in every one until the lawyer's texts come.
+
+- `index.json` names the documents: `id` (a-z, 0-9, "-"), `set`, `version` (`X.Y`), `effective_from`, a `title` per
+  language. `<id>/<version>/<lang>.md` is the text: Markdown, no HTML, no images, one for every sheet of `comms/`.
+- **A new version**: a new folder, the new `version` and `effective_from` in the index, the old folder deleted. A text is
+  never changed under a version that was released: the consents name the version.
 
 ## Check
 
