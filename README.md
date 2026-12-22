@@ -46,7 +46,8 @@ v0.6.12 (contract 2.11, velo with FE-496 and later: seven colors of DSGN-19; `te
 `velo.text.on.tint.secondary`; `texts/` is the 0.6.8 one, `seeds/` the 0.6.5 one), v0.7.0 (texts only: adds
 `texts/ui/`, the interface texts velo reads only from a brand -- first the four of the translation quotas, BE-409;
 goes with the velo of BE-409, see CHANGELOG; and the fifteen of a master's education documents, BE-137 and BE-338,
-for the velo of those; `skin/` is the 0.6.12 one, contract 2.11, `seeds/` the 0.6.5 one):
+for the velo of those; `skin/` is the 0.6.12 one, contract 2.11, `seeds/` the 0.6.5 one), v0.7.1 (texts only: the 21 texts of the
+screens that show a master's education documents, FE-405 and FE-406; the rest is the 0.7.0 one):
 
 ```yaml
 packages:
