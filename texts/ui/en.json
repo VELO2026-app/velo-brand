@@ -119,7 +119,7 @@
         "end": {
           "tooEarly": {
             "title": "The door is not open yet",
-            "text": "It opens at {time}. Keep this screen open and you will be let in automatically.",
+            "text": "It opens at {time}. The camera check will appear here then, and you can join.",
             "textNoTime": "Try again closer to the start."
           },
           "ended": {
@@ -142,6 +142,10 @@
           "removed": {
             "title": "You are no longer in the meeting",
             "text": "The master disconnected you. If this is a mistake, join again."
+          },
+          "replaced": {
+            "title": "You joined from another device",
+            "text": "The meeting goes on there; you have left it here."
           },
           "unavailable": {
             "title": "The meeting does not open right now",

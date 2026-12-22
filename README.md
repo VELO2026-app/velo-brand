@@ -49,7 +49,8 @@ goes with the velo of BE-409, see CHANGELOG; and the fifteen of a master's educa
 for the velo of those; `skin/` is the 0.6.12 one, contract 2.11, `seeds/` the 0.6.5 one), v0.7.1 (texts only: the words
 of the call screen, `user.screens.meetCall` in `texts/ui/`; goes with the velo of FE-197; the rest is the 0.7.0 one), v0.7.2 (texts only: the
 21 texts of the screens that show a master's education documents, `education` in `texts/ui/`; goes with the velo of FE-405
-and FE-406; the rest is the 0.7.1 one):
+and FE-406; the rest is the 0.7.1 one), v0.7.3 (texts only: the call
+screen of FE-197 after its review; the rest is the 0.7.2 one):
 
 ```yaml
 packages:
