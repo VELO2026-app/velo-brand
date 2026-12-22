@@ -1,43 +1,30 @@
 # Changelog
 
-## 0.7.2 (prepared; the tag waits for the owner)
-
-FE-405, FE-406 (https://linear.app/velo-space/issue/FE-405, https://linear.app/velo-space/issue/FE-406): **the words of
-the screens that show a master's education documents.** `texts/ui/` only; `skin/` is the 0.6.12 one (contract `2.11`), `texts/comms/` the 0.6.8 one, `seeds/` the 0.6.5 one.
-
-- `texts/ui/{ru,uk,en}.json`, a new root `education`, 21 keys per language, none of them in velo's catalogs:
-  - `education.title`, `education.status.*`, `education.mine.*`: the documents screen of the master's profile and the
-    section of the client's card;
-  - `education.mine.hint.*`: what the statuses mean for the master. The app is not told whether the instance shows the
-    documents to clients (`education_documents_public`), so gold says "may be shown to clients": true with the setting on
-    and off;
-  - `education.viewer.*`: the scan on the whole screen (its slider's name, a document taken back, a file that cannot be
-    shown);
-  - `education.admin.*`: the card of the console (add, check, replace, delete).
-- Checked with velo's `frontend/scripts/validate-texts.mjs` of the FE-405 branch: 0 problems; `education` is named a dead
-  key in each language, by design.
-- **Order of release.** The tag first: on a velo without FE-405 the keys are dead keys, nothing on screen changes. Then
-  velo raises its pin (`.github/brand-skins.json`) to `v0.7.2`. The velo of FE-405 with an older tag shows the keys'
-  paths, only where one of the two education settings is on or a master has documents.
-
 ## 0.7.1 (prepared; the tag waits for the customer)
 
-FE-197 (https://linear.app/velo-space/issue/FE-197): **the words of the call screen of a practice on meet.**
-`texts/ui/` only; `skin/` is the 0.6.12 one (contract `2.11`), `texts/comms/` the 0.6.8 one, `seeds/` the 0.6.5 one. The owner's ruling of 22.12 again: a new text of a velo delivery is written into the brands
-only (velo lists the keys in `frontend/src/locales/brand-keys.json`).
+BE-372, BE-407 (https://linear.app/velo-space/issue/BE-372, https://linear.app/velo-space/issue/BE-407): **the label of
+the option `meet` and the words of a session moved to Zoom.** `texts/` only; `skin/` is the 0.6.12 one (contract `2.11`), `seeds/` the 0.6.5 one; the rest is the 0.7.0 one.
 
-- `texts/ui/{ru,uk,en}.json`, the group `user.screens.meetCall`, 77 new keys per language: the check of the camera and
-  the microphone, the entry and the wait for the host, the controls and their names for a screen reader, a lost
-  connection, leaving and ending for everybody, the end screens (too early, ended, full, too many attempts, changed,
-  removed, unavailable, unsupported browser, failed), and the entry block of the practice screen.
-  The meeting is a "практика" led by a "мастер", as everywhere in the gold package.
-  Nothing names the product behind the calls.
-- The words are the frontend's draft: the owner let the screen be made before the designer (23.12); she and the PM may
-  change them here, without a delivery of velo.
-- Checked with velo's `frontend/scripts/validate-texts.mjs` of the FE-197 branch: 0 problems.
-- **Order of release.** The tag first: on a velo without FE-197 the keys are dead keys (warnings; the machine takes the
-  package), nothing on screen changes. Then velo's FE-197 raises its pin (`.github/brand-skins.json`) to `v0.7.1`. The
-  other way round a call screen shows key paths instead of words.
+- `texts/ui/{ru,uk,en}.json`, 2 keys per language, which velo's core drops with BE-372 (owner's ruling of 22.12: what
+  differs between instances lives in the brands; velo lists the keys in `frontend/src/locales/brand-keys.json`):
+  - `console.settings.instance.option.meet.title`: "Meet" in every language;
+  - `console.settings.instance.option.meet.hint`: "Встречи практик в Meet" / "Зустрічі практик у Meet" / "Practice meetings in Meet" -- the row of the option in
+    the console's instance panel.
+- `texts/comms/{ru,uk,en}.yaml`: three new types right after `practice.deleted_by_admin` (68 types and the section
+  `oauth` in each sheet; the other 65 types and `oauth` unchanged), each with `in_app` (title, body), `telegram`
+  (title, body, button_text) and `email` (subject, body); variables `practice_title`, `master_name`:
+  - `practice.moved_to_zoom` -- to every person booked on a session its psychologist moved from meet to Zoom: "Практика
+    продолжится в Zoom. Нажмите «Войти»." (BE-407's words, the app's button);
+  - `practice.moved_to_zoom_admins` -- to the admins: "Практику «…» мастера … перенесли в Zoom";
+  - `practice.zoom_busy_admins` -- to the admins, a move refused because the one Zoom licence runs another session.
+  The words follow BE-407's card; "мастера" for the person who moved it (VELO's word).
+- Checked with velo's `frontend/scripts/validate-texts.mjs` and `backend/scripts/check_comms_texts.py` of the BE-372
+  branch: 0 problems (the two keys are named dead keys until velo's catalogs know them through `brand-keys.json`, as
+  the keys of 0.7.0).
+- **Order of release.** The tag first. The velo of BE-372 / BE-407 names the three types in its profile, and comms
+  refuses to start while a type lacks a template in a language the instance has on: that velo needs this tag (and
+  velo's CI job "comms texts" checks its profile against the pinned tag). A velo without BE-372 takes this tag: two
+  dead keys (warnings), three templates of types it does not send.
 
 ## 0.7.0 (prepared; the tag waits for the customer)
 
