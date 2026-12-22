@@ -6,11 +6,11 @@ FE-518 (https://linear.app/velo-space/issue/FE-518): **the words of the document
 methods.** `texts/ui/` only; `skin/` is the 0.6.12 one (contract `2.11`), `texts/comms/` the 0.7.4 one, `seeds/` the 0.6.5 one.
 
 - `texts/ui/{ru,uk,en}.json`, new, in no catalog of velo: `user.screens.editProfile.methods.document.` `add`, `title`,
-  `hint`, `none`, `upload` and `consentRequired`, the optional document of the profile screen. The caption, the refusals
+  `hint`, `none`, `upload`, `remove` and `consentRequired`, the optional document of the profile screen. The caption, the refusals
   and the consent are the application's words (`masterScreens.masterApply`), already here.
 - Checked with velo's `frontend/scripts/validate-texts.mjs` of the FE-518 branch: 0 problems.
 - **Order of release.** The tag first, then velo raises its pin (`.github/brand-skins.json`) to `v0.7.7`: on a velo without
-  FE-518 the six keys are dead keys, nothing on screen changes. The velo of FE-518 with an older tag shows the keys' paths
+  FE-518 the seven keys are dead keys, nothing on screen changes. The velo of FE-518 with an older tag shows the keys' paths
   at the document.
 
 ## 0.7.5 (prepared; the tag waits for the owner)

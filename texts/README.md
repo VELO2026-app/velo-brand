@@ -175,7 +175,8 @@ The keys (0.7.7, velo FE-518, the document of a request to change methods), unde
 | `title` | Документ к заявке (необязательно) | Документ до заявки (необов’язково) | Document for the request (optional) |
 | `hint` | Диплом или сертификат: PDF, JPEG или PNG, до 10 МБ. Администратор увидит его вместе с заявкой. | Диплом або сертифікат: PDF, JPEG або PNG, до 10 МБ. Адміністратор побачить його разом із заявкою. | A diploma or a certificate: PDF, JPEG or PNG, up to 10 MB. The administrator will see it with the request. |
 | `none` | Без документа | Без документа | No document |
-| `upload` | Загрузить новый документ | Завантажити новий документ | Upload a new document |
+| `upload` | Загрузить файл | Завантажити файл | Upload a file |
+| `remove` | Удалить выбранный документ | Видалити вибраний документ | Delete the chosen document |
 | `consentRequired` | Дайте согласие на обработку документов | Дайте згоду на обробку документів | Give your consent to the processing of the documents |
 
 ## Check
