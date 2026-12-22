@@ -176,6 +176,14 @@
           "unavailableText": "This meeting cannot be joined. Contact support.",
           "notBookedHint": "Book the practice and the entry will open here"
         }
+      },
+      "editProfile": {
+        "methods": {
+          "comment": {
+            "label": "Comment for the administrator (optional)",
+            "placeholder": "For example, the training you have completed"
+          }
+        }
       }
     }
   },
