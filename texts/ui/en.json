@@ -30,6 +30,12 @@
           },
           "education_documents_public": {
             "label": "Clients see verified education documents"
+          },
+          "late_master_change_requires_reason": {
+            "label": "Late cancellation or move by a master needs a reason"
+          },
+          "closed_practice_reveals_master": {
+            "label": "Closed practice: tell an outsider whose it is"
           }
         }
       },

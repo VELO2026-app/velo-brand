@@ -30,6 +30,12 @@
           },
           "education_documents_public": {
             "label": "Клиенты видят проверенные документы об образовании"
+          },
+          "late_master_change_requires_reason": {
+            "label": "Поздняя отмена и перенос мастером — с причиной"
+          },
+          "closed_practice_reveals_master": {
+            "label": "Закрытая практика: показывать постороннему мастера"
           }
         }
       },

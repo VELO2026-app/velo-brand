@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.7.15 (prepared; the tag waits for the owner)
+
+BE-319, BE-374 (https://linear.app/velo-space/issue/BE-319): **the labels of two switches of the instance's settings.**
+`texts/ui/` only; `skin/` is the 0.6.12 one (contract `2.11`), `texts/legal/` the 0.7.10 one, `texts/comms/` the 0.7.4 one,
+`seeds/` the 0.6.5 one.
+
+- `texts/ui/{ru,uk,en}.json`, new, in no catalog of velo: `console.settings.values.field.` +
+  `late_master_change_requires_reason.label` and `closed_practice_reveals_master.label`. No key of before is changed.
+- Checked with velo's `frontend/scripts/validate-texts.mjs` of the BE-319 branch: 0 problems.
+- **Order of release.** The tag first, then velo raises its pin (`.github/brand-skins.json`). On a velo without BE-319 the
+  two keys are dead keys, nothing on screen changes. The velo of BE-319 with an older tag shows the keys' paths at the two
+  switches of the console's settings.
+
 ## 0.7.14 (prepared; the tag waits for the owner)
 
 FE-196 (https://linear.app/velo-space/issue/FE-196): **the words of the master's set of legal documents in the

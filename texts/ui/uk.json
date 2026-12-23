@@ -30,6 +30,12 @@
           },
           "education_documents_public": {
             "label": "Клієнти бачать перевірені документи про освіту"
+          },
+          "late_master_change_requires_reason": {
+            "label": "Пізнє скасування і перенесення майстром — з причиною"
+          },
+          "closed_practice_reveals_master": {
+            "label": "Закрита практика: показувати сторонньому майстра"
           }
         }
       },
