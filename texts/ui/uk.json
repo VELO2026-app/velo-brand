@@ -82,6 +82,12 @@
           "failed": "Не вдалося зберегти нотатку"
         }
       }
+    },
+    "masters": {
+      "invites": {
+        "expired": "Строк минув",
+        "until": "до {date}"
+      }
     }
   },
   "masterScreens": {

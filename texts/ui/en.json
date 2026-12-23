@@ -82,6 +82,12 @@
           "failed": "Could not save the note"
         }
       }
+    },
+    "masters": {
+      "invites": {
+        "expired": "Expired",
+        "until": "until {date}"
+      }
     }
   },
   "masterScreens": {
