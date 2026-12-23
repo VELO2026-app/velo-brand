@@ -107,6 +107,13 @@
         "title": "The master's documents",
         "required": "To continue, accept the master's documents."
       }
+    },
+    "masterPracticeDetail": {
+      "shareLinkHintBooked": "The practice link — for your channel. Joining opens after booking and payment",
+      "shareLinkHintOwn": "A link for your students. Joining opens after booking"
+    },
+    "shareMessage": {
+      "ownTitle": "Invitation to a practice"
     }
   },
   "user": {

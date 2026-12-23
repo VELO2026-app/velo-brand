@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.7.17 (prepared; the tag waits for the owner)
+
+FE-503, FE-504 (https://linear.app/velo-space/issue/FE-503): **the words beside a practice's link, by whom the link lets in.**
+`texts/ui/` only; `skin/` is the 0.6.12 one (contract `2.11`), `texts/legal/` the 0.7.10 one, `texts/comms/` the 0.7.4 one,
+`seeds/` the 0.6.5 one.
+
+- `texts/ui/{ru,uk,en}.json`, new, in no catalog of velo: `masterScreens.masterPracticeDetail.shareLinkHintBooked`,
+  `masterScreens.masterPracticeDetail.shareLinkHintOwn`, `masterScreens.shareMessage.ownTitle`. No key of before is changed.
+- Checked with velo's `frontend/scripts/validate-texts.mjs` of the FE-503 branch: 0 problems.
+- **Order of release.** The tag first, then velo raises its pin (`.github/brand-skins.json`). On a velo without FE-503 the
+  three keys are dead keys, nothing on screen changes. The velo of FE-503 with an older tag shows the keys' paths under the
+  link and in the copied message.
+
 ## 0.7.15 (prepared; the tag waits for the owner)
 
 BE-319, BE-374 (https://linear.app/velo-space/issue/BE-319): **the labels of two switches of the instance's settings.**
