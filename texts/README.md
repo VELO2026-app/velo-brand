@@ -262,6 +262,25 @@ The texts of the documents themselves are in `legal/`, below.
 | `legal.viewer.unavailable` | Документ пока недоступен | Документ поки недоступний | The document is not available yet |
 | `legal.viewer.unavailableHint` | Попробуйте ещё раз позже. | Спробуйте ще раз пізніше. | Try again later. |
 
+### `ui/`: the consent to the legal documents (velo FE-195)
+
+`legal.consent` is the list with its consent, `legal.signUp` the step of the sign-up around it.
+
+| key | ru | uk | en |
+|---|---|---|---|
+| `legal.consent.accept` | Я принимаю все документы | Я приймаю всі документи | I accept all the documents |
+| `legal.consent.version` | Версия {version} | Версія {version} | Version {version} |
+| `legal.consent.newVersion` | Новая версия {version} | Нова версія {version} | New version {version} |
+| `legal.consent.updated` | Документ обновился.<br>Подтвердите согласие ещё раз. | Документ оновився.<br>Підтвердьте згоду ще раз. | A document has changed.<br>Confirm your consent again. |
+| `legal.consent.empty` | Список документов пуст | Список документів порожній | The list of documents is empty |
+| `legal.consent.failed` | Документы не загрузились | Документи не завантажилися | The documents did not load |
+| `legal.consent.saveFailed` | Согласие не сохранилось. Попробуйте ещё раз. | Згода не збереглася. Спробуйте ще раз. | Your consent was not saved. Try again. |
+| `legal.signUp.section` | Регистрация | Реєстрація | Registration |
+| `legal.signUp.title` | Документы | Документи | Documents |
+| `legal.signUp.hint` | Ознакомьтесь с документами и подтвердите согласие, чтобы завершить регистрацию. | Ознайомтеся з документами й підтвердьте згоду, щоб завершити реєстрацію. | Read the documents and confirm your consent to finish signing up. |
+| `legal.signUp.hintEmail` | Чтобы завершить регистрацию по почте, ознакомьтесь с документами и подтвердите согласие. | Щоб завершити реєстрацію поштою, ознайомтеся з документами й підтвердьте згоду. | To finish signing up by email, read the documents and confirm your consent. |
+| `legal.signUp.continue` | Продолжить | Продовжити | Continue |
+
 ## `legal/`: the legal documents
 
 What a person accepts when signing up (the set `user`) and a master in the application (the set `master`). velo shows

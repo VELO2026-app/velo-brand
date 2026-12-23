@@ -67,7 +67,9 @@ CHANGELOG; the rest is the 0.7.9 one),
 v0.7.11 (texts only: the screen of a legal document, `legal.viewer` in `texts/ui/`; goes with the velo of FE-194; the
 rest is the 0.7.10 one),
 v0.7.12 (texts only: the move of a session to Zoom, `user.screens.meetCall.move` and `.end.moved` in `texts/ui/`; goes with
-the velo of FE-505; the rest is the 0.7.11 one):
+the velo of FE-505; the rest is the 0.7.11 one),
+v0.7.13 (texts only: the step of the sign-up where the legal documents are accepted, `legal.consent` and `legal.signUp` in
+`texts/ui/`; goes with the velo of FE-195; the rest is the 0.7.12 one):
 
 ```yaml
 packages:
