@@ -96,6 +96,10 @@
         "tooLarge": "The file is larger than 10 MB",
         "tooMany": "You can upload at most 20 documents",
         "failed": "That did not work. Please try again"
+      },
+      "legal": {
+        "title": "The master's documents",
+        "required": "To continue, accept the master's documents."
       }
     }
   },

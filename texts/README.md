@@ -262,6 +262,13 @@ The texts of the documents themselves are in `legal/`, below.
 | `legal.viewer.unavailable` | Документ пока недоступен | Документ поки недоступний | The document is not available yet |
 | `legal.viewer.unavailableHint` | Попробуйте ещё раз позже. | Спробуйте ще раз пізніше. | Try again later. |
 
+### `ui/`: the master's legal documents in the application (velo FE-196)
+
+| key | ru | uk | en |
+|---|---|---|---|
+| `masterScreens.masterApply.legal.title` | Документы мастера | Документи майстра | The master's documents |
+| `masterScreens.masterApply.legal.required` | Чтобы продолжить, примите документы мастера. | Щоб продовжити, прийміть документи майстра. | To continue, accept the master's documents. |
+
 ## `legal/`: the legal documents
 
 What a person accepts when signing up (the set `user`) and a master in the application (the set `master`). velo shows
