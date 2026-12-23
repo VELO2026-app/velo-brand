@@ -88,6 +88,15 @@
         "expired": "Expired",
         "until": "until {date}"
       }
+    },
+    "practices": {
+      "detail": {
+        "lateChanges": {
+          "title": "Late cancellations and moves by the master",
+          "cancelled": "Cancelled",
+          "moved": "Moved"
+        }
+      }
     }
   },
   "masterScreens": {

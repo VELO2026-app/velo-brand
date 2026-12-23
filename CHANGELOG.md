@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.7.21 (prepared; the tag waits for the owner)
+
+FE-519 (https://linear.app/velo-space/issue/FE-519): **the words of the late cancellations and moves on the admin's card of a practice.**
+`texts/ui/` only; `skin/` is the 0.6.12 one (contract `2.11`), `texts/legal/` the 0.7.10 one, `texts/comms/` the 0.7.4 one,
+`seeds/` the 0.6.5 one.
+
+- `texts/ui/{ru,uk,en}.json`, new, in no catalog of velo: `console.practices.detail.lateChanges.title` (the card of what the
+  master cancelled or moved past the deadline), `.cancelled` and `.moved` (the action of one entry). No key of before is
+  changed.
+- Checked with velo's `frontend/scripts/validate-texts.mjs` of the FE-519 branch: 0 problems.
+- **Order of release.** The tag first, then velo raises its pin (`.github/brand-skins.json`). On a velo without FE-519 the
+  three keys are dead keys, nothing on screen changes. The velo of FE-519 with an older tag shows the keys' paths in the
+  card, which is there only for a practice with a late change.
+
 ## 0.7.20 (prepared; the tag waits for the owner)
 
 FE-369 (https://linear.app/velo-space/issue/FE-369): **two words of the masters' invite links in the console.**
