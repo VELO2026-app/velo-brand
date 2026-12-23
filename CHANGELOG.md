@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.7.13 (prepared; the tag waits for the owner)
+## 0.7.14 (prepared; the tag waits for the owner)
 
 FE-196 (https://linear.app/velo-space/issue/FE-196): **the words of the master's set of legal documents in the
 application.** `texts/ui/` only; `skin/` is the 0.6.12 one (contract `2.11`), `texts/legal/` the 0.7.10 one, `texts/comms/` the 0.7.4 one,
