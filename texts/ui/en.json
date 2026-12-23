@@ -283,6 +283,14 @@
             "consentRequired": "Give your consent to the processing of the documents"
           }
         }
+      },
+      "practiceClosed": {
+        "title": "Closed practice",
+        "students": "{name} holds this practice for their own students. To book it, ask for an invitation.",
+        "group": "{name} holds this practice for a separate group. To book it, ask for an invitation."
+      },
+      "practiceUnavailable": {
+        "text": "It may have been removed, or it is not open to everyone."
       }
     }
   },

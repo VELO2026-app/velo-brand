@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.7.19 (prepared; the tag waits for the owner)
+
+FE-447 (https://linear.app/velo-space/issue/FE-447): **the words of a practice closed to the viewer: whose it is and how to
+get in.** `texts/ui/` only; `skin/` is the 0.6.12 one (contract `2.11`), `texts/legal/` the 0.7.10 one, `texts/comms/` the 0.7.4 one,
+`seeds/` the 0.6.5 one.
+
+- `texts/ui/{ru,uk,en}.json`, new, in no catalog of velo: `user.screens.practiceClosed.` `title`, `students` and `group` (both
+  take `{name}`, the master's name in the nominative).
+- Changed: `user.screens.practiceUnavailable.text`, until now the core's own words. It stands for a plain 404: a one-on-one
+  session, a block, a deleted practice. It no longer advises to ask the master for an invitation (that is what a closed practice
+  says now), and stays true while `closed_practice_reveals_master` is off.
+- Checked with velo's `frontend/scripts/validate-texts.mjs` of the FE-447 branch: 0 problems.
+- **Order of release.** After 0.7.18 (FE-385). The tag first, then velo raises its pin (`.github/brand-skins.json`). On a velo
+  without FE-447 the three new keys are dead keys. The velo of FE-447 with an older tag shows the keys' paths on that screen,
+  and only where `closed_practice_reveals_master` is on: turn it on after the tag is out.
+
 ## 0.7.17 (prepared; the tag waits for the owner)
 
 FE-503, FE-504 (https://linear.app/velo-space/issue/FE-503): **the words beside a practice's link, by whom the link lets in.**
