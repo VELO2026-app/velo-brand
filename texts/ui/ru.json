@@ -88,6 +88,15 @@
         "expired": "Истекла",
         "until": "до {date}"
       }
+    },
+    "practices": {
+      "detail": {
+        "lateChanges": {
+          "title": "Поздние отмены и переносы мастером",
+          "cancelled": "Отмена",
+          "moved": "Перенос"
+        }
+      }
     }
   },
   "masterScreens": {

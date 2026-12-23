@@ -88,6 +88,15 @@
         "expired": "Строк минув",
         "until": "до {date}"
       }
+    },
+    "practices": {
+      "detail": {
+        "lateChanges": {
+          "title": "Пізні скасування та перенесення майстром",
+          "cancelled": "Скасування",
+          "moved": "Перенесення"
+        }
+      }
     }
   },
   "masterScreens": {
