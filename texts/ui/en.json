@@ -114,6 +114,14 @@
         "required": "To continue, accept the master's documents."
       }
     },
+    "lateChange": {
+      "notice": "Less than {hours} h before the start, this needs the client's agreement.",
+      "agreed": "Agreed with the client",
+      "reason": "Reason",
+      "reasonHint": "The administrator will see it. The client will not.",
+      "moveTitle": "Move the practice?",
+      "move": "Move"
+    },
     "masterPracticeDetail": {
       "shareLinkHintBooked": "The practice link — for your channel. Joining opens after booking and payment",
       "shareLinkHintOwn": "A link for your students. Joining opens after booking"
