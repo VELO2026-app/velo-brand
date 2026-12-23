@@ -244,6 +244,20 @@
           "failed": "Could not move the practice. Check your internet connection and try again",
           "refused": "This practice can no longer be moved",
           "mayCome": "If the connection does not come back, the master will move the practice to Zoom. We will notify you."
+        },
+        "timer": {
+          "title": "Timer",
+          "start": "Start",
+          "pause": "Pause",
+          "resume": "Resume",
+          "reset": "Reset",
+          "minutes": "{n} min",
+          "less": "One minute less",
+          "more": "One minute more",
+          "done": "Time is up",
+          "left": "Timer: {time} left",
+          "paused": "Timer paused: {time}",
+          "onlyYou": "Only you can see the timer"
         }
       },
       "editProfile": {
