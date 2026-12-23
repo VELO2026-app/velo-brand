@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.7.14 (prepared; the tag waits for the owner)
+
+FE-196 (https://linear.app/velo-space/issue/FE-196): **the words of the master's set of legal documents in the
+application.** `texts/ui/` only; `skin/` is the 0.6.12 one (contract `2.11`), `texts/legal/` the 0.7.10 one, `texts/comms/` the 0.7.4 one,
+`seeds/` the 0.6.5 one.
+
+- `texts/ui/{ru,uk,en}.json`, new, in no catalog of velo: `masterScreens.masterApply.legal.` `title`, `required`. No key of
+  before is changed. The rest of the block (its rows, the consent, the failures) has the words of FE-195.
+- Checked with velo's `frontend/scripts/validate-texts.mjs`: 0 problems.
+- **Order of release.** The tag first, then velo raises its pin (`.github/brand-skins.json`). On a velo without FE-196 the
+  two keys are dead keys, nothing on screen changes. The velo of FE-196 with an older tag shows the keys' paths.
+
 ## 0.7.13 (prepared; the tag waits for the owner)
 
 FE-195 (https://linear.app/velo-space/issue/FE-195): **the words of the sign-up's step where a person accepts the legal

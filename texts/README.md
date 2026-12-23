@@ -281,6 +281,13 @@ The texts of the documents themselves are in `legal/`, below.
 | `legal.signUp.hintEmail` | Чтобы завершить регистрацию по почте, ознакомьтесь с документами и подтвердите согласие. | Щоб завершити реєстрацію поштою, ознайомтеся з документами й підтвердьте згоду. | To finish signing up by email, read the documents and confirm your consent. |
 | `legal.signUp.continue` | Продолжить | Продовжити | Continue |
 
+### `ui/`: the master's legal documents in the application (velo FE-196)
+
+| key | ru | uk | en |
+|---|---|---|---|
+| `masterScreens.masterApply.legal.title` | Документы мастера | Документи майстра | The master's documents |
+| `masterScreens.masterApply.legal.required` | Чтобы продолжить, примите документы мастера. | Щоб продовжити, прийміть документи майстра. | To continue, accept the master's documents. |
+
 ## `legal/`: the legal documents
 
 What a person accepts when signing up (the set `user`) and a master in the application (the set `master`). velo shows
