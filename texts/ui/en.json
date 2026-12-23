@@ -303,6 +303,22 @@
       "failedHint": "Check your internet connection.",
       "unavailable": "The document is not available yet",
       "unavailableHint": "Try again later."
+    },
+    "consent": {
+      "accept": "I accept all the documents",
+      "version": "Version {version}",
+      "newVersion": "New version {version}",
+      "updated": "A document has changed.\nConfirm your consent again.",
+      "empty": "The list of documents is empty",
+      "failed": "The documents did not load",
+      "saveFailed": "Your consent was not saved. Try again."
+    },
+    "signUp": {
+      "section": "Registration",
+      "title": "Documents",
+      "hint": "Read the documents and confirm your consent to finish signing up.",
+      "hintEmail": "To finish signing up by email, read the documents and confirm your consent.",
+      "continue": "Continue"
     }
   }
 }
