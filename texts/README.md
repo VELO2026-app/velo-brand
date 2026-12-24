@@ -124,8 +124,8 @@ before BE-137, which drops them:
 | `masterScreens.masterApply.document.tooMany` | Можно загрузить не больше 20 документов | Можна завантажити не більше 20 документів | You can upload at most 20 documents |
 | `masterScreens.masterApply.document.failed` | Не получилось. Попробуйте ещё раз | Не вийшло. Спробуйте ще раз | That did not work. Please try again |
 
-The keys (0.7.1, velo FE-197, the call screen of a practice on meet): the whole group `user.screens.meetCall`, 79 keys (two of
-them, `end.replaced`, since 0.7.3).
+The keys (0.7.1, velo FE-197, the call screen of a practice on meet): the whole group `user.screens.meetCall`, 76 keys (two of
+them, `end.replaced`, since 0.7.3; the three of `entry` left with 0.7.22).
 `{n}` is how many people are in the call, `{name}` a person's name, `{time}` when the entry opens.
 
 The keys (0.7.2, velo FE-405 and FE-406, the screens that show the documents):
@@ -153,14 +153,6 @@ The keys (0.7.2, velo FE-405 and FE-406, the screens that show the documents):
 | `education.admin.replace` | Заменить файл | Замінити файл | Replace the file |
 | `education.admin.replacing` | Новый файл вместо «{name}» | Новий файл замість «{name}» | A new file in place of “{name}” |
 | `education.admin.removeConfirm` | Удалить документ «{name}»? Файл не восстановить. | Видалити документ «{name}»? Файл не можна буде відновити. | Delete the document “{name}”? The file cannot be restored. |
-
-The keys (0.7.4, velo BE-372, the option `meet` of the console's instance panel). They are in the core of a velo
-before BE-372, which drops them:
-
-| key | ru | uk | en |
-|---|---|---|---|
-| `console.settings.instance.option.meet.title` | Meet | Meet | Meet |
-| `console.settings.instance.option.meet.hint` | Встречи практик в Meet | Зустрічі практик у Meet | Practice meetings in Meet |
 
 The keys (0.7.5, velo FE-515, the comment of a request to change methods):
 
@@ -212,39 +204,31 @@ The keys (0.7.8, velo FE-484, the admins' note about an employee of a company):
 | `console.companies.employees.note.failed` | Не удалось сохранить заметку | Не вдалося зберегти нотатку | Could not save the note |
 | `console.companies.employees.search` (over velo's own) | Имя, почта или заметка | Ім’я, пошта або нотатка | Name, email or note |
 
-The keys (0.7.9, velo FE-448, the switch of the meetings' platform in the console):
+The keys (0.7.22, velo BE-422, the calls of any service: the option, the move of a meeting to the next service, a meeting with no
+place, a meeting this version of the app cannot open):
 
 | key | ru | uk | en |
 |---|---|---|---|
-| `console.settings.platform.title` | Площадка встреч | Майданчик зустрічей | Meeting platform |
-| `console.settings.platform.hint` | На ней создаются новые встречи. Переключение действует сразу. | На ньому створюються нові зустрічі. Перемикання діє одразу. | New meetings are created on it. A switch takes effect at once. |
-| `console.settings.platform.meet` | Jitsi | Jitsi | Jitsi |
-| `console.settings.platform.zoom` | Zoom | Zoom | Zoom |
-| `console.settings.platform.none` | Новые встречи сейчас не создаются: выбранная площадка выключена. Выберите другую. | Нові зустрічі зараз не створюються: обраний майданчик вимкнено. Оберіть інший. | No new meetings are being created: the chosen platform is off. Choose another one. |
-| `console.settings.platform.moving` | Переносим запланированные встречи, осталось: {n} | Переносимо заплановані зустрічі, залишилося: {n} | Moving the scheduled meetings, left: {n} |
-| `console.settings.platform.ask` | Запланирована {n} встреча. Перевести её на {platform}? \| Запланировано {n} встречи. Перевести их на {platform}? \| Запланировано {n} встреч. Перевести их на {platform}? | Заплановано {n} зустріч. Перевести її на {platform}? \| Заплановано {n} зустрічі. Перевести їх на {platform}? \| Заплановано {n} зустрічей. Перевести їх на {platform}? | {n} meeting is scheduled. Move it to {platform}? \| {n} meetings are scheduled. Move them to {platform}? |
-| `console.settings.platform.askHint` | Встречи, которые уже идут, останутся на своей площадке. | Зустрічі, які вже тривають, залишаться на своєму майданчику. | Meetings already in progress stay where they are. |
-| `console.settings.platform.onlyNew` | Только новые | Лише нові | New only |
-| `console.settings.platform.newAndScheduled` | Новые и запланированные | Нові та заплановані | New and scheduled |
-| `console.settings.platform.saved` | Новые встречи создаются на {platform} | Нові зустрічі створюються на {platform} | New meetings are created on {platform} |
-| `console.settings.platform.failed` | Не удалось переключить площадку | Не вдалося перемкнути майданчик | Could not switch the platform |
-
-The keys (0.7.12, velo FE-505, the move of a session to Zoom), under `user.screens.meetCall`:
-
-| key | ru | uk | en |
-|---|---|---|---|
-| `end.moved.title` | Практика продолжится в Zoom | Практика продовжиться в Zoom | The practice continues in Zoom |
-| `end.moved.text` | Нажмите «Войти», и вы снова будете вместе. | Натисніть «Увійти», і ви знову будете разом. | Press “Join” to be together again. |
-| `move.action` | Перенести в Zoom | Перенести в Zoom | Move to Zoom |
-| `move.lostTitle` | Видеосвязь не работает | Відеозв’язок не працює | The video call is not working |
-| `move.wait` | Подождать ещё | Зачекати ще | Wait a little longer |
-| `move.askTitle` | Перенести практику в Zoom? | Перенести практику в Zoom? | Move the practice to Zoom? |
-| `move.askText` | Участники получат уведомление и войдут в Zoom. Вернуть практику сюда не получится. | Учасники отримають сповіщення й увійдуть до Zoom. Повернути практику сюди не вийде. | The participants will be notified and will join in Zoom. The practice cannot be moved back here. |
-| `move.zoomBusy` | Сейчас Zoom занят другой практикой. Попробуйте через минуту | Зараз Zoom зайнятий іншою практикою. Спробуйте за хвилину | Zoom is busy with another practice now. Try again in a minute |
-| `move.inProgress` | Практика уже переносится. Повторите через минуту | Практику вже переносять. Повторіть за хвилину | The practice is already being moved. Try again in a minute |
-| `move.failed` | Перенести не получилось. Проверьте интернет и повторите | Перенести не вдалося. Перевірте інтернет і повторіть | Could not move the practice. Check your internet connection and try again |
-| `move.refused` | Перенести эту практику уже нельзя | Перенести цю практику вже не можна | This practice can no longer be moved |
-| `move.mayCome` | Если связь не вернётся, мастер перенесёт практику в Zoom. Мы пришлём уведомление. | Якщо зв’язок не повернеться, майстер перенесе практику в Zoom. Ми надішлемо сповіщення. | If the connection does not come back, the master will move the practice to Zoom. We will notify you. |
+| `user.screens.practiceMove.action` | Перенести встречу | Перенести зустріч | Move the meeting |
+| `user.screens.practiceMove.lostTitle` | Видеосвязь не работает | Відеозв’язок не працює | The video call is not working |
+| `user.screens.practiceMove.wait` | Подождать ещё | Зачекати ще | Wait a little longer |
+| `user.screens.practiceMove.askTitle` | Перенести встречу на другой сервис? | Перенести зустріч на інший сервіс? | Move the meeting to another service? |
+| `user.screens.practiceMove.askText` | Участники получат уведомление и войдут на новую встречу. Вернуться на эту не получится. | Учасники отримають сповіщення і зайдуть на нову зустріч. Повернутися на цю не вийде. | Participants will be notified and join the new meeting. There is no way back to this one. |
+| `user.screens.practiceMove.busy` | Сейчас все места заняты. Попробуйте через минуту | Зараз усі місця зайняті. Спробуйте за хвилину | All places are taken right now. Try again in a minute |
+| `user.screens.practiceMove.inProgress` | Практика уже переносится. Повторите через минуту | Практику вже переносять. Повторіть за хвилину | The practice is already being moved. Try again in a minute |
+| `user.screens.practiceMove.failed` | Перенести не получилось. Проверьте интернет и повторите | Перенести не вдалося. Перевірте інтернет і повторіть | Could not move the practice. Check your internet connection and try again |
+| `user.screens.practiceMove.refused` | Перенести эту практику уже нельзя | Перенести цю практику вже не можна | This practice can no longer be moved |
+| `user.screens.practiceMove.mayCome` | Если связь не вернётся, мастер перенесёт встречу. Мы пришлём уведомление. | Якщо зв’язок не повернеться, майстер перенесе зустріч. Ми надішлемо сповіщення. | If the connection does not come back, the master will move the meeting. We will notify you. |
+| `user.screens.practiceMove.moved.title` | Практика продолжится на новой встрече | Практика продовжиться на новій зустрічі | The practice continues in a new meeting |
+| `user.screens.practiceMove.moved.text` | Нажмите «Войти», и вы снова будете вместе. | Натисніть «Увійти», і ви знову будете разом. | Press “Join” to be together again. |
+| `user.screens.practiceLive.unknownCall.title` | Обновите приложение | Оновіть застосунок | Update the app |
+| `user.screens.practiceLive.unknownCall.text` | Эта встреча открывается только в новой версии. Закройте приложение и откройте его снова. | Ця зустріч відкривається лише в новій версії. Закрийте застосунок і відкрийте його знову. | This meeting opens only in the new version. Close the app and open it again. |
+| `masterScreens.masterDashboard.meetingNoPlace` | На это время все места для встреч заняты. Повторите позже или смените время | На цей час усі місця для зустрічей зайняті. Повторіть пізніше або змініть час | All meeting places are taken at this time. Try again later or change the time |
+| `console.practices.detail.meeting.status.no_place` | Нет места | Немає місця | No place |
+| `console.practices.detail.meeting.status.replaced` | Заменена | Замінена | Replaced |
+| `console.practices.detail.meeting.status.moved` | Перенесена | Перенесена | Moved |
+| `console.settings.instance.option.stream.title` | Видеозвонки | Відеодзвінки | Video calls |
+| `console.settings.instance.option.stream.hint` | Встречи практик внутри приложения | Зустрічі практик усередині застосунку | Practice meetings inside the app |
 
 ### `ui/`: the screen of a legal document (velo FE-194)
 

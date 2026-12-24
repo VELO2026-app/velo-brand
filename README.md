@@ -51,7 +51,7 @@ of the call screen, `user.screens.meetCall` in `texts/ui/`; goes with the velo o
 21 texts of the screens that show a master's education documents, `education` in `texts/ui/`; goes with the velo of FE-405
 and FE-406; the rest is the 0.7.1 one), v0.7.3 (texts only: the call
 screen of FE-197 after its review; the rest is the 0.7.2 one), v0.7.4 (texts only: the label of the option `meet` in
-`texts/ui/` and the three templates of a session moved to Zoom in `texts/comms/`, BE-372, BE-407; the velo of those
+`texts/ui/` and the three templates of a session moved to another service in `texts/comms/`, BE-372, BE-407; the velo of those
 needs it, see CHANGELOG; the rest is the 0.7.3 one), v0.7.5 (texts only: the comment of a method request,
 `user.screens.editProfile.methods.comment` in `texts/ui/`; goes with the velo of FE-515; the rest is the 0.7.4 one), v0.7.6 (texts only: a company's
 invite link in the console, `console.companies.invite` in `texts/ui/`; goes with the velo of FE-456; the rest is the
@@ -66,12 +66,14 @@ v0.7.10 (texts only: adds `texts/legal/`, the legal documents, contract 1.2 of `
 CHANGELOG; the rest is the 0.7.9 one),
 v0.7.11 (texts only: the screen of a legal document, `legal.viewer` in `texts/ui/`; goes with the velo of FE-194; the
 rest is the 0.7.10 one),
-v0.7.12 (texts only: the move of a session to Zoom, `user.screens.meetCall.move` and `.end.moved` in `texts/ui/`; goes with
+v0.7.12 (texts only: the move of a session to another service in `texts/ui/`; goes with
 the velo of FE-505; the rest is the 0.7.11 one),
 v0.7.13 (texts only: the step of the sign-up where the legal documents are accepted, `legal.consent` and `legal.signUp` in
 `texts/ui/`; goes with the velo of FE-195; the rest is the 0.7.12 one),
 v0.7.14 (texts only: the master's legal documents in the application, `masterScreens.masterApply.legal` in `texts/ui/`; goes
-with the velo of FE-196; the rest is the 0.7.13 one):
+with the velo of FE-196; the rest is the 0.7.13 one),
+v0.7.22 (texts only: the option `stream` and a meeting moved to the next service, `user.screens.practiceMove` in `texts/ui/`, three
+types of `texts/comms/` renamed; needs the velo of BE-422, see CHANGELOG; the rest is the 0.7.21 one):
 
 ```yaml
 packages:

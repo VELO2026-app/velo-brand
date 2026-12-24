@@ -19,7 +19,7 @@ LICENSE                      SIL OFL 1.1 of VELO Marmelad (the shipped font)
 
 ## Dashboard action label (velo FE-376)
 
-`velo.dashboard.action.fs` = `{velo.fs.20}`: the Zoom and Check-in labels of the two dashboards are 20 px, as on
+`velo.dashboard.action.fs` = `{velo.fs.20}`: the call and Check-in labels of the two dashboards are 20 px, as on
 the golden frames (DSGN-48). velo's core keeps 14. It is the only token of contract 2.8 this package sets.
 
 ## Secondary text on the light-blue tint (velo FE-244)
