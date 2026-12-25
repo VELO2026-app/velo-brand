@@ -37,6 +37,17 @@
             "title": "Video calls",
             "hint": "Practice meetings inside the app"
           }
+        },
+        "streams": {
+          "title": "Stream services",
+          "main": "Main",
+          "reserve": "Reserve",
+          "connected": "Connected",
+          "full": "Full",
+          "load": "Practices now: {now} of {limit}",
+          "loadNoLimit": "Practices now: {now}, no limit",
+          "problems": "Connection errors",
+          "empty": "No service is connected."
         }
       }
     },
