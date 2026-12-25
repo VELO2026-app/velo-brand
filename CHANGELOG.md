@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.7.24 (prepared; the tag waits for the owner)
+
+FE-536 (https://linear.app/velo-space/issue/FE-536): **the words of four new refusals: a slot already taken by another of the
+master's practices, and two refused renames in the admin's catalog.** `texts/ui/` alone; `skin/` is the 0.6.12 one (contract `2.11`),
+`texts/comms/`, `texts/legal/` and `seeds/` are untouched.
+
+- `texts/ui/{ru,uk,en}.json`, new, in no catalog of velo: `errors.` `practice_slot_taken`, `series_slot_taken`,
+  `taxonomy_label_taken`, `taxonomy_label_separator`.
+- **Order of release.** The tag first, then velo raises its pin (`.github/brand-skins.json`). With the tag 0.7.23 or older the
+  screen shows its own general phrase of the failed action, as before.
+
 ## 0.7.23 (prepared; the tag waits for the owner)
 
 FE-522 (https://linear.app/velo-space/issue/FE-522): **the words of the connected stream services on the admin's "instance"

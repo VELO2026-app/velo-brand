@@ -386,5 +386,11 @@
       "hintEmail": "To finish signing up by email, read the documents and confirm your consent.",
       "continue": "Continue"
     }
+  },
+  "errors": {
+    "practice_slot_taken": "There is already a practice with this title at this time. Change the title or the time.",
+    "series_slot_taken": "The series was not published: on one of its dates there is already a practice with this title at this time. Change the title or the start time.",
+    "taxonomy_label_taken": "This name is already taken. Choose another one.",
+    "taxonomy_label_separator": "A direction name cannot contain “ — ” (a long dash with spaces)."
   }
 }
