@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.7.25 (prepared; the tag waits for the owner)
+
+FE-546 (https://linear.app/velo-space/issue/FE-546): **the words that stand in the Check-in button's place once the check-in
+is sent.** `texts/ui/` alone; `skin/` is the 0.6.12 one (contract `2.11`), `texts/comms/`, `texts/legal/` and `seeds/` are untouched.
+
+- `texts/ui/{ru,uk,en}.json`, new, in no catalog of velo: `user.screens.checkin.sentNote`.
+- **Order of release.** The tag first, then velo raises its pin (`.github/brand-skins.json`) together with the screens that read
+  the key: a velo that reads it over the tag 0.7.24 or older shows the key's path on a practice with a sent check-in.
+
 ## 0.7.24 (prepared; the tag waits for the owner)
 
 FE-536 (https://linear.app/velo-space/issue/FE-536): **the words of four new refusals: a slot already taken by another of the
