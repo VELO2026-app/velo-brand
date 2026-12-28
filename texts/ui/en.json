@@ -322,6 +322,9 @@
           "title": "Update the app",
           "text": "This meeting opens only in the new version. Close the app and open it again."
         }
+      },
+      "checkin": {
+        "sentNote": "Check-in sent"
       }
     }
   },
