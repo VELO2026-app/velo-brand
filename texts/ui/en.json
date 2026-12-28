@@ -274,6 +274,34 @@
           "left": "Timer: {time} left",
           "paused": "Timer paused: {time}",
           "onlyYou": "Only you can see the timer"
+        },
+        "music": {
+          "title": "Music",
+          "forAll": "Everyone hears the music",
+          "start": "Play for everyone",
+          "stop": "Stop the music",
+          "stopShort": "Stop",
+          "pause": "Pause",
+          "resume": "Resume",
+          "repeat": "Repeat",
+          "volume": "Volume",
+          "file": "Choose a file",
+          "otherFile": "Choose another file",
+          "tab": "Sound from a browser tab",
+          "tabPicked": "Browser tab",
+          "tabHint": "The browser will ask what to share: pick the tab with the music and turn on sharing its sound. Nobody will see your screen.",
+          "tabControls": "Pause and choose tracks in the tab itself.",
+          "headphones": "Headphones are best: otherwise the microphone picks the music up again.",
+          "paused": "The music is paused",
+          "notHeard": "The connection broke, the music is not heard now",
+          "silent": "No sound comes from the tab. Play the music there or choose a file.",
+          "problem": {
+            "denied": "No access to the tab. Try again or choose a file.",
+            "noSound": "The sound is not shared. Pick a tab, and turn on sharing its sound, or use a file.",
+            "unreadable": "This file does not open. Choose another one, an MP3 for example.",
+            "ended": "The music stopped: the tab is closed or no longer shared. You can choose a file.",
+            "failed": "The music did not start or was cut off. Try again."
+          }
         }
       },
       "editProfile": {
