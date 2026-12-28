@@ -153,6 +153,8 @@
         "guest": "Guest",
         "you": "You",
         "micIsOff": "Microphone is off",
+        "deviceOn": "On",
+        "deviceOff": "Off",
         "camera": "Camera",
         "mic": "Microphone",
         "speaker": "Sound",
