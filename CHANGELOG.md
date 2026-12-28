@@ -4,13 +4,24 @@
 
 FE-547 (https://linear.app/velo-space/issue/FE-547): **the words of the host's background music on the call screen of a practice.**
 `texts/ui/` alone; `skin/` is the 0.6.12 one (contract `2.11`), `texts/comms/`, `texts/legal/` and `seeds/` are untouched.
-The number before this one is left for FE-548, which changes the same screen and goes first.
 
 - `texts/ui/{ru,uk,en}.json`, new, in no catalog of velo: `user.screens.meetCall.music.` `title`, `forAll`, `start`, `stop`,
   `stopShort`, `pause`, `resume`, `repeat`, `volume`, `file`, `otherFile`, `tab`, `tabPicked`, `tabHint`, `tabControls`,
   `headphones`, `paused`, `notHeard`, `silent`, `problem.` `denied`, `noSound`, `unreadable`, `ended`, `failed`.
 - **Order of release.** The tag first, then velo raises its pin (`.github/brand-skins.json`) together with the screen that reads
   the keys: a velo that reads them over an older tag shows the keys' paths in the host's call.
+
+## 0.7.26 (prepared; the tag waits for the owner)
+
+FE-548 (https://linear.app/velo-space/issue/FE-548): **whether the microphone and the camera are on, under their buttons on
+the call screen.** `texts/ui/` alone; `skin/` is the 0.6.12 one (contract `2.11`),
+`texts/comms/`, `texts/legal/` and `seeds/` are untouched.
+
+- `texts/ui/{ru,uk,en}.json`, new, in no catalog of velo: `user.screens.meetCall.` `deviceOn`, `deviceOff`.
+- `texts/ui/uk.json`: `user.screens.meetCall.devicesShort` gets a soft hyphen. The name is the longest under the buttons
+  of a phone and takes two lines there.
+- **Order of release.** The tag first, then velo raises its pin (`.github/brand-skins.json`), and only then is the velo PR of
+  FE-548 merged: with the tag 0.7.25 or older the call screen shows the key path in place of the word.
 
 ## 0.7.25 (prepared; the tag waits for the owner)
 
