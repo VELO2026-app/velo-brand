@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.7.28 (prepared; the tag waits for the owner)
+
+FE-550 (https://linear.app/velo-space/issue/FE-550): **the words under an emptied first name on the profile edit screen.**
+`texts/ui/` alone; `skin/`, `texts/comms/`, `texts/legal/` and `seeds/` are untouched.
+
+- `texts/ui/{ru,uk,en}.json`, new, in no catalog of velo: `user.screens.editProfile.firstNameRequired`.
+- **Order of release.** The tag first, then velo raises its pin (`.github/brand-skins.json`), then the velo pull request of
+  FE-550 merges: a velo that reads the key over an older tag shows the key's path under an emptied first name.
+
 ## 0.7.27 (prepared; the tag waits for the owner)
 
 FE-547 (https://linear.app/velo-space/issue/FE-547): **the words of the host's background music on the call screen of a practice.**
