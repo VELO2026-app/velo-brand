@@ -371,6 +371,40 @@
         "edit": {
           "avatarLinkInvalid": "Enter a link that starts with https://"
         }
+      },
+      "companySessions": {
+        "loadFailed": "Could not load what your company covers",
+        "refreshFailed": "Could not refresh: what your company covers may have changed",
+        "remaining": "Left at your company's expense",
+        "count": "{count} consultation | {count} consultations",
+        "until": {
+          "month": "Monthly limit · through {date}",
+          "half_year": "Half-year package · through {date}",
+          "year": "Yearly package · through {date}"
+        },
+        "of": {
+          "month": "Of {count} consultation a month | Of {count} consultations a month",
+          "half_year": "Of {count} consultation a half-year | Of {count} consultations a half-year",
+          "year": "Of {count} consultation a year | Of {count} consultations a year"
+        },
+        "spent": "You can pay for the next consultation yourself",
+        "unlimitedTitle": "Corporate consultations",
+        "unlimited": "Your company pays for consultations",
+        "unlimitedNote": "No limit on the number",
+        "eventsOnly": "Your company pays for its events only"
+      },
+      "companyDue": {
+        "label": "To pay",
+        "covered": "Your company pays for this practice",
+        "coveredNote": "This practice is free for you.",
+        "spent": "Your company's limit is used up",
+        "spentNote": "This is the price of the practice at your own expense.",
+        "payCta": "Proceed to payment",
+        "selfPays": "You pay for this practice yourself.",
+        "balance": "Balance",
+        "payFromBalance": "Pay {price} from balance",
+        "changed": "The payment terms have changed. Check the amount and confirm again.",
+        "paidFromBalance": "You are booked. Paid from your balance, not by your company."
       }
     }
   },
