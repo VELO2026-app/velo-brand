@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.7.33 (prepared; the tag waits for the owner)
+
+FE-387 (https://linear.app/velo-space/issue/FE-387): **the sessions a company pays for its employee: what is left on the
+profile, and who pays on the practice page, in the booking window and on the waitlist screen.**
+`texts/ui/` alone; `skin/`, `texts/comms/`, `texts/legal/` and `seeds/` are untouched.
+
+- `texts/ui/{ru,uk,en}.json`, new, in no catalog of velo: `user.screens.companySessions.*` and
+  `user.screens.companyDue.*`.
+- **Order of release.** The tag first, then velo raises its pin (`.github/brand-skins.json`), then the velo pull request of
+  FE-387 merges: a velo that reads these keys over an older tag shows the key's path in place of the words.
+
 ## 0.7.31 (prepared; the tag waits for the owner)
 
 FE-553 (https://linear.app/velo-space/issue/FE-553) and FE-554 (https://linear.app/velo-space/issue/FE-554): **"Check-in" is
