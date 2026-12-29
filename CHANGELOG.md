@@ -15,6 +15,16 @@ spelled one way in the ru and uk texts, and the refusal of a taken slot in a ser
 - **Order of release.** No new key and no new contract: the tag first, then velo raises its pin
   (`.github/brand-skins.json`). The velo pull request of FE-553 changes the core's own catalogs and needs no tag to build.
 
+## 0.7.30 (prepared; the tag waits for the owner)
+
+FE-555 (https://linear.app/velo-space/issue/FE-555): **the word for a card in the payout queue of the web console.**
+`texts/ui/` alone; `skin/`, `texts/comms/`, `texts/legal/` and `seeds/` are untouched.
+
+- `texts/ui/{ru,uk,en}.json`, new, in no catalog of velo: `console.finance.withdrawals.card`. velo puts the mask and the
+  last four digits of the card after the word.
+- **Order of release.** The tag first, then velo raises its pin (`.github/brand-skins.json`), then the velo pull request of
+  FE-555 merges: a velo that reads the key over an older tag shows the key's path in place of the word; the digits stay.
+
 ## 0.7.29 (prepared; the tag waits for the owner)
 
 FE-550 (https://linear.app/velo-space/issue/FE-550): **the words of the input limits on the psychologist's screens** (a text
