@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.7.30 (prepared; the tag waits for the owner)
+## 0.7.31 (prepared; the tag waits for the owner)
 
 FE-553 (https://linear.app/velo-space/issue/FE-553) and FE-554 (https://linear.app/velo-space/issue/FE-554): **"Check-in" is
 spelled one way in the ru and uk texts, and the refusal of a taken slot in a series is true at creation too.**
