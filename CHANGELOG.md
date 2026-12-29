@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.7.29 (prepared; the tag waits for the owner)
+
+FE-550 (https://linear.app/velo-space/issue/FE-550): **the words of the input limits on the psychologist's screens** (a text
+over its limit, a promo code that is too short, an avatar link that is not https). `texts/ui/` alone; `skin/`, `texts/comms/`, `texts/legal/` and `seeds/` are
+untouched.
+
+- `texts/ui/{ru,uk,en}.json`, new, in no catalog of velo: `common.fieldTooLong` (`{have}`, `{max}`),
+  `masterScreens.masterNewPromocode.validation.codeTooShort` (`{min}`), `user.screens.schoolPage.edit.avatarLinkInvalid`.
+- **Order of release.** The tag first, then velo raises its pin (`.github/brand-skins.json`), then the velo pull request of
+  FE-550 merges: a velo that reads the keys over an older tag shows the key's path in place of the words.
+
 ## 0.7.28 (prepared; the tag waits for the owner)
 
 FE-550 (https://linear.app/velo-space/issue/FE-550): **the words under an emptied first name on the profile edit screen.**
