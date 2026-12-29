@@ -307,6 +307,7 @@
         }
       },
       "editProfile": {
+        "firstNameRequired": "Введите имя",
         "methods": {
           "comment": {
             "label": "Комментарий для администратора (необязательно)",
