@@ -101,6 +101,11 @@
           }
         }
       }
+    },
+    "finance": {
+      "withdrawals": {
+        "card": "Card"
+      }
     }
   },
   "masterScreens": {
