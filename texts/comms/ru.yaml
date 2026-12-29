@@ -627,14 +627,14 @@ practice.master_reminder_1h:
 # variables: participant_name, practice_title, mood, comment
 practice.checkin_received:
   in_app:
-    title: "Новый чек-ин"
+    title: "Новый Check-in"
     body: "{participant_name} отметился перед практикой «{practice_title}». {comment}"
   telegram:
-    title: "Новый чек-ин"
+    title: "Новый Check-in"
     body: "{mood} {participant_name} отметился перед практикой <b>{practice_title}</b>.\n\n{comment}"
     button_text: "Открыть практику"
   email:
-    subject: "Новый чек-ин"
+    subject: "Новый Check-in"
     body: "{mood} {participant_name} отметился перед практикой «{practice_title}».\n\n{comment}\n\nПодробности — в приложении VELO."
 
 # variables: participant_name, practice_title, rating, comment

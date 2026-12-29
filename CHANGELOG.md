@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.7.30 (prepared; the tag waits for the owner)
+
+FE-553 (https://linear.app/velo-space/issue/FE-553) and FE-554 (https://linear.app/velo-space/issue/FE-554): **"Check-in" is
+spelled one way in the ru and uk texts, and the refusal of a taken slot in a series is true at creation too.**
+`texts/ui/`, `texts/comms/` and `seeds/` change; `skin/` and `texts/legal/` are untouched.
+
+- `texts/ui/{ru,uk}.json`: `user.screens.checkin.sentNote`.
+- `texts/comms/{ru,uk}.yaml`: the title and the subject of `practice.checkin_received`.
+- `texts/ui/{ru,uk,en}.json`: `errors.series_slot_taken`. velo refuses with this code both when a series is created and when
+  it is published, so the words no longer say "was not published".
+- `seeds/demo.json`: the title of one practice and the description of one draft. A seed run without reset, over an instance
+  that already holds the old title, adds a second practice under the new one (seed.py finds a practice by master and title).
+- **Order of release.** No new key and no new contract: the tag first, then velo raises its pin
+  (`.github/brand-skins.json`). The velo pull request of FE-553 changes the core's own catalogs and needs no tag to build.
+
 ## 0.7.29 (prepared; the tag waits for the owner)
 
 FE-550 (https://linear.app/velo-space/issue/FE-550): **the words of the input limits on the psychologist's screens** (a text
