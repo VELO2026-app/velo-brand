@@ -19,6 +19,8 @@ All keys are under `user.screens.meetCall.music.` in `texts/ui/{ru,uk,en}.json`.
 - **Order of release.** Tag, then the pin in velo (`.github/brand-skins.json`), then the velo pull request of FE-560, or
   both in one release. A velo with FE-560 over an older tag shows the paths of the new keys in place of words. A velo
   without FE-560 over this tag shows the reworded lines in its old panel, where the four `problem` lines have no title.
+- **Passports.** The pin only rules velo's CI. An instance takes its words from the package of its passport (velo
+  `docs/delivery.md`): move each passport to this tag no later than the release of FE-560.
 
 ## 0.7.35 (prepared; the tag waits for the owner)
 
