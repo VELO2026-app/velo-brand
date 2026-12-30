@@ -1,5 +1,27 @@
 # Changelog
 
+## 0.7.36 (prepared; the tag waits for the owner)
+
+FE-560 (https://linear.app/velo-space/issue/FE-560), DSGN-83: **the words of the meeting host's music panel and of the status
+card above the people.**
+`texts/ui/` alone; `skin/`, `texts/comms/`, `texts/legal/` and `seeds/` are untouched.
+
+All keys are under `user.screens.meetCall.music.` in `texts/ui/{ru,uk,en}.json`.
+
+- New, 37 keys: `collapse`, `intro`, `fileTitle`, `filePhone`, `fileComputer`, `tabText`, `fileLength`, `connected`,
+  `notYet`, `change`, `tip.{lead,windowTitle,windowText,orderTitle,orderText}`, `pickTab`, `pickTabAgain`, `sending`,
+  `pausedStatus`, `mutedStatus`, `checkSound`, `silentTitle`, `problemTitle.{denied,noSound,unreadable,ended}`,
+  `unsupportedTitle`, `unsupportedText`, `strip.{off,live,stopped,lost,muted,noSound}`, `hears.{voice,both,none}`.
+- Reworded, 10 keys: `repeat`, `volume`, `tab`, `tabControls`, `paused`, `silent`,
+  `problem.{denied,noSound,unreadable,ended}`. The four `problem` lines now say what to do; what happened is in the new
+  `problemTitle`.
+- Kept: `otherFile`, `tabHint`, `headphones`. A velo with FE-560 reads them no more, an older one does.
+- **Order of release.** Tag, then the pin in velo (`.github/brand-skins.json`), then the velo pull request of FE-560, or
+  both in one release. A velo with FE-560 over an older tag shows the paths of the new keys in place of words. A velo
+  without FE-560 over this tag shows the reworded lines in its old panel, where the four `problem` lines have no title.
+- **Passports.** The pin only rules velo's CI. An instance takes its words from the package of its passport (velo
+  `docs/delivery.md`): move each passport to this tag no later than the release of FE-560.
+
 ## 0.7.35 (prepared; the tag waits for the owner)
 
 FE-559 (https://linear.app/velo-space/issue/FE-559): **the refusal of a curator or an admin who creates a practice for a
