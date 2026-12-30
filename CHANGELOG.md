@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.7.34 (prepared; the tag waits for the owner)
+
+FE-558 (https://linear.app/velo-space/issue/FE-558), DSGN-66: **the label of the light (secondary) button gets its own colour,
+`#334d6e`**, 6.05:1 on the button's fill over white in place of 4.16:1. `skin/` alone; `texts/` and `seeds/` are untouched.
+
+- `skin/tokens/skin.tokens.json`: `velo.button.secondary.text`.
+- `skin/primer-package.yaml`: contract `2.13`.
+- **Order of release.** The velo pull request of FE-558 merges first (it reads contract 2.13 and knows the token), then this
+  one is tagged by the owner, then velo raises its pin (`.github/brand-skins.json`). A velo of an older contract refuses
+  this package.
+
 ## 0.7.33 (prepared; the tag waits for the owner)
 
 FE-387 (https://linear.app/velo-space/issue/FE-387): **the sessions a company pays for its employee: what is left on the
