@@ -474,7 +474,8 @@
     "practice_slot_taken": "There is already a practice with this title at this time. Change the title or the time.",
     "series_slot_taken": "On one of the series dates there is already a practice with this title at this time. Change the title or the start time.",
     "taxonomy_label_taken": "This name is already taken. Choose another one.",
-    "taxonomy_label_separator": "A direction name cannot contain “ — ” (a long dash with spaces)."
+    "taxonomy_label_separator": "A direction name cannot contain “ — ” (a long dash with spaces).",
+    "practice_exists_as_draft": "The master already has a draft practice with this title at this time. The master can publish it."
   },
   "common": {
     "fieldTooLong": "Too long: {have} of {max} characters"

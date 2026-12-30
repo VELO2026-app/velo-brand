@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.7.35 (prepared; the tag waits for the owner)
+
+FE-559 (https://linear.app/velo-space/issue/FE-559): **the refusal of a curator or an admin who creates a practice for a
+master while the master's own draft holds that title and time.**
+`texts/ui/` alone; `skin/`, `texts/comms/`, `texts/legal/` and `seeds/` are untouched.
+
+- `texts/ui/{ru,uk,en}.json`, new, in no catalog of velo: `errors.practice_exists_as_draft`.
+- **Order of release.** The velo pull request of FE-559 and this tag need no order: a velo that reads the code over an
+  older tag shows its generic failure. The words appear once velo raises its pin (`.github/brand-skins.json`) to this tag.
+
 ## 0.7.34 (prepared; the tag waits for the owner)
 
 FE-558 (https://linear.app/velo-space/issue/FE-558), DSGN-66: **the label of the light (secondary) button gets its own colour,
