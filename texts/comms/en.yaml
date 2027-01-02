@@ -241,6 +241,32 @@ wallet.withdrawal_rejected:
 
 # -- Reminders, support, prompts --
 
+# variables: practice_title, master_name, scheduled_at, free_cancel_until
+booking.reminder_3d:
+  in_app:
+    title: "Practice in 3 days"
+    body: "Practice “{practice_title}” starts in 3 days. Starts: {scheduled_at}. Master: {master_name}. You can cancel free of charge until {free_cancel_until}."
+  telegram:
+    title: "Practice in 3 days"
+    body: "⏰ Reminder: <b>{practice_title}</b> starts in 3 days.\n\n📅 {scheduled_at}\n👤 Master: {master_name}\n\nYou can cancel free of charge until {free_cancel_until}."
+    button_text: "Open practice"
+  email:
+    subject: "Practice in 3 days"
+    body: "Reminder: “{practice_title}” starts in 3 days.\n\nStarts: {scheduled_at}\nMaster: {master_name}\n\nYou can cancel free of charge until {free_cancel_until}.\n\nDetails are in the VELO app."
+
+# variables: practice_title, master_name, scheduled_at
+booking.reminder_3d_past_deadline:
+  in_app:
+    title: "Practice in 3 days"
+    body: "Practice “{practice_title}” starts in 3 days. Starts: {scheduled_at}. Master: {master_name}."
+  telegram:
+    title: "Practice in 3 days"
+    body: "⏰ Reminder: <b>{practice_title}</b> starts in 3 days.\n\n📅 {scheduled_at}\n👤 Master: {master_name}"
+    button_text: "Open practice"
+  email:
+    subject: "Practice in 3 days"
+    body: "Reminder: “{practice_title}” starts in 3 days.\n\nStarts: {scheduled_at}\nMaster: {master_name}\n\nDetails are in the VELO app."
+
 # variables: practice_title, master_name, scheduled_at
 booking.reminder_24h:
   in_app:
@@ -623,6 +649,19 @@ practice.master_reminder_1h:
   email:
     subject: "Your practice in 1 hour"
     body: "You are teaching “{practice_title}” in 1 hour.\n\nStarts: {scheduled_at}\n\nDetails are in the VELO app."
+
+# variables: practice_title, scheduled_at
+practice.master_reminder_3d:
+  in_app:
+    title: "Your practice in 3 days"
+    body: "You are teaching “{practice_title}” in 3 days. Starts: {scheduled_at}."
+  telegram:
+    title: "Your practice in 3 days"
+    body: "⏰ You are teaching <b>{practice_title}</b> in 3 days.\n\n📅 {scheduled_at}"
+    button_text: "Open practice"
+  email:
+    subject: "Your practice in 3 days"
+    body: "You are teaching “{practice_title}” in 3 days.\n\nStarts: {scheduled_at}\n\nDetails are in the VELO app."
 
 # variables: participant_name, practice_title, mood, comment
 practice.checkin_received:

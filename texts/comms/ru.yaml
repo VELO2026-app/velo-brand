@@ -241,6 +241,32 @@ wallet.withdrawal_rejected:
 
 # -- Reminders, support, prompts --
 
+# variables: practice_title, master_name, scheduled_at, free_cancel_until
+booking.reminder_3d:
+  in_app:
+    title: "Практика через 3 дня"
+    body: "Практика «{practice_title}» начнётся через 3 дня. Начало: {scheduled_at}. Мастер: {master_name}. Отменить бесплатно можно до {free_cancel_until}."
+  telegram:
+    title: "Практика через 3 дня"
+    body: "⏰ Напоминание: <b>{practice_title}</b> начнётся через 3 дня.\n\n📅 {scheduled_at}\n👤 Мастер: {master_name}\n\nОтменить бесплатно можно до {free_cancel_until}."
+    button_text: "Открыть практику"
+  email:
+    subject: "Практика через 3 дня"
+    body: "Напоминание: «{practice_title}» начнётся через 3 дня.\n\nНачало: {scheduled_at}\nМастер: {master_name}\n\nОтменить бесплатно можно до {free_cancel_until}.\n\nПодробности — в приложении VELO."
+
+# variables: practice_title, master_name, scheduled_at
+booking.reminder_3d_past_deadline:
+  in_app:
+    title: "Практика через 3 дня"
+    body: "Практика «{practice_title}» начнётся через 3 дня. Начало: {scheduled_at}. Мастер: {master_name}."
+  telegram:
+    title: "Практика через 3 дня"
+    body: "⏰ Напоминание: <b>{practice_title}</b> начнётся через 3 дня.\n\n📅 {scheduled_at}\n👤 Мастер: {master_name}"
+    button_text: "Открыть практику"
+  email:
+    subject: "Практика через 3 дня"
+    body: "Напоминание: «{practice_title}» начнётся через 3 дня.\n\nНачало: {scheduled_at}\nМастер: {master_name}\n\nПодробности — в приложении VELO."
+
 # variables: practice_title, master_name, scheduled_at
 booking.reminder_24h:
   in_app:
@@ -623,6 +649,19 @@ practice.master_reminder_1h:
   email:
     subject: "Ваша практика через 1 час"
     body: "Вы ведёте «{practice_title}» через 1 час.\n\nНачало: {scheduled_at}\n\nПодробности — в приложении VELO."
+
+# variables: practice_title, scheduled_at
+practice.master_reminder_3d:
+  in_app:
+    title: "Ваша практика через 3 дня"
+    body: "Вы ведёте практику «{practice_title}» через 3 дня. Начало: {scheduled_at}."
+  telegram:
+    title: "Ваша практика через 3 дня"
+    body: "⏰ Вы ведёте <b>{practice_title}</b> через 3 дня.\n\n📅 {scheduled_at}"
+    button_text: "Открыть практику"
+  email:
+    subject: "Ваша практика через 3 дня"
+    body: "Вы ведёте «{practice_title}» через 3 дня.\n\nНачало: {scheduled_at}\n\nПодробности — в приложении VELO."
 
 # variables: participant_name, practice_title, mood, comment
 practice.checkin_received:
